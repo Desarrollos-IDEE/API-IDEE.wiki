@@ -1,4 +1,4 @@
-Para entender esta sección, primero hay que saber [Cómo crear un control](https://github.com/IGN-CNIG/API-CNIG/wiki/Crear-Control-Personalizado). Una vez se tiene el conocimiento sobre los controles, se va a explicar cómo crear un panel de un único control a través del siguiente ejemplo:
+IGN-CNIG/APIPara entender esta sección, primero hay que saber [Cómo crear un control](https://github.com/Desarrollos-IDEE/API-IDEE/wiki/Crear-Control-Personalizado). Una vez se tiene el conocimiento sobre los controles, se va a explicar cómo crear un panel de un único control a través del siguiente ejemplo:
 
 1./ Se añade el CSS necesario para asignar el estilo al panel
 
@@ -49,14 +49,14 @@ Para entender esta sección, primero hay que saber [Cómo crear un control](http
 2./ Se crea un objeto panel y se añade al mapa
 
 ```JS
-    const mapajs = M.map({
+    const mapajs = IDEE.map({
       container: 'mapjs', //id del contenedor del mapa
     });
 
-    const panelExtra = new M.ui.Panel('toolsExtra', {
+    const panelExtra = new IDEE.ui.Panel('toolsExtra', {
       "className": 'm-herramienta',
       "collapsedButtonClass": 'm-tools',
-      "position": M.ui.position.TL
+      "position": IDEE.ui.position.TL
     });
     mapajs.addPanels([panelExtra]);
 ```
@@ -75,7 +75,7 @@ Para entender esta sección, primero hay que saber [Cómo crear un control](http
 4./ Se crea el control
 
 ```JS
-      const control1 = new M.Control(new M.impl.Control(), 'ControlPrueba');
+      const control1 = new IDEE.Control(new IDEE.impl.Control(), 'ControlPrueba');
 
       // Con esta línea, se comparte con el objeto window la variable control1
       window.control1 = control1;
@@ -95,13 +95,13 @@ Para entender esta sección, primero hay que saber [Cómo crear un control](http
     }
 
     control1.activate = () => {
-      M.toast.success('Activado'); 
+      IDEE.toast.success('Activado'); 
       console.log('Activado');
       document.querySelector('.buttonHerramienta').classList.add("activated");
     }
 
     control1.deactivate = () => {
-      M.toast.info('Desactivado'); 
+      IDEE.toast.info('Desactivado'); 
       console.log('Desactivado');
       document.querySelector('.buttonHerramienta').classList.remove("activated");
     }
