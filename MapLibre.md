@@ -46,7 +46,7 @@ La fuente de datos tiene que seguir una estructura determina, [estructura del do
 // En modo cadena 
 const mapLibre_string = "MapLibre*LEGEND_NAME*https://demotiles.maplibre.org/style.json*NAME_TEST*false*false*true*false*false*W3siaWQiOiJjb2FzdGxpbmUiLCJwYWludCI6W3sicHJvcGVydHkiOiJsaW5lLWNvbG9yIiwidmFsdWUiOiIjMDAwIn0seyJwcm9wZXJ0eSI6ImxpbmUtd2lkdGgiLCJ2YWx1ZSI6N31dfSx7ImlkIjoiY291bnRyaWVzLWxhYmVsIiwicGFpbnQiOlt7InByb3BlcnR5IjoidGV4dC1jb2xvciIsInZhbHVlIjoicmVkIn1dfV0="
 
-const map = M.map({
+const map = IDEE.map({
   container: 'map',
   bbox: [268339.6976254622, 5219913.662610877, 347031.6182450511, 5241774.652700437],
   layers: ["OSM", mapLibre_string],
@@ -54,11 +54,11 @@ const map = M.map({
 });
 
 // Instanciando la capa
-const map2 = M.map({
+const map2 = IDEE.map({
   container: 'map',
   bbox: [268339.6976254622, 5219913.662610877, 347031.6182450511, 5241774.652700437],
   layers: [ 'OSM', 
-    new M.layer.MapLibre({
+    new IDEE.layer.MapLibre({
       url: 'https://vt-mapabase.idee.es/files/styles/mapaBase_scn_color1_CNIG.json',
       name: 'Mapa Libre',
       legend: 'Mapa Libre'
@@ -73,14 +73,14 @@ const map2 = M.map({
 
 ```javascript
 // Instanciamos el mapa
-const map = M.map({
+const map = IDEE.map({
   bbox: [268339.6976254622, 5219913.662610877, 347031.6182450511, 5241774.652700437],
   container: 'map',
   projection: 'EPSG:3857*m',
 });
 
 
-const layer = new M.layer.MapLibre({
+const layer = new IDEE.layer.MapLibre({
   name: 'Mapa Libre DEMO',
   extract: true,
   url: 'https://demotiles.maplibre.org/style.json',
@@ -196,7 +196,7 @@ maplibre.getMapLibreStyleFromId('coastline')
 
 ## Ejemplo:
 ```javascript
-const maplibre = new M.layers.MapLibre({
+const maplibre = new IDEE.layers.MapLibre({
   name: 'Mapa Libre',
   extract: true,
   // visibility: true,
