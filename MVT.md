@@ -4,7 +4,7 @@ Para visualizar una capa MVT servida en formato pbf:
 
 ```JavaScript
 // Creamos capa MVT
-const mvt = new M.layer.MVT({
+const mvt = new IDEE.layer.MVT({
   url: 'https://vts.larioja.org/rioja/{z}/{x}/{y}.pbf',
   name: 'Capa MVT',
   projection: 'EPSG:3857',
@@ -51,7 +51,7 @@ console.log(capa.extract); // muestra el estado de la propiedad
   * displayInLayerSwitcher. Indica si la capa se muestra en el selector de capas.
 * **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). Ejemplo vendorOptions:
 ```javascript
-new M.layer.MVT({}, {
+new IDEE.layer.MVT({}, {
   minZoom: 5,
 }, {
   source: new ol.source.VectorTile({
@@ -64,14 +64,14 @@ new M.layer.MVT({}, {
 ```  
 ### Ejemplo completo de creación de capa MVT:
 ```javascript
-const mvt = new M.layer.MVT({
+const mvt = new IDEE.layer.MVT({
   url: 'https://vts.larioja.org/rioja/{z}/{x}/{y}.pbf',
   name: 'Capa MVT',
   projection: 'EPSG:3857',
 }, {
   minZoom: 5, // zoom mínimo aplicable a la capa.
   // aplica un estilo a la capa
-  style: new M.style.Polygon({
+  style: new IDEE.style.Polygon({
     fill: {
       color: 'red'
     }
