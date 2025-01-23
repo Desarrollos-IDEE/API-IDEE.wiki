@@ -1,8 +1,8 @@
-Si hemos seguido los pasos de https://github.com/IGN-CNIG/API-CNIG/wiki/Tutorial-desarrollo-del-n%C3%BAcleo-de-API-CNIG---(Cliente), ya tendremos nuestro repositorio de API-CNIG en local. A partir de este punto, seguiremos los siguientes pasos para editar el código de un plugin ya creado. Usaremos como base para el ejemplo la extensión "modal":
+Si hemos seguido los pasos de https://github.com/Desarrollos-IDEE/API-IDEE/wiki/Tutorial-desarrollo-del-n%C3%BAcleo-de-API-IDEE---(Cliente), ya tendremos nuestro repositorio de API-IDEE en local. A partir de este punto, seguiremos los siguientes pasos para editar el código de un plugin ya creado. Usaremos como base para el ejemplo la extensión "modal":
 
 1./ Vamos a la ruta del plugin:
 ```bash
-    cd API-CNIG/api-ign-js/src/plugins/modal/
+    cd API-IDEE/api-idee-js/src/plugins/modal/
 ```
 
 2. Instalamos las dependencias del plugin y arrancamos el servidor de desarrollo. Desde el navegador se puede acceder al desarrollo desde http://IP:Puerto/test/dev.html:
@@ -10,7 +10,7 @@ Si hemos seguido los pasos de https://github.com/IGN-CNIG/API-CNIG/wiki/Tutorial
     npm i
     npm start 
 ```
-3./ Dentro de la carpeta test, tenemos el archivo test.js, desde el cual se hace referencia al código mediante un "import" a api-ign-js\src\plugins\modal\src\facade\js\modal.js, archivo principal del plugin.
+3./ Dentro de la carpeta test, tenemos el archivo test.js, desde el cual se hace referencia al código mediante un "import" a api-idee-js\src\plugins\modal\src\facade\js\modal.js, archivo principal del plugin.
 
 4./ Una vez terminado el desarrollo, validaremos el desarrollo con el comando:
 ```bash
@@ -34,4 +34,4 @@ Este comando está relacionado con eslint. Si se tiene instalada la extensión e
     npm start 
 ```
 
-8./ Una vez comprobado que nuestro plugin se ha compilado bien, se puede proceder a realizar el _Pull Request_ al repositorio de API-CNIG
+8./ Una vez comprobado que nuestro plugin se ha compilado bien, se puede proceder a realizar el _Pull Request_ al repositorio de API-IDEE
