@@ -9,18 +9,18 @@ Así, para categorizar por ejemplo una capa poligonal de municipios de Andalucí
 ```javascript
 // Definimos los estilos de cada categoría. Como queremos diferenciar entre
 // provincias, crearemos un color para cada una
-let verde = new M.style.Generic({polygon: {fill: {color: 'green'}}});
-let amarillo = new M.style.Generic({polygon: {fill: {color: 'pink'}}});
-let rojo = new M.style.Generic({polygon: {fill: {color: 'red'}}});
-let azul = new M.style.Generic({polygon: {fill: {color: 'grey'}}});
-let naranja = new M.style.Generic({polygon: {fill: {color: 'orange'}}});
-let marron = new M.style.Generic({polygon: {fill: {color: 'brown'}}});
-let magenta = new M.style.Generic({polygon: {fill: {color: '#e814d9'}}});
-let morado = new M.style.Generic({polygon: {fill: {color: '#b213dd'}}});
+let verde = new IDEE.style.Generic({polygon: {fill: {color: 'green'}}});
+let amarillo = new IDEE.style.Generic({polygon: {fill: {color: 'pink'}}});
+let rojo = new IDEE.style.Generic({polygon: {fill: {color: 'red'}}});
+let azul = new IDEE.style.Generic({polygon: {fill: {color: 'grey'}}});
+let naranja = new IDEE.style.Generic({polygon: {fill: {color: 'orange'}}});
+let marron = new IDEE.style.Generic({polygon: {fill: {color: 'brown'}}});
+let magenta = new IDEE.style.Generic({polygon: {fill: {color: '#e814d9'}}});
+let morado = new IDEE.style.Generic({polygon: {fill: {color: '#b213dd'}}});
 
 // Creamos la simbología. El atributo "provincia" contiene el nombre
 // de la provincia a la que pertenece cada feature
-let categoryStyle = new M.style.Category("provincia", {
+let categoryStyle = new IDEE.style.Category("provincia", {
   "Almería": marron,
   "Cádiz": amarillo,
   "Córdoba": magenta,
@@ -33,7 +33,7 @@ let categoryStyle = new M.style.Category("provincia", {
 
 layerMunicipios.setStyle(categoryStyle);
 ```
-Donde M.style.Category recibe: 
+Donde IDEE.style.Category recibe: 
 | Parámetro | Descripción |
 | --------- | ----------- |
 | **attributeName** | {string} - atributo que contiene el campo por el que categorizar |
@@ -49,7 +49,7 @@ No es necesario especificar un estilo para todos los diferentes valores que pued
 
 Especifica únicamente el 'attributeName' en el constructor del estilo, sin indicar ningún parámetro 'categoryStyles'.
 ```javascript
-let categoryStyle = new M.style.Category("provincia");
+let categoryStyle = new IDEE.style.Category("provincia");
 layerMunicipios.setStyle(categoryStyle);
 ```
 ### Acceso y modificación de las propiedades del estilo
@@ -73,7 +73,7 @@ estiloCategory.setStyleForCategory("Sevilla",amarillo);
 Permite cargar estilos de la librería base.  
 
 ```javascript
-new M.style.Generic(
+new IDEE.style.Generic(
     undefined,
     new ol.style.Style({
         fill: new ol.style.Fill({
