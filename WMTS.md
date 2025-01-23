@@ -1,8 +1,8 @@
-**WMTS** (**W**eb **M**ap **T**ile **S**ervice) es un [estándar OGC](http://www.opengeospatial.org/standards/wmts) para servir información geográfica en forma de teselas pregeneradas a unas resoluciones específicas. La API-CNIG permite visualizar este tipo de servicios. 
+**WMTS** (**W**eb **IDEE**ap **T**ile **S**ervice) es un [estándar OGC](http://www.opengeospatial.org/standards/wmts) para servir información geográfica en forma de teselas pregeneradas a unas resoluciones específicas. La API-IDEE permite visualizar este tipo de servicios. 
 
 1.- Añadiéndolas en el constructor del mapa. Ejemplo en modo cadena:
 ``` javascript
-const mapajs = M.map({
+const mapajs = IDEE.map({
     container: "map",
     layers: ["WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*EPSG:25830*PNOA"],
     center: [363063, 4150610],
@@ -14,7 +14,7 @@ const mapajs = M.map({
 
 2.- Con el método correspondiente (addWMTS/addLayers). Ejemplo en modo objeto:  
 ``` javascript
-const layer = new M.layer.WMTS({
+const layer = new IDEE.layer.WMTS({
     url: "http://www.ign.es/wmts/pnoa-ma",
     name: "OI.OrthoimageCoverage",
     matrixSet: "EPSG:25830",
@@ -27,7 +27,7 @@ const layer = new M.layer.WMTS({
   mapajs.addWMTS(layer);
 ```
 ``` javascript
-const ocupacionSuelo = new M.layer.WMTS({
+const ocupacionSuelo = new IDEE.layer.WMTS({
         url: 'https://wmts-mapa-lidar.idee.es/lidar',
         name: 'EL.GridCoverageDSM',
         legend: 'Modelo Digital de Superficies LiDAR',
@@ -70,7 +70,7 @@ Donde:
  
 Ejemplo vendorOptions:
 ```javascript
-new M.layer.WMTS({}, {
+new IDEE.layer.WMTS({}, {
   minZoom: 5
 }, {
   source: new ol.source.WMTS({
@@ -92,7 +92,7 @@ new M.layer.WMTS({}, {
 ### Ejemplo completo de creación de capa WMTS:
 ```javascript
 
-const layer = new M.layer.WMTS({
+const layer = new IDEE.layer.WMTS({
   url: "http://www.ign.es/wmts/pnoa-ma",
   name: "OI.OrthoimageCoverage",
   matrixSet: "EPSG:25830",
