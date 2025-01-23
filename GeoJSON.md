@@ -50,7 +50,7 @@ console.log(capa.extract); // muestra el estado de la propiedad
  
 Ejemplo vendorOptions:
 ```javascript
-new M.layer.GeoJSON({}, {
+new IDEE.layer.GeoJSON({}, {
 }, {
   source: new ol.source.Vector({
     format: new ol.format.GeoJSON(),
@@ -61,13 +61,13 @@ new M.layer.GeoJSON({}, {
 ```
 ### Ejemplo completo de creación de capa GeoJSON:
 ```javascript
-const layer = new M.layer.GeoJSON({
+const layer = new IDEE.layer.GeoJSON({
   name: "Provincias",
   url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=tematicos:Provincias&maxFeatures=50&outputFormat=application/json"
 }, {
   maxZoom: 10, // Zoom mínimo aplicable a la capa
   // aplica un estilo a la capa
-  style: new M.style.Polygon({
+  style: new IDEE.style.Polygon({
     fill: {
       color: 'red'
     }
@@ -77,13 +77,13 @@ const layer = new M.layer.GeoJSON({
 });
 ```
 
-Dependiendo la fuente del GeoJSON, para añadirlo al API-CNIG:
+Dependiendo la fuente del GeoJSON, para añadirlo al API-IDEE:
 > :bulb: <a> En el caso de las capas de tipo GeoJSON, se diferencia si el mismo es servido (_url_) o si por el contrario lo tenemos en local (_source_). </a>
 
 1.- GeoJSON local:  
 ``` javascript
 // creamos la capa
-const capa = new M.layer.GeoJSON({
+const capa = new IDEE.layer.GeoJSON({
     name: "capaJson",
     source: {
     "type": "FeatureCollection",
@@ -91,7 +91,7 @@ const capa = new M.layer.GeoJSON({
         "properties": {
             "estado": 1,
             "vendor": {
-                "mapea": {}
+                "api_idee": {}
             },
             "sede": "/Sevilla/CHGCOR003-Oficina de la zona regable del Genil",
             "tipo": "ADSL",
@@ -115,7 +115,7 @@ const capa = new M.layer.GeoJSON({
 mapajs.addLayers(capa);
 
 // También es posible crear una capa vacía
-const layer = new M.layer.GeoJSON({
+const layer = new IDEE.layer.GeoJSON({
   name: "Catastro",
   crs: "25830"
 });
@@ -127,7 +127,7 @@ layer.addFeatures([feature1, feature2, feature3]);
 
 2.- GeoJSON servido:
 ``` javascript
-const layer = new M.layer.GeoJSON(
+const layer = new IDEE.layer.GeoJSON(
   {
     name: "Provincias", 
     url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=tematicos:Provincias&maxFeatures=50&outputFormat=application/json"
