@@ -102,11 +102,11 @@ En el caso que se quiera un panel con varios controles, se puede seguir el sigui
 2./ Se construye el panel y se añade al mapa
 
 ```JS
-    const panelExtra = new M.ui.Panel('toolsExtra', {
+    const panelExtra = new IDEE.ui.Panel('toolsExtra', {
       "collapsible": true,
       "className": 'g-herramienta',
       "collapsedButtonClass": 'm-tools',
-      "position": M.ui.position.TL
+      "position": IDEE.ui.position.TL
     });
 
     const htmlPanel =
@@ -129,13 +129,13 @@ En el caso que se quiera un panel con varios controles, se puede seguir el sigui
     mapajs.addPanels([panelExtra]);
     document.querySelector('.g-herramienta .m-panel-controls').innerHTML = htmlPanel;
     // Para hacer movible el panel desde el título
-    M.utils.draggabillyPlugin(panelExtra, '#m-herramienta-title');
+    IDEE.utils.draggabillyPlugin(panelExtra, '#m-herramienta-title');
 ```
 
 3./ Se crean los controles y sus funcionalidades
 
 ```JS
-    const controlToast = new M.Control(new M.impl.Control(), 'controlToast');
+    const controlToast = new IDEE.Control(new IDEE.impl.Control(), 'controlToast');
     controlToast.createView = (map) => {
       const contenedor = document.createElement('div');
       return contenedor;
@@ -152,16 +152,16 @@ En el caso que se quiera un panel con varios controles, se puede seguir el sigui
       document.querySelector('#m-herramienta-contents').innerHTML = controlToast.htmlView
 
       document.querySelector('#toastInfor').onclick = function(){
-        M.toast.info('Notificación informativa'); 
+        IDEE.toast.info('Notificación informativa'); 
       };
       document.querySelector('#toastError').onclick = function(){
-        M.toast.error('Notificación de error', null, 5000);
+        IDEE.toast.error('Notificación de error', null, 5000);
       };
       document.querySelector('#toastwarning').onclick = function(){
-        M.toast.warning('Notificación de aviso', 2, 3000);
+        IDEE.toast.warning('Notificación de aviso', 2, 3000);
       };
       document.querySelector('#toastExito').onclick = function(){
-        M.toast.success('Notificación de éxito', 1, 1000);
+        IDEE.toast.success('Notificación de éxito', 1, 1000);
       };
     }
 ```
