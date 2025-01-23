@@ -7,31 +7,30 @@ Es posible que una misma capa acepte más de un tipo de simbología a la vez. En
 ![composite](https://github.com/IGN-CNIG/API-CNIG/assets/50570110/4d39868f-2ae7-44f1-915f-814b509f6ad6)
 
 
-
 Sin embargo, no todas las combinaciones de estilos son posibles. Así por ejemplo, no tendría sentido aplicar en una misma capa una simbología por Coropleta y otra por Categorización, ya que ambas se pisarían. 
 
-Estas composiciones simbológicas están modeladas bajo la clase **M.style.Composite**, de la que heredan todas las simbologías sobre las que pueden añadirse simbologías adicionales: 
+Estas composiciones simbológicas están modeladas bajo la clase **IDEE.style.Composite**, de la que heredan todas las simbologías sobre las que pueden añadirse simbologías adicionales: 
 
-* M.style.Proportional
-* M.style.Choropleth
-* M.style.Category
-* M.style.Cluster
+* IDEE.style.Proportional
+* IDEE.style.Choropleth
+* IDEE.style.Category
+* IDEE.style.Cluster
 
 Dicha clase posee métodos específicos, heredados por tanto para los estilos anteriores, para la gestión de estilos adicionales: 
 | Método | Descripción |
 | ------ | ----------- |
-| **add**(M.Style \| Array\<M.Style\>): M.style.Composite | Agrega uno o varios estilos adicionales al estilo |
-| **remove**(M.Style \| Array\<M.Style\>): M.style.Composite | Elimina uno o varios estilos que estén agregados |
-| **getStyles**(): Array\<M.Style\> | Devuelve los estilos agregados a un estilo de tipo Composite |
+| **add**(IDEE.Style \| Array\<IDEE.Style\>): IDEE.style.Composite | Agrega uno o varios estilos adicionales al estilo |
+| **remove**(IDEE.Style \| Array\<IDEE.Style\>): IDEE.style.Composite | Elimina uno o varios estilos que estén agregados |
+| **getStyles**(): Array\<IDEE.Style\> | Devuelve los estilos agregados a un estilo de tipo Composite |
 
 Veamos a continuación la implementación de uno de los ejemplos planteados inicialmente: 
 ```javascript
-let map = M.map({
+let map = IDEE.map({
   container: "map"
 });
 
 // Capa puntual de Campamentos
-var campamentos = new M.layer.WFS({
+var campamentos = new IDEE.layer.WFS({
 url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/sepim/ows?",
 name: "campamentos",
 legend: "Campamentos",
@@ -41,7 +40,7 @@ geometry: 'MPOINT'
 map.addLayers(campamentos);
 
 // Estilo genérico: puntos amarillos con borde rojo
-let estilo_base = new M.style.Generic({
+let estilo_base = new IDEE.style.Generic({
   point: {
     radius: 5,
     fill: {
@@ -55,7 +54,7 @@ let estilo_base = new M.style.Generic({
 });
 
 // Estilo cluster por defecto
-let estilo_cluster = new M.style.Cluster();
+let estilo_cluster = new IDEE.style.Cluster();
 
 // Cluster permite Composite, así que se le puede agregar el estilo base
 let composite = estilo_cluster.add(estilo_base);
@@ -68,12 +67,12 @@ campamentos.setStyle(composite);
 Otro ejemplo, en el caso de querer usar un estilo categórico con otro base que se aplique a los valores no indicados en la definición de las categorías a representar:
 
 ```javascript
-let map = M.map({
+let map = IDEE.map({
   container: "map"
 });
 
 // Capa puntual de Campamentos
-var campamentos = new M.layer.WFS({
+var campamentos = new IDEE.layer.WFS({
   url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?",
   namespace: "tematicos",
   name: "ind_mun_simp",
@@ -84,7 +83,7 @@ var campamentos = new M.layer.WFS({
 map.addLayers(campamentos);
 
 // Estilo basico: puntos amarillos con borde rojo
-let estilo_base = new M.style.Generic({
+let estilo_base = new IDEE.style.Generic({
   polygon: {
   fill: {
     color: '#000000',
@@ -96,18 +95,18 @@ let estilo_base = new M.style.Generic({
   }
 }});
 
-let verde = new M.style.Generic({polygon: {fill: {color: 'green'}}});
-let amarillo = new M.style.Generic({polygon: {fill: {color: 'pink'}}});
-let rojo = new M.style.Generic({polygon: {fill: {color: 'red'}}});
-let azul = new M.style.Generic({polygon: {fill: {color: 'grey'}}});
-let naranja = new M.style.Generic({polygon: {fill: {color: 'orange'}}});
-let marron = new M.style.Generic({polygon: {fill: {color: 'brown'}}});
-let magenta = new M.style.Generic({polygon: {fill: {color: '#e814d9'}}});
-let morado = new M.style.Generic({polygon: {fill: {color: '#b213dd'}}});
+let verde = new IDEE.style.Generic({polygon: {fill: {color: 'green'}}});
+let amarillo = new IDEE.style.Generic({polygon: {fill: {color: 'pink'}}});
+let rojo = new IDEE.style.Generic({polygon: {fill: {color: 'red'}}});
+let azul = new IDEE.style.Generic({polygon: {fill: {color: 'grey'}}});
+let naranja = new IDEE.style.Generic({polygon: {fill: {color: 'orange'}}});
+let marron = new IDEE.style.Generic({polygon: {fill: {color: 'brown'}}});
+let magenta = new IDEE.style.Generic({polygon: {fill: {color: '#e814d9'}}});
+let morado = new IDEE.style.Generic({polygon: {fill: {color: '#b213dd'}}});
 
 // Creamos la simbología. El atributo "provincia" contiene el nombre
 // de la provincia a la que pertenece cada feature
-let categoryStyle = new M.style.Category("provincia", {
+let categoryStyle = new IDEE.style.Category("provincia", {
   "Almería": marron,
   "Cádiz": amarillo,
   "Córdoba": magenta,
@@ -126,12 +125,12 @@ campamentos.setStyle(categoryStyle);
 Otra manera de aplicar varios estilos que permita la composición es añadir en el orden que se quieran, los estilos a la capa directamente, por ejemplo:
 
 ```javascript
-let map = M.map({
+let map = IDEE.map({
   container: "map"
 });
 
 // Capa puntual de Campamentos
-var campamentos = new M.layer.WFS({
+var campamentos = new IDEE.layer.WFS({
   url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?",
   namespace: "tematicos",
   name: "ind_mun_simp",
@@ -142,7 +141,7 @@ var campamentos = new M.layer.WFS({
 map.addLayers(campamentos);
 
 // Estilo basico: puntos amarillos con borde rojo
-let estilo_base = new M.style.Generic({
+let estilo_base = new IDEE.style.Generic({
   polygon: {
   fill: {
     color: '#000000',
@@ -154,18 +153,18 @@ let estilo_base = new M.style.Generic({
   }
 }});
 
-let verde = new M.style.Generic({polygon: {fill: {color: 'green'}}});
-let amarillo = new M.style.Generic({polygon: {fill: {color: 'pink'}}});
-let rojo = new M.style.Generic({polygon: {fill: {color: 'red'}}});
-let azul = new M.style.Generic({polygon: {fill: {color: 'grey'}}});
-let naranja = new M.style.Generic({polygon: {fill: {color: 'orange'}}});
-let marron = new M.style.Generic({polygon: {fill: {color: 'brown'}}});
-let magenta = new M.style.Generic({polygon: {fill: {color: '#e814d9'}}});
-let morado = new M.style.Generic({polygon: {fill: {color: '#b213dd'}}});
+let verde = new IDEE.style.Generic({polygon: {fill: {color: 'green'}}});
+let amarillo = new IDEE.style.Generic({polygon: {fill: {color: 'pink'}}});
+let rojo = new IDEE.style.Generic({polygon: {fill: {color: 'red'}}});
+let azul = new IDEE.style.Generic({polygon: {fill: {color: 'grey'}}});
+let naranja = new IDEE.style.Generic({polygon: {fill: {color: 'orange'}}});
+let marron = new IDEE.style.Generic({polygon: {fill: {color: 'brown'}}});
+let magenta = new IDEE.style.Generic({polygon: {fill: {color: '#e814d9'}}});
+let morado = new IDEE.style.Generic({polygon: {fill: {color: '#b213dd'}}});
 
 // Creamos la simbología. El atributo "provincia" contiene el nombre
 // de la provincia a la que pertenece cada feature
-let categoryStyle = new M.style.Category("provincia", {
+let categoryStyle = new IDEE.style.Category("provincia", {
   "Almería": marron,
   "Cádiz": amarillo,
   "Córdoba": magenta,
