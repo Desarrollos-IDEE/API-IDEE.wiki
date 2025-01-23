@@ -3,7 +3,7 @@ Entre la información alfanumérica que tenga una capa, pueden existir atributos
 ![estadisticos](https://github.com/IGN-CNIG/API-CNIG/assets/50570110/d10e92ed-c885-42c3-b944-25885259b6ac)
 
 
-Para representar gráficamente esos datos mediante estadísticas asociadas a los elementos geométricos, a través del estilo M.style.Chart, podemos configurar los siguientes parámetros:
+Para representar gráficamente esos datos mediante estadísticas asociadas a los elementos geométricos, a través del estilo IDEE.style.Chart, podemos configurar los siguientes parámetros:
 
 **Constructor**  
 Con el constructor de la gráfica, estableceremos los parámetros globales de la misma 
@@ -16,12 +16,12 @@ Con el constructor de la gráfica, estableceremos los parámetros globales de la
 | **offsetY** | {number} - desplazamiento en el eje Y |
 | **stroke** | {object} - borde del gráfico, con color y width. |
 | **fill3DColor** | {string} - color de relleno del cilindro en tartas 3D |
-| **scheme** | {string\|Array\<string\>\|M.style.chart.schemes} - conjunto de colores que se usa para representar el gráfico. Implementados: classic, dark, pale, pastel, neon, custom. Si el número de variables es menor que el número de colores, se cogen los n primeros colores. En caso contrario se repiten colores volviendo a empezar por el primero hasta el último. |
+| **scheme** | {string\|Array\<string\>\|IDEE.style.chart.schemes} - conjunto de colores que se usa para representar el gráfico. Implementados: classic, dark, pale, pastel, neon, custom. Si el número de variables es menor que el número de colores, se cogen los n primeros colores. En caso contrario se repiten colores volviendo a empezar por el primero hasta el último. |
 | **label** | {object} - Etiqueta opcional para la gráfica en sí, compuesta por: <br/>**text** {string}: etiqueta <br/>**color**: Color de relleno <br/>**stroke** {object}: borde asociado al label, con 'color' y 'width' <br/>**font** {string}: Fuente para representar el label ('Comic Sans MS',...) <br/>**scale** {number}: Escala para el tamaño <br/>**offset** {Array\<number\>}: Desplazamiento respecto a la gráfica |
 | **rotateWithView** | {bool} - Determina si el gráfico rota con el mapa |
-| **variables** | {object\|M.style.chart.Variable\|string\|Array\<string\>\|Array<M.style.chart.Variable>} - Son las variables que representará la gráfica. |
+| **variables** | {object\|IDEE.style.chart.Variable\|string\|Array\<string\>\|Array<IDEE.style.chart.Variable>} - Son las variables que representará la gráfica. |
 
-**M.style.chart.Variable**  
+**IDEE.style.chart.Variable**  
 Con este constructor, definiremos las características de las variables a representar, que serán pasadas al constructor anterior a través de su parámetro '_variables_'. 
 
 | Parámetro | Descripción |
@@ -46,12 +46,12 @@ text {string}: function(value, values, feature) {
 Por ejemplo, supongamos que tenemos una capa de provincias con información sobre el número de habitantes clasificada por rangos de edad, donde cada rango es un atributo de la capa. En ese caso: 
 ```javascript
 // Definimos un estilo estadístico de tipo tarta
-let stylechart = new M.style.Chart({
+let stylechart = new IDEE.style.Chart({
   // Características generales de la gráfica
   type: 'pie',
   radius: 25,
   stroke: {color: 'black',width: 1},
-  scheme: M.style.chart.schemes.Custom, // usaremos nuestros propios colores
+  scheme: IDEE.style.chart.schemes.Custom, // usaremos nuestros propios colores
   
   // Variables que queremos representar 
   variables: [{
@@ -107,17 +107,3 @@ layer.setStyle(stylechart);
 
 ## vendorOptions
 No permite vendorOptions.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
