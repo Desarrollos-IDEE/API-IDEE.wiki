@@ -1,4 +1,4 @@
-Para poder crear una extensión o "plugin" en cliente con API-CNIG, se recomienda primero haber entendido el procedimiento de creación de controles y paneles mediante sus respectivos tutoriales. En esta página, partiendo de ese conocimiento previo, vamos a importar un plugin creado en cliente al mapa de forma que sea funcional en todo el ecosistema de API-CNIG.
+Para poder crear una extensión o "plugin" en cliente con API-IDEE, se recomienda primero haber entendido el procedimiento de creación de controles y paneles mediante sus respectivos tutoriales. En esta página, partiendo de ese conocimiento previo, vamos a importar un plugin creado en cliente al mapa de forma que sea funcional en todo el ecosistema de API-IDEE.
 
 1./ Se añade el CSS necesario para aplicar el estilo al panel, controles y botones
 
@@ -97,7 +97,7 @@ body {
 
 ```JS
 
-miPlugin = new M.Plugin()
+miPlugin = new IDEE.Plugin()
 miPlugin.name = "MiPlugin"
 
 miPlugin.getHelp = () => {
@@ -105,7 +105,7 @@ miPlugin.getHelp = () => {
             title: 'Mi Plugin Personalizado',
             content: new Promise((success) => {
                 let html = '<div><p>Información del plugin</p></div>';
-                html = M.utils.stringToHtml(html);
+                html = IDEE.utils.stringToHtml(html);
                 success(html);
             }),
        };
@@ -116,11 +116,11 @@ miPlugin.getHelp = () => {
 
 ```JS
 
-const panelExtra = new M.ui.Panel('toolsExtra', {
+const panelExtra = new IDEE.ui.Panel('toolsExtra', {
       "collapsible": true,
       "className": 'g-herramienta',
       "collapsedButtonClass": 'm-tools',
-      "position": M.ui.position.TL
+      "position": IDEE.ui.position.TL
     });
 
 const htmlPanel =
@@ -140,7 +140,7 @@ const htmlPanel =
     </div>
     `
 
-const controlToast = new M.Control(new M.impl.Control(), 'controlToast');
+const controlToast = new IDEE.Control(new IDEE.impl.Control(), 'controlToast');
 
 controlToast.createView = (map) => {
       const contenedor = document.createElement('div');
@@ -164,7 +164,7 @@ miPlugin.addTo = (map) => {
     document.querySelector('.g-herramienta .m-panel-controls').innerHTML = htmlPanel;
 
     // Para hacer movible el panel desde el título
-    M.utils.draggabillyPlugin(panelExtra, '#m-herramienta-title');
+    IDEE.utils.draggabillyPlugin(panelExtra, '#m-herramienta-title');
 
 
     controlToast.htmlView = `
@@ -180,16 +180,16 @@ miPlugin.addTo = (map) => {
             document.querySelector('#m-herramienta-contents').innerHTML = controlToast.htmlView
 
             document.querySelector('#toastInfor').onclick = function(){
-                M.toast.info('Notificación informativa'); 
+                IDEE.toast.info('Notificación informativa'); 
             };
             document.querySelector('#toastError').onclick = function(){
-                M.toast.error('Notificación de error', null, 5000);
+                IDEE.toast.error('Notificación de error', null, 5000);
             };
             document.querySelector('#toastwarning').onclick = function(){
-                M.toast.warning('Notificación de aviso', 2, 3000);
+                IDEE.toast.warning('Notificación de aviso', 2, 3000);
             };
             document.querySelector('#toastExito').onclick = function(){
-                M.toast.success('Notificación de éxito', 1, 1000);
+                IDEE.toast.success('Notificación de éxito', 1, 1000);
             };
         }
 
@@ -231,13 +231,13 @@ En este punto, podemos añadir el plugin "help", que nos mostrará la ayuda de l
 x./ Se añade el plugin help al mapa
 
 ```HTML
-<link href="https://componentes.cnig.es/api-core/plugins/help/help.ol.min.css" rel="stylesheet" />
-<script type="text/javascript" src="https://componentes.cnig.es/api-core/plugins/help/help.ol.min.js"></script>
+<link href="https://componentes.cnig.es/api-idee/plugins/help/help.ol.min.css" rel="stylesheet" />
+<script type="text/javascript" src="https://componentes.cnig.es/api-idee/plugins/help/help.ol.min.js"></script>
 
 ```
 
 ```JS
-const mp = new M.plugin.Help({
+const mp = new IDEE.plugin.Help({
         position: 'BL',
         tooltip: 'Obtener ayuda',
         images: [
