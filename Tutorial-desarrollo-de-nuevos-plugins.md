@@ -1,10 +1,10 @@
 ### ! Página en desarrollo
 
-En esta página vamos a ver paso a paso cómo crear un nuevo plugin, partiendo de tener en nuestro repositorio personal un _fork_ de API-CNIG.
+En esta página vamos a ver paso a paso cómo crear un nuevo plugin, partiendo de tener en nuestro repositorio personal un _fork_ de API-IDEE.
 
 1./ Nos dirigimos a la carpeta plugins:
 ```bash
-    cd API-CNIG/api-ign-js/src/plugins/
+    cd API-IDEE/api-idee-js/src/plugins/
 ```
 
 2./ Hacemos la instalación del paquete npm que nos ayudará a crear el plugin
@@ -49,7 +49,7 @@ En el caso de dar algún error de Eslint o webpack, vamos a realizar los siguien
 >      npm run fix
 >  ```
 
->  5.4 En el caso de dar el error: Unexpected use of file extension "json" for "../../api.json". En el archivo api-ign-js/src/plugins/prueba/src/facade/js/modal.js hay que modificar la línea "import api from '../../api.json';" por "import api from '../../api';"
+>  5.4 En el caso de dar el error: Unexpected use of file extension "json" for "../../api.json". En el archivo api-idee-js/src/plugins/prueba/src/facade/js/modal.js hay que modificar la línea "import api from '../../api.json';" por "import api from '../../api';"
 
 >  5.5 Volvemos al punto 5.
 
@@ -77,7 +77,7 @@ Este comando está relacionado con eslint. Si se tiene instalada la extensión e
     npm start 
 ```
 
-11./ Una vez comprobado que nuestro plugin se ha compilado bien, se puede proceder a realizar el _Pull Request_ al repositorio de API-CNIG
+11./ Una vez comprobado que nuestro plugin se ha compilado bien, se puede proceder a realizar el _Pull Request_ al repositorio de API-IDEE
 
 
 
