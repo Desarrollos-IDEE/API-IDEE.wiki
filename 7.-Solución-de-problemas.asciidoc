@@ -7,10 +7,10 @@ Presentamos a continuación una lista con algunos de los problemas que puede enc
 Solución: El navegador  [no es compatible](https://kangax.github.io/compat-table/es6/) con la versión de javascript [ES2015](https://en.wikipedia.org/wiki/ECMAScript), por lo que es necesario importar la librería:  
 
   ```javascript
-   <script type="text/javascript" src="http://componentes.cnig.es/api-core/vendor/browser-polyfill.js"></script>
+   <script type="text/javascript" src="http://componentes.cnig.es/api-idee/vendor/browser-polyfill.js"></script>
   ```
 
-- Problema: Al usar API-CNIG junto con JQuery Mobile, se cambian los estilos de algunos controles.  
+- Problema: Al usar API-IDEE junto con JQuery Mobile, se cambian los estilos de algunos controles.  
 
 Solución: Modificar la plantilla html del control y añadirle la etiqueta _data-role="none"_, quedando así:
   ```html
@@ -30,7 +30,7 @@ Solución: realizar el refresco mediante el siguiente proceso:
 
   ```javascript
 
-    var miGeoJSON = new M.layer.GeoJSON({
+    var miGeoJSON = new IDEE.layer.GeoJSON({
         name: "mi capa",
         source:{
            "type": "FeatureCollection",
@@ -40,7 +40,7 @@ Solución: realizar el refresco mediante el siguiente proceso:
     myTimer()
     setInterval(myTimer, 1000*30);
         function myTimer(OL_aaaa) {
-            M.remote.get("https://www.ign.es/resources/geodesia/GNSS/SPTR_geo.json",{}).then(function (res) {
+            IDEE.remote.get("https://www.ign.es/resources/geodesia/GNSS/SPTR_geo.json",{}).then(function (res) {
                miGeoJSON .clear()
                miGeoJSON .getImpl().loadFeaturesPromise_ = null
                miGeoJSON .setSource(JSON.parse(res.text))
