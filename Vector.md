@@ -1,14 +1,14 @@
-Las capas de tipo Vector son la base de todas las capas vectoriales, de esta capa heredan todas las capas vectoriales de la API-CNIG.
+Las capas de tipo Vector son la base de todas las capas vectoriales, de esta capa heredan todas las capas vectoriales de la API-IDEE.
 ```JavaScript
-const capaVectorial = new M.layer.Vector({ 
+const capaVectorial = new IDEE.layer.Vector({ 
       name: 'capaVectorial',
       legend: 'Capa Vector'
 });
 ```
-Para añadir los objetos geográficos (features) a la capa, se tienen que crear con [M.Feature](https://github.com/IGN-CNIG/API-CNIG/wiki/features) e incluirlo a la capa utilizando el método ```addFeatures()```. 
+Para añadir los objetos geográficos (features) a la capa, se tienen que crear con [IDEE.Feature](https://github.com/Desarrollos-IDEE/API-IDEE/wiki/features) e incluirlo a la capa utilizando el método ```addFeatures()```. 
 ```JavaScript
 // Creamos feature
-const feature= new M.Feature("featurePrueba002", {
+const feature= new IDEE.Feature("featurePrueba002", {
                   "type": "Feature",
                   "id": "prueba_pol_wfst.1985",
                   "geometry": {
@@ -64,11 +64,11 @@ Parámetros:
 
 ### Ejemplo completo de creación de capa Vector:
 ```javascript
-const capaVectorial = new M.layer.Vector({
+const capaVectorial = new IDEE.layer.Vector({
   name: 'capaVectorial'
 }, {
   // aplica un estilo a la capa
-  style: new M.style.Point({
+  style: new IDEE.style.Point({
     radius: 5,
     fill: {
       color: 'red'
