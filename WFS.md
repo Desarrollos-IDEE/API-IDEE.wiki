@@ -5,7 +5,7 @@ Para visualizar capas WFS en la API, se pueden:
 1.- Añadir en el constructor del mapa, tanto en modo cadena como objeto:  
 ``` javascript
 // Ejemplo de capas WFS en modo cadena 
-const mapajs = M.map({
+const mapajs = IDEE.map({
   container: "map",
   center: { x: -965497.2717184591, y: 4166095.580546307 },
   zoom: 5,
@@ -16,7 +16,7 @@ const mapajs = M.map({
 2.- O añadiéndolas con el método correspondiente:
 ``` javascript
 //modo objeto
-const layer = new M.layer.WFS({
+const layer = new IDEE.layer.WFS({
   url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?",
   namespace: "tematicos",
   name: "Provincias",
@@ -68,7 +68,7 @@ console.log(capa.extract); // muestra el estado de la propiedad
   * opacity: Opacidad de capa, por defecto 1.
 * **vendorOpts**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). Ejemplo vendorOptions:
 ```javascript
-new M.layer.WFS(
+new IDEE.layer.WFS(
   {},
   {
     minZoom:. 5,
@@ -84,7 +84,7 @@ new M.layer.WFS(
 
 ### Ejemplo completo de creación de capa WFS:
 ```javascript
-const layer = new M.layer.WFS({
+const layer = new IDEE.layer.WFS({
   url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?", 
   namespace: "tematicos",
   name: "Provincias",
@@ -93,7 +93,7 @@ const layer = new M.layer.WFS({
   ids: "3,4"
 }, {
   // aplica un estilo a la capa
- style: new M.style.Polygon({
+ style: new IDEE.style.Polygon({
     fill: {
       color: 'red'
     }
@@ -108,7 +108,7 @@ const layer = new M.layer.WFS({
 La API pide las capas WFS al servidor OGC en formato geojson usando por defecto como outputFormat '_application/json_'. Sin embargo, en función del tipo de servidor OGC que esté atendiendo las peticiones (Geoserver, Mapserver, etc.), puede que tenga asignando un nombre diferente. En ese caso, se puede establecer el valor del outputFormat para las peticiones getFeature y describeFeature, usando las opciones de usuario '**getFeatureOutputFormat**' y '**describeFeatureTypeOutputFormat**':  
 
 ``` javascript
-lAguasSupRediam = new M.layer.WFS({
+lAguasSupRediam = new IDEE.layer.WFS({
   url: 'http://www.juntadeandalucia.es/medioambiente/mapwms/REDIAM_WFS_RN_Aguas?bbox=508887.12101065,4131323.42844933,509462.159552335,4131744.12235486',
   legend: 'Cursos de Agua Rediam',
   name: 'a_red_hidrografica',
@@ -123,7 +123,7 @@ lAguasSupRediam = new M.layer.WFS({
 Algunos servidores de mapas son capaces de procesar en las peticiones OGC parámetros adicionales propios, conocidos como *vendor parameters*. En las capas WFS podemos especificar cualquier parámetro de este tipo si lo incluimos dentro de la estructura correspondiente en el segundo parámetro del constructor: 'vendor -> request OGC asociado -> parametro:valor', por ejemplo:  
 
 ``` javascript
-const lAguasSupRediam = new M.layer.WFS({
+const lAguasSupRediam = new IDEE.layer.WFS({
   url: 'http://www.juntadeandalucia.es/medioambiente/mapwms/REDIAM_WFS_RN_Aguas?bbox=508887.12101065,4131323.42844933,509462.159552335,4131744.12235486',
   legend: 'Cursos de Agua Rediam',
   name: 'a_red_hidrografica',
@@ -143,7 +143,7 @@ http://...?request=getFeature&....&parametro1=valor1&parametro2=valor2
 ```  
 **Ejemplo completo de vendor:**
 ```javascript
-        const provincia = new M.layer.WFS({
+        const provincia = new IDEE.layer.WFS({
             url: "https://sig.asturias.es/servicios/services/UnidadesAdministrativas/MapServer/WFSServer",
             namespace: "UnidadesAdministrativas",
             name: "Asturias",
