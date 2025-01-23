@@ -8,9 +8,9 @@ Por tanto, para construir un mapa con simbología proporcional, necesitaremos lo
 * Tamaño mayor
 * Estilo del símbolo
 
-API-CNIG ofrece una manera simple de establecer la simbología proporcional, haciendo uso del estilo Generic de tipo Point [M.style.Generic](M.style.Generic):
+API-IDEE ofrece una manera simple de establecer la simbología proporcional, haciendo uso del estilo Generic de tipo Point [IDEE.style.Generic](IDEE.style.Generic):
 ```javascript
-let styleProp = new M.style.Proportional(valueField, 
+let styleProp = new IDEE.style.Proportional(valueField, 
                                          sizeMin,
                                          sizeMax,
                                          stylePoint);
@@ -21,16 +21,16 @@ Donde:
 | **valueField** | {string} - atributo que contiene el dato |
 | **sizeMin** | {number} - tamaño mínimo del símbolo |
 | **sizeMax** | {number} - tamaño máximo del símbolo |
-| **styleGeneric** | {M.style.Generic} - objeto _M.style.Generic_ que tenga definida la simbología Point |
+| **styleGeneric** | {IDEE.style.Generic} - objeto _M.style.Generic_ que tenga definida la simbología Point |
 
-> 💡 Puesto que se hace uso de [_M.style.Generic_](https://github.com/sigcorporativo-ja/Mapea4/wiki/M.style.Generic) se podrá definir cualquier opción que acepte dicho estilo, como por ejemplo un icono o un símbolo vectorial. Para más información consultar la documentación asociada.
+> 💡 Puesto que se hace uso de [_M.style.Generic_](https://github.com/Desarrollos-IDEE/API-IDEE/wiki/2.1.2.1.-Gen%C3%A9rica) se podrá definir cualquier opción que acepte dicho estilo, como por ejemplo un icono o un símbolo vectorial. Para más información consultar la documentación asociada.
 
 ```javascript
-let mapajs = M.map({
+let mapajs = IDEE.map({
   container: "map"
 });
 
-let layer = new M.layer.WFS({
+let layer = new IDEE.layer.WFS({
   name: "Municipios Indicadores",
   url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/wfs?",
   namespace: "tematicos",
@@ -41,8 +41,8 @@ let layer = new M.layer.WFS({
 mapajs.addLayers(layer);
 
 // definimos un estilo proporcional 
-let styleProp = new M.style.Proportional('tot_ibi', 5, 20, 
-  new M.style.Generic({ //estilo del punto
+let styleProp = new IDEE.style.Proportional('tot_ibi', 5, 20, 
+  new IDEE.style.Generic({ //estilo del punto
     point: {
       fill: {
         color: '#000000'
@@ -62,7 +62,7 @@ layer.setStyle(styleProp);
 
 También es posible no definir un estilo, en cuyo caso se representará el símbolo proporcional con el estilo por defecto: 
 ```javascript
-let styleProp = new M.style.Proportional('tot_ibi', 5, 20);
+let styleProp = new IDEE.style.Proportional('tot_ibi', 5, 20);
 ```
 Igualmente, **se puede definir una función personalizada** o utilizar las ya definidas ('**Absoluto**' y '**Flannery**') para su uso como generadora de los niveles proporcionales.
 
@@ -80,7 +80,7 @@ function miFuncionProporcional(value, minValue, maxValue, minRadius, maxRadius){
 let sizeMin = 5;
 let sizeMax = 15;
 
-let estiloPunto = new M.style.Generic({
+let estiloPunto = new IDEE.style.Generic({
   point: {
     fill: {
       color: 'black'
@@ -92,7 +92,7 @@ let estiloPunto = new M.style.Generic({
   }
 });
 
-let proportionalStyle = new M.style.Proportional('tot_ibi', sizeMin, sizeMax, 
+let proportionalStyle = new IDEE.style.Proportional('tot_ibi', sizeMin, sizeMax, 
                                                  estiloPunto,miFuncionProporcional);
 ```
 Para utilizar el escalado de Flannery se añade como parámetro al constructor del estilo proporcional después del parámetro de función personalizada. En el caso de añadir una función personalizada y a la vez el escalado de Flannery se utilizará la función personalizada. Este parámetro será un objeto con la siguiente estructura _{flannery: true}_.
@@ -100,7 +100,7 @@ Para utilizar el escalado de Flannery se añade como parámetro al constructor d
 let sizeMin = 5;
 let sizeMax = 15;
 
-let estiloPunto = new M.style.Generic({
+let estiloPunto = new IDEE.style.Generic({
   point: {
     fill: {
       color: 'black'
@@ -112,7 +112,7 @@ let estiloPunto = new M.style.Generic({
   }
 });
 
-let proportionalStyle = new M.style.Proportional('tot_ibi', 
+let proportionalStyle = new IDEE.style.Proportional('tot_ibi', 
                                                  sizeMin, 
                                                  sizeMax, 
                                                  estiloPunto,
@@ -121,22 +121,22 @@ let proportionalStyle = new M.style.Proportional('tot_ibi',
 ```
 En el caso de que no se defina ninguna función personalizada y el escalado de flannery tenga el valor false o no se añada como parámetro al constructor se utilizará el escalado absoluto.
 ```javascript
-let proportionalStyle = new M.style.Proportional('tot_ibi', 
+let proportionalStyle = new IDEE.style.Proportional('tot_ibi', 
                                                  sizeMin, 
                                                  sizeMax,
                                                  estiloPunto, 
                                                  null, 
                                                  {flannery: false});
 
-let proportionalStyle = new M.style.Proportional('tot_ibi', sizeMin, sizeMax);
+let proportionalStyle = new IDEE.style.Proportional('tot_ibi', sizeMin, sizeMax);
 ```
 
 ## vendorOptions
 Permite cargar estilos de la librería base.  
 
 ```javascript
-new M.style.Proportional('total_to', 10, 50, 
-  new M.style.Point(undefined, new ol.style.Style(
+new IDEE.style.Proportional('total_to', 10, 50, 
+  new IDEE.style.Point(undefined, new ol.style.Style(
   {
     image: new ol.style.Circle(
       {
