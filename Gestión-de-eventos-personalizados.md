@@ -1,6 +1,6 @@
 ### Eventos de interacción controles personalizados
 
-Para poder realizar la gestión de eventos en controles personalizados, es muy importante crear una función que sea lo que se añada al evento de la API-CNIG, por lo tanto, el primer paso será definir esta función con la funcionad que se quiera realizar en el evento indicado
+Para poder realizar la gestión de eventos en controles personalizados, es muy importante crear una función que sea lo que se añada al evento de la API-IDEE, por lo tanto, el primer paso será definir esta función con la funcionad que se quiera realizar en el evento indicado
 
 
 1./ Se añade la función
@@ -9,8 +9,8 @@ Para poder realizar la gestión de eventos en controles personalizados, es muy i
 // 1. Creamos una función que nos añadirá al evento está función
         let myFunctionProcesses = function(e){
             console.log(e)
-            // Hacemos una petición get con M.remote indicando la URL de catastro y los parámetros a enviar
-            M.remote.post("https://api-processes.idee.es/processes/getElevation/execution",
+            // Hacemos una petición get con IDEE.remote indicando la URL de catastro y los parámetros a enviar
+            IDEE.remote.post("https://api-processes.idee.es/processes/getElevation/execution",
             {
                 "inputs": {
                     "crs": 3857,
@@ -31,9 +31,9 @@ Para poder realizar la gestión de eventos en controles personalizados, es muy i
                     </tr>
                 </table>
                 `
-                // M.dialog.info( htmlPersonalizado, 'Mensaje de información', 1);
+                // IDEE.dialog.info( htmlPersonalizado, 'Mensaje de información', 1);
 
-                // M.toast.info('Notificación informativa, cod_prov: '+features[0].getAttribute('cod_prov'), 1, 6000); 
+                // IDEE.toast.info('Notificación informativa, cod_prov: '+features[0].getAttribute('cod_prov'), 1, 6000); 
 
 
                 // Creamos un objeto Tab (pestaña)
@@ -46,7 +46,7 @@ Para poder realizar la gestión de eventos en controles personalizados, es muy i
                 // permitiendo la visualización de la misma, para un video añadir la etiqueta HTML VIDEO, enlace PDF en etiqueta HTML IFRAME... (*)
                 };
                 // Creamos el Popup
-                popup = new M.Popup();
+                popup = new IDEE.Popup();
                 // Añadimos la pestaña al popup
                 popup.addTab(featureTabOpts);
                 // Finalmente se añade al mapa, especificando las coordenadas
@@ -58,7 +58,7 @@ Para poder realizar la gestión de eventos en controles personalizados, es muy i
 2./ Construimos el control y la vista del mismo
 ```javascript  
 // 2. Se crea un control, primer parámetro la implementación del control, segundo parámetro el nombre del control
-        const control = new M.Control(new M.impl.Control(), 'ControlPrueba');
+        const control = new IDEE.Control(new IDEE.impl.Control(), 'ControlPrueba');
 
         control.createView = (map) => {
 
@@ -71,10 +71,10 @@ Para poder realizar la gestión de eventos en controles personalizados, es muy i
 
 ```javascript  
 // 3. Creamos panel y lo añadimos al mapa
-        const panelExtra = new M.ui.Panel('toolsExtra', {
+        const panelExtra = new IDEE.ui.Panel('toolsExtra', {
             "className": 'm-herramienta',
             "collapsedButtonClass": 'm-tools',
-            "position": M.ui.position.TL
+            "position": IDEE.ui.position.TL
         });
         panelExtra.addControls([control]);
         mapajs.addPanels([panelExtra]);
@@ -98,18 +98,18 @@ Para poder realizar la gestión de eventos en controles personalizados, es muy i
         }
 
         control.activate = () => {
-            M.toast.success('Activado'); 
+            IDEE.toast.success('Activado'); 
             console.log('Activado');
             // añadimos el evento al mapa
-            mapajs.on(M.evt.CLICK, myFunctionProcesses );
+            mapajs.on(IDEE.evt.CLICK, myFunctionProcesses );
             document.querySelector('.buttonHerramienta').classList.add("activated");
         }
 
         control.deactivate = () => {
-            M.toast.info('Desactivado'); 
+            IDEE.toast.info('Desactivado'); 
             console.log('Desactivado');
             // desactivamos el evento
-            mapajs.un(M.evt.CLICK, myFunctionProcesses );
+            mapajs.un(IDEE.evt.CLICK, myFunctionProcesses );
             document.querySelector('.buttonHerramienta').classList.remove("activated");
         }
 
