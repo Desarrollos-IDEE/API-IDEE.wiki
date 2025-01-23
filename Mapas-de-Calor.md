@@ -3,7 +3,7 @@ Los **mapas de calor** o **heatmaps** son mapas que muestran _la intensidad rela
 ![heatmap](https://user-images.githubusercontent.com/50570110/212694060-4a4a509c-7924-44f9-b6cb-0d897083fcab.png)
 
 ```javascript
-let style = new M.style.Heatmap(peso, {options});
+let style = new IDEE.style.Heatmap(peso, {options});
 ```
 
 | Parámetro | Descripción |
@@ -13,20 +13,20 @@ let style = new M.style.Heatmap(peso, {options});
 
 Ejemplos:
 ```javascript
-let style = new M.style.Heatmap();
-let styleO = new M.style.Heatmap(null, {
+let style = new IDEE.style.Heatmap();
+let styleO = new IDEE.style.Heatmap(null, {
       gradient: ['blue', 'cyan', 'green', 'yellow', 'orange', 'red']
 });
-let styleT = new M.style.Heatmap('temperatura', {
+let styleT = new IDEE.style.Heatmap('temperatura', {
       blur: 15,
       radius: 10,
       gradient: ['blue', 'cyan', 'green', 'yellow', 'orange', 'red'],
 });
 ```
 Los valores por defecto para los parámetros opcionales están establecidos en las siguientes constantes: 
-* M.style.Heatmap.DEFAULT_OPTIONS.radius = 10
-* M.style.Heatmap.DEFAULT_OPTIONS.blur = 15
-* M.style.Heatmap.DEFAULT_OPTIONS.gradient = ["#00f", "#0ff", "#0f0", "#ff0", "#f00"]
+* IDEE.style.Heatmap.DEFAULT_OPTIONS.radius = 10
+* IDEE.style.Heatmap.DEFAULT_OPTIONS.blur = 15
+* IDEE.style.Heatmap.DEFAULT_OPTIONS.gradient = ["#00f", "#0ff", "#0f0", "#ff0", "#f00"]
 
 ## vendorOptions
 Permite cargar estilos de la librería base.  
@@ -41,5 +41,5 @@ Permite cargar estilos de la librería base.
     }
   });
 
-new M.style.Heatmap('u_cod_prov', undefined, heatmapLayer);
+new IDEE.style.Heatmap('u_cod_prov', undefined, heatmapLayer);
 ```
