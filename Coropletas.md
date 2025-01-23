@@ -12,7 +12,7 @@ Puesto que definir cada uno de los rangos, y establecer un estilo para cada uno 
 
 El uso más común sería: 
 ```javascript
-let choropleth = new M.style.Choropleth(valueField, 
+let choropleth = new IDEE.style.Choropleth(valueField, 
                                         [firstColor, lastColor], 
                                         quantification); 
 ```
@@ -23,19 +23,19 @@ Dónde:
 | **valueField** | {string} - atributo que contiene el dato (tiene que ser un valor numérico) |
 | **firstColor** | {string} - color del rango inferior (opcional) |
 | **lastColor** | {string} - color del rango superior (opcional) |
-| **quantification** | {M.style.quantification \| function()} - algoritmo de cuantificación y número de rangos. Puede ser una función personalizada o utilizar las ya definidas `M.style.quantification.JENKS(rangos)`, `M.style.quantification.QUANTILE(rangos)`, `M.style.quantification.EQUAL_INTERVAL(rangos)`, `M.style.quantification.MEDIA_SIGMA(rangos)`,`M.style.quantification.ARITHMETIC_PROGRESSION(rangos)`, `M.style.quantification.GEOMETRIC_PROGRESSION(rangos)` (opcional) |
+| **quantification** | {IDEE.style.quantification \| function()} - algoritmo de cuantificación y número de rangos. Puede ser una función personalizada o utilizar las ya definidas `IDEE.style.quantification.JENKS(rangos)`, `IDEE.style.quantification.QUANTILE(rangos)`, `IDEE.style.quantification.EQUAL_INTERVAL(rangos)`, `IDEE.style.quantification.MEDIA_SIGMA(rangos)`,`IDEE.style.quantification.ARITHMETIC_PROGRESSION(rangos)`, `IDEE.style.quantification.GEOMETRIC_PROGRESSION(rangos)` (opcional) |
 
 >💡 Como se puede observar, el _firstColor_ y _lastColor_ van dentro de un array. Esto es para permitir poder definir tantos estilos (_M.style_) como rangos se quieran en lugar de pasar únicamente los colores extremos, ignorando en este caso los rangos pasados al algoritmo de cuantificación.
 
 Un ejemplo completo de un mapa de coropletas, sería tan sencillo como: 
 ```javascript
 //creación del mapa
-let mapajs = M.map({
+let mapajs = IDEE.map({
   'container': 'map'
 });
 
 // creación de la capa
-let lyProv = new M.layer.WFS({
+let lyProv = new IDEE.layer.WFS({
   name: "Provincias",
   url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/wfs?",
   name: "Provincias",
@@ -44,23 +44,23 @@ let lyProv = new M.layer.WFS({
 });
 
 // se crea el estilo y se aplica a la capa
-let choropleth = new M.style.Choropleth(
+let choropleth = new IDEE.style.Choropleth(
                      'u_cod_prov', 
                      ['#000000', '#008000', '#FFFFFF'], 
-                     M.style.quantification.JENKS(4));
+                     IDEE.style.quantification.JENKS(4));
 lyProv.setStyle(choropleth);
 
 //se añade la capa al mapa
 mapajs.addLayers(lyProv);
 ```
-* API-CNIG permite simplificar aún más la generación del coropleta, obviando los parámetros opcionales. De esta forma, se establecerá un escala de 5 rangos, de rojo claro a rojo oscuro, calculados mediante JENKS:
+* API-IDEE permite simplificar aún más la generación del coropleta, obviando los parámetros opcionales. De esta forma, se establecerá un escala de 5 rangos, de rojo claro a rojo oscuro, calculados mediante JENKS:
 ```javascript
-let choropleth = new M.style.Choropleth(valueField); 
+let choropleth = new IDEE.style.Choropleth(valueField); 
 ```
 * En caso de que queramos pasar directamente los rangos de clasificación, la función que tenemos que definir es tan simple como la siguiente:
 ```javascript
 var rangos_usuario = [10, 20, 30, 40, 50];
-let choropleth = new M.style.Choropleth("u_cod_prov", ["red", "blue"], () => rangos_usuario);
+let choropleth = new IDEE.style.Choropleth("u_cod_prov", ["red", "blue"], () => rangos_usuario);
 layer.setStyle(choropleth);
 ```
 
@@ -71,18 +71,3 @@ No permite vendorOptions
 Ejemplos:
 - [Aplicar estilo corpletas](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/estiloCoropletas01.html)
 - [Aplicar estilo mediante función a capa WFS](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/estiloCoropletas02.html)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
