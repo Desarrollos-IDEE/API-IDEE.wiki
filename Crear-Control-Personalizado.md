@@ -6,7 +6,7 @@ Para llegar a ello, se siguen los siguientes pasos:
 
 ```JS
     // 1. Se crea un control, primer parámetro la implementación del control, segundo parámetro el nombre del control
-    const control = new M.Control(new M.impl.Control(), 'ControlPrueba');
+    const control = new IDEE.Control(new IDEE.impl.Control(), 'ControlPrueba');
 ```
 
 2./ Se sobrescribe el método createview, que es el que tiene la lógica del control. Tiene la peculiaridad de que tiene que devolver un objeto html. Cuando un control se integra en un panel, el contenido del panel se añade a partir de este html del control.
@@ -31,7 +31,7 @@ Para llegar a ello, se siguen los siguientes pasos:
 
 ```JS
     // 3. Se añade el control al panel
-    const mapajs = M.map({
+    const mapajs = IDEE.map({
       container: 'mapjs',
     });
     mapajs.addControls(control);
@@ -46,7 +46,7 @@ control.getHelp = () => {
     title: 'Mi Control Personalizado',
     content: new Promise((success) => {
       let html = '<div><p>Información del control</p></div>';
-      html = M.utils.stringToHtml(html);
+      html = IDEE.utils.stringToHtml(html);
       success(html);
     }),
   };
@@ -56,7 +56,7 @@ control.getHelp = () => {
 2./ Añadir el plugin de ayuda (Help) al mapa. 
 ```JS
 
-const help = new M.plugin.Help({});
+const help = new IDEE.plugin.Help({});
 mapajs.addPlugin(help);
 
 // Una vez el plugin esté añadido al mapa, añadimos a la lista de controles el control personalizado      
