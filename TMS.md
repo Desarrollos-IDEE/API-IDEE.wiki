@@ -12,7 +12,7 @@ Se pueden construir de varias maneras.
 1.- Añadiéndolas en el constructor del mapa. Modo cadena:
 
 ```javascript
-const mapa = M.map({
+const mapa = IDEE.map({
   container: 'map',
   getfeatureinfo: 'plain',
   projection: 'EPSG:3857*m',
@@ -26,7 +26,7 @@ const mapa = M.map({
 2.- O añadiéndolas con el método correspondiente (addTMS/addLayers). Ejemplo en modo objeto:
 
 ```javascript
-const tms = new M.layer.TMS({
+const tms = new IDEE.layer.TMS({
   url: 'https://tms-ign-base.idee.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg',
   name: 'TMSBaseIGN',
   visibility: true,
@@ -63,7 +63,7 @@ Donde:
 
 Ejemplo vendorOptions:
 ```javascript
-new M.layer.TMS({}, {
+new IDEE.layer.TMS({}, {
   minZoom: 5,
 }, {
   source: new ol.source.XYZ({
@@ -77,7 +77,7 @@ new M.layer.TMS({}, {
 
 ### Ejemplo completo de creación de capa TMS:
 ```javascript
-const layer = new M.layer.TMS({
+const layer = new IDEE.layer.TMS({
   url: 'https://tms-ign-base.idee.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg',
   name: 'TMSBaseIGN',
   visibility: true,
