@@ -1,7 +1,7 @@
-La API-CNIG permite visualizar la capa de [Open Street Map](https://www.openstreetmap.org/), para esto se tiene que pasar "OSM" como valor del parámetro "layers". Al hacerlo, se añadirá automáticamente al mapa un mensaje de atribución, tal como [requiere legalmente su uso](https://www.openstreetmap.org/copyright):
+La API-IDEE permite visualizar la capa de [Open Street Map](https://www.openstreetmap.org/), para esto se tiene que pasar "OSM" como valor del parámetro "layers". Al hacerlo, se añadirá automáticamente al mapa un mensaje de atribución, tal como [requiere legalmente su uso](https://www.openstreetmap.org/copyright):
 
 ```JavaScript
-const map = M.map({
+const map = IDEE.map({
   container: 'mapjs',
   layers: ['OSM'],
 });
@@ -11,7 +11,7 @@ Aunque se reproyecta automáticamente a cualquier otra proyección, se recomiend
 Ejemplo cargando OSM:
 ```JavaScript
 // Se carga la capa en la creación del mapa.
-const map = M.map({
+const map = IDEE.map({
   container: 'mapjs',
   layers: ['OSM'],
   projection: "EPSG:3857*m"
@@ -20,7 +20,7 @@ const map = M.map({
 
 Ejemplo cargando capa OSM como objeto:
 ```JavaScript
-const layer = new M.layer.OSM({
+const layer = new IDEE.layer.OSM({
     name: 'OSM',
     legend: 'OSM',
     transparent: true,
@@ -53,7 +53,7 @@ Donde:
 * **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad).  
  Ejemplo vendorOptions:
 ```javascript
-new M.layer.OSM({}, {}, {
+new IDEE.layer.OSM({}, {}, {
   source: new ol.source.OSM({
     url: 'https://a.tile.openstreetmap.org/{z}/{x}/{y}.png',
   }),
@@ -62,7 +62,7 @@ new M.layer.OSM({}, {}, {
 
 ### Ejemplo completo de creación de capa OSM:
 ```javascript
-const layer = new M.layer.OSM({
+const layer = new IDEE.layer.OSM({
    name: 'OSM',
    legend: 'OSM',
    transparent: true,
