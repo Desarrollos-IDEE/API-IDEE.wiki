@@ -1,6 +1,6 @@
 En esta página vamos a guiar paso por paso cómo crear un panel y añadir una funcionalidad (cómo crear una extensión personalizada). En resumen, lo que tendremos que hacer es añadir el CSS necesario para establecer el estilo del resto de extensiones que tiene la APICNIG, añadir la estructura genérica interna de las extensiones y añadir una funcionalidad a través de una función de javascript. Los pasos a seguir para al creación de un panel personalizado son los siguientes:
 
-1./ Añadimos el código CSS que en la etiqueta < style > dentro del < head > . Esta parte le dará el mismo aspecto de estilo que el resto de extensiones de la API-CNIG:
+1./ Añadimos el código CSS que en la etiqueta < style > dentro del < head > . Esta parte le dará el mismo aspecto de estilo que el resto de extensiones de la API-IDEE:
 
 ```CSS
 
@@ -79,11 +79,11 @@ En esta página vamos a guiar paso por paso cómo crear un panel y añadir una f
 
 ```JS
 
-    const panelExtra = new M.ui.Panel('toolsExtra', {
+    const panelExtra = new IDEE.ui.Panel('toolsExtra', {
       "collapsible": true,
       "className": 'g-herramienta',
       "collapsedButtonClass": 'm-tools',
-      "position": M.ui.position.TL
+      "position": IDEE.ui.position.TL
     });
 ```
 
@@ -133,7 +133,7 @@ En esta página vamos a guiar paso por paso cómo crear un panel y añadir una f
     botonDemo.title="Hola, esto es un botón que hace un aviso"
 
     var botonDemoFunc = () => {
-      M.dialog.success('Le has dado al botón', 'ÉXITO');
+      IDEE.dialog.success('Le has dado al botón', 'ÉXITO');
     }
 
     botonDemo.onclick = botonDemoFunc
