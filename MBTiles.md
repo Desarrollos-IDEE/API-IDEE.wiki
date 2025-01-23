@@ -8,7 +8,7 @@ Para visualizar capas MBTiles, se pueden:
 
 1.- Añadir en el constructor del mapa, tanto en modo cadena como objeto:
 ```javascript
-const mapa = M.map({
+const mapa = IDEE.map({
   container: "map",
   center: { x: -965497.2717184591, y: 4166095.580546307 },
   zoom: 5,
@@ -16,12 +16,12 @@ const mapa = M.map({
   layers: ["tipoCapa*nombreLeyenda*urlServicio*nombreCapa*Transparente*Visible*opacidad*maxZoomLevel*maxExtent*tileSize"] // Parametrización capas mbtiles**
 });
 ```
-**[Parametrización capa mbtiles](https://github.com/IGN-CNIG/API-CNIG/wiki/5.1.-Parametrizaci%C3%B3n-API-REST#:~:text=10*json*eyJwYXJhbWV0ZXJzIjpbeyJyYWRpdXMiOjUsImZpbGwiOnsiY29sb3IiOiJvcmFuZ2UiLCJvcGFjaXR5IjoiMC44In0sInN0cm9rZSI6eyJjb2xvciI6InJlZCIsIndpZHRoIjoxfX1dLCJkZXNlcmlhbGl6ZWRNZXRob2QiOiIoKHNlcmlhbGl6ZWRQYXJhbWV0ZXJzKSA9PiBNLnN0eWxlLlNpbXBsZS5kZXNlcmlhbGl6ZShzZXJpYWxpemVkUGFyYW1ldGVycywgJ00uc3R5bGUuUG9pbnQnKSkifQ%3D%3D-,Capa%20MBTiles,-tipoCapa%3A%20MBTiles)
+**[Parametrización capa mbtiles](https://github.com/Desarrollos-IDEE/API-IDEE/wiki/5.1.-Parametrizaci%C3%B3n-API-REST#:~:text=10*json*eyJwYXJhbWV0ZXJzIjpbeyJyYWRpdXMiOjUsImZpbGwiOnsiY29sb3IiOiJvcmFuZ2UiLCJvcGFjaXR5IjoiMC44In0sInN0cm9rZSI6eyJjb2xvciI6InJlZCIsIndpZHRoIjoxfX1dLCJkZXNlcmlhbGl6ZWRNZXRob2QiOiIoKHNlcmlhbGl6ZWRQYXJhbWV0ZXJzKSA9PiBNLnN0eWxlLlNpbXBsZS5kZXNlcmlhbGl6ZShzZXJpYWxpemVkUGFyYW1ldGVycywgJ00uc3R5bGUuUG9pbnQnKSkifQ%3D%3D-,Capa%20MBTiles,-tipoCapa%3A%20MBTiles)
 
 2.- O añadiéndolas con el método correspondiente (addLayers/addMBTiles). Ejemplo:
 ```javascript
 // Crear una capa MBTiles a partir de una url
-const mbtile = new M.layer.MBTiles({
+const mbtile = new IDEE.layer.MBTiles({
   name: 'mbtiles',
   legend: 'CapaMbtiles',
   url: './sierra_nieves.mbtiles',
@@ -77,7 +77,7 @@ const loadTile = (tile) => {
   });
 }
 
-new M.layer.MBTiles({}, {
+new IDEE.layer.MBTiles({}, {
   crossOrigin: true,
 }, {
   source: new ol.source.XYZ({
@@ -96,7 +96,7 @@ new M.layer.MBTiles({}, {
 
 ### Ejemplo completo de creación de capa MBTiles:
 ```javascript
-const mbtile = new M.layer.MBTiles({
+const mbtile = new IDEE.layer.MBTiles({
   name: 'mbtiles',
   legend: 'Capa',
   url: './sierra_nieves.mbtiles',
@@ -113,7 +113,7 @@ const mbtile = new M.layer.MBTiles({
 
 Este ejemplo hace uso de una función personalizada para la carga de los _tiles_ recibiendo las coordenadas x,y,z y devolviendo una promesa con la imagen en base64 o la URL de dicha imagen para esas coordenadas.
 ```javascript
-const mbtile = new M.layer.MBTiles({
+const mbtile = new IDEE.layer.MBTiles({
   name: 'mbtilesLoadFunction',
   legend: 'Capa personalizada MBTiles',
   tileLoadFunction: (z, x, y) => {
