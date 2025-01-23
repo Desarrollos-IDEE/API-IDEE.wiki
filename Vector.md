@@ -1,0 +1,81 @@
+Las capas de tipo Vector son la base de todas las capas vectoriales, de esta capa heredan todas las capas vectoriales de la API-CNIG.
+```JavaScript
+const capaVectorial = new M.layer.Vector({ 
+      name: 'capaVectorial',
+      legend: 'Capa Vector'
+});
+```
+Para añadir los objetos geográficos (features) a la capa, se tienen que crear con [M.Feature](https://github.com/IGN-CNIG/API-CNIG/wiki/features) e incluirlo a la capa utilizando el método ```addFeatures()```. 
+```JavaScript
+// Creamos feature
+const feature= new M.Feature("featurePrueba002", {
+                  "type": "Feature",
+                  "id": "prueba_pol_wfst.1985",
+                  "geometry": {
+                    "type": "Polygon",
+                    "coordinates": [
+                        [
+                          [263770.72265536943,4085361.4590256726],
+                          [230910.00600234355,4031901.3328427672],
+                          [288293.77947248437,4017678.0840030923],
+                          [263770.72265536943,4085361.4590256726]
+                        ]
+                      ]
+                  },
+                  "geometry_name": "geometry",
+                  "properties": {
+                    "cod_ine_municipio": "41091", 
+                    "cod_ine_provincia": "-", 
+                    "area": 1234,
+                    "perimetro": 345, 
+                    "cod_ine_comunidad": "-",
+                    "nombre": "feature2",
+                    "nom_provincia": "Cádiz",
+                    "alias": "f2",
+                    "nom_ccaa": "Andalucía"
+                  }
+              });
+// lo añadimos a la capa
+capaVectorial.addFeatures([feature])
+```
+ ⚠️  Las capas Vector son unas capas vectoriales básicas, **no tienen el parámetro extract**. El parámetro extract en las capas vectoriales activa la consulta por click en el objeto geográfico.
+
+ ⚠️  Las capas Vector deben de estar previamente cargadas en el mapa antes de añadir los objetos geográficos.
+
+Parámetros:
+* **name**: nombre de la capa.
+* **legend**: leyenda de la capa.
+* **maxExtent**: Restringe la visibilidad de la capa a una extensión.
+* **infoEventType**: _Opcional_ Parametriza el método de activación del popup para obtener la información de una feature ('click' / 'hover'), por defecto 'click'.
+* **attribution**: Atribución de la capa.
+  * name. Nombre de la atribución
+  * description. Descripción de la atribución.
+  * url. URL de la atribución.
+  * contentAttributions. Atribuciones por objetos geográficos, por defecto vacío. 
+  * contentType. Tipo de url de “contentAttributions” (KML o GeoJSON).
+* **options**: Estas opciones se mandarán a la implementación de la capa.
+  * style. Define el estilo de la capa.
+  * predefinedStyles: Estilos predefinidos para la capa, aparecen en el selector de capas "LayerSwitcher" para cambiar el estilo de la capa.
+  * minZoom. Zoom mínimo aplicable a la capa.
+  * maxZoom. Zoom máximo aplicable a la capa.
+  * visibility. Define si la capa es visible o no. Verdadero por defecto.
+  * displayInLayerSwitcher. Indica si la capa se muestra en el selector de capas.
+  * opacity. Opacidad de capa, por defecto 1.
+
+### Ejemplo completo de creación de capa Vector:
+```javascript
+const capaVectorial = new M.layer.Vector({
+  name: 'capaVectorial'
+}, {
+  // aplica un estilo a la capa
+  style: new M.style.Point({
+    radius: 5,
+    fill: {
+      color: 'red'
+    }
+  }),
+  minZoom: 10 // zoom mínimo aplicable a la capa
+});
+```
+Ejemplo:
+- [Carga de una capa vectorial](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/Capas_vector.html)
