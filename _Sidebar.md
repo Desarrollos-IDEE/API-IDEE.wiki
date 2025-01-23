@@ -1,8 +1,8 @@
 [**1.INICIO**](Home)   
-&nbsp; &nbsp;[**1.1. Componentes de la API-CNIG**](1.1.-Componentes-de-la-API-CNIG)  
+&nbsp; &nbsp;[**1.1. Componentes de la API-IDEE**](1.1.-Componentes-de-la-API-IDEE)  
 &nbsp; &nbsp;[**1.2. Documentación y Puntos de acceso**](1.2.-Documentación-y-Puntos-de-acceso)  
 &nbsp; &nbsp;[**1.3. Primeros pasos**](1.3.-Primeros-pasos)  
-&nbsp; &nbsp;[**1.4. Diagrama API CNIG**](1.4.-Diagrama-API-CNIG)  
+&nbsp; &nbsp;[**1.4. Diagrama API IDEE**](1.4.-Diagrama-API-IDEE)  
 <div>
 <b><a href=2.-Mapa>2. MAPA</b>   
 <details style="margin-bottom: 0px">
@@ -121,15 +121,14 @@
 [**8. PROCESO DE VERSIONADO**](8.-Versionado)  
 
 [**9. GUÍA DE DESARROLLO**](9.-Guía-de-desarrollo)  
-&nbsp;  [**> Guía para colaborar en el repositorio**](https://github.com/IGN-CNIG/API-CNIG/wiki/Gu%C3%ADa-para-colaborar-en-repositorio)       
-&nbsp;  [**> Guía para el desarrollo de API-CNIG**](https://github.com/IGN-CNIG/API-CNIG/wiki/Gu%C3%ADa-para-el-desarrollo-de-API-CNIG)    
-&nbsp;  [**&#187; Tutorial desarrollo del núcleo de API-CNIG - (Cliente)**](Tutorial-desarrollo-del-núcleo-de-API-CNIG---(Cliente))  
-&nbsp;  [**> Guía de desarrollo de componentes**](https://github.com/IGN-CNIG/API-CNIG/wiki/Gu%C3%ADa-de-desarrollo-componentes)  
-&nbsp;  [**&#187; Tutorial desarrollo del núcleo de API-CNIG - (Servidor)**](Tutorial-desarrollo-del-núcleo-de-API-CNIG---(Servidor))  
-&nbsp;  [**> Guía de desarrollo de plugins**](https://github.com/IGN-CNIG/API-CNIG/wiki/Gu%C3%ADa-de-desarrollo-plugins)  
+&nbsp;  [**> Guía para el desarrollo de API-IDEE**](https://github.com/Desarrollos-IDEE/API-IDEE/wiki/Gu%C3%ADa-para-el-desarrollo-de-API-IDEE)    
+&nbsp;  [**&#187; Tutorial desarrollo del núcleo de API-IDEE - (Cliente)**](Tutorial-desarrollo-del-núcleo-de-API-IDEE---(Cliente))  
+&nbsp;  [**> Guía de desarrollo de componentes**](https://github.com/Desarrollos-IDEE/API-IDEE/wiki/Gu%C3%ADa-de-desarrollo-componentes)  
+&nbsp;  [**&#187; Tutorial desarrollo del núcleo de API-IDEE - (Servidor)**](Tutorial-desarrollo-del-núcleo-de-API-IDEE---(Servidor))  
+&nbsp;  [**> Guía de desarrollo de plugins**](https://github.com/Desarrollos-IDEE/API-IDEE/wiki/Gu%C3%ADa-de-desarrollo-plugins)  
 &nbsp;  [**&#187; Tutorial desarrollo de plugins ya creados**](Tutorial-desarrollo-de-plugins-ya-creados)  
 &nbsp;  [**&#187; Tutorial desarrollo de nuevos plugins**](Tutorial-desarrollo-de-nuevos-plugins)  
-&nbsp;  [**> Guía de desarrollo de visualizadores con React**](https://github.com/IGN-CNIG/API-CNIG/wiki/Gu%C3%ADa-de-desarrollo-de-visualizadores-con-React)   
+&nbsp;  [**> Guía de desarrollo de visualizadores con React**](https://github.com/Desarrollos-IDEE/API-IDEE/wiki/Gu%C3%ADa-de-desarrollo-de-visualizadores-con-React)   
    
-&nbsp;  [**> Compilación proyecto API-CNIG**](https://github.com/IGN-CNIG/API-CNIG/wiki/Compilacion-API-CNIG)     
+&nbsp;  [**> Compilación proyecto API-IDEE**](https://github.com/Desarrollos-IDEE/API-IDEE/wiki/Compilacion-API-IDEE)     
 
