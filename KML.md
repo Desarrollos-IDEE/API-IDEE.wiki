@@ -1,4 +1,4 @@
-**KML** (**K**eyhole **M**arkup **L**anguage). KML es un lenguaje de marcado basado en XML para representar datos geográficos en tres dimensiones. Fue desarrollado para ser manejado con Google Earth (originalmente Keyhole antes de ser adquirido por Google) y su gramática contiene muchas similitudes con la de GML.
+**KML** (**K**eyhole **IDEE**arkup **L**anguage). KML es un lenguaje de marcado basado en XML para representar datos geográficos en tres dimensiones. Fue desarrollado para ser manejado con Google Earth (originalmente Keyhole antes de ser adquirido por Google) y su gramática contiene muchas similitudes con la de GML.
 
 Las capas KML pueden ser estáticas o dinámicas
 * **estática**: fichero servido a través de un servidor de aplicaciones
@@ -8,7 +8,7 @@ Hay varias formas de añadir capas KML en el API:
 
 1.- En el constructor del mapa:
 ``` javascript 
-const mapajs = M.map({
+const mapajs = IDEE.map({
 	  container:"map",
           controls: ['backgroundlayers'],
           projection: 'EPSG:3857*m',
@@ -19,7 +19,7 @@ const mapajs = M.map({
 ``` javascript
 
 //modo objeto
-const kml = new M.layer.KML({
+const kml = new IDEE.layer.KML({
                 url: 'https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml',
                 name: "capaKML",
                 extract: true
@@ -66,7 +66,7 @@ console.log(capa.extract); // muestra el estado de la propiedad
   * extractStyles. Extrae estilos del KML.
 * **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). Ejemplo vendorOptions:
 ```javascript
-new M.layer.KML({}, {
+new IDEE.layer.KML({}, {
   minZoom: 5,
 }, {
   source: new olsource.Vector({
@@ -77,7 +77,7 @@ new M.layer.KML({}, {
 ```
 ### Ejemplo completo de creación de capa KML:
 ``` javascript
-const delegaciones = new M.layer.KML({
+const delegaciones = new IDEE.layer.KML({
   url: 'https://www.ign.es/web/resources/delegaciones/DelegacionesIGN-APICNIG.kml',
   name: "capaKML",
 }, {
