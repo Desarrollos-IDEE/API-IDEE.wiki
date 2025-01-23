@@ -25,7 +25,7 @@ Dónde:
 | **lastColor** | {string} - color del rango superior (opcional) |
 | **quantification** | {IDEE.style.quantification \| function()} - algoritmo de cuantificación y número de rangos. Puede ser una función personalizada o utilizar las ya definidas `IDEE.style.quantification.JENKS(rangos)`, `IDEE.style.quantification.QUANTILE(rangos)`, `IDEE.style.quantification.EQUAL_INTERVAL(rangos)`, `IDEE.style.quantification.MEDIA_SIGMA(rangos)`,`IDEE.style.quantification.ARITHMETIC_PROGRESSION(rangos)`, `IDEE.style.quantification.GEOMETRIC_PROGRESSION(rangos)` (opcional) |
 
->💡 Como se puede observar, el _firstColor_ y _lastColor_ van dentro de un array. Esto es para permitir poder definir tantos estilos (_M.style_) como rangos se quieran en lugar de pasar únicamente los colores extremos, ignorando en este caso los rangos pasados al algoritmo de cuantificación.
+>💡 Como se puede observar, el _firstColor_ y _lastColor_ van dentro de un array. Esto es para permitir poder definir tantos estilos (_IDEE.style_) como rangos se quieran en lugar de pasar únicamente los colores extremos, ignorando en este caso los rangos pasados al algoritmo de cuantificación.
 
 Un ejemplo completo de un mapa de coropletas, sería tan sencillo como: 
 ```javascript
