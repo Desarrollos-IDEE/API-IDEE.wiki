@@ -9,10 +9,10 @@ const olLayer = new ol.layer.Vector({
   }),
 });
 
-const GenericVector = new M.layer.GenericVector({}, {}, olLayer)
+const GenericVector = new IDEE.layer.GenericVector({}, {}, olLayer)
 
 // Instanciando la capa
-const map = M.map({
+const map = IDEE.map({
             container: 'map',
             layers: [GenericVector],
         });
@@ -27,7 +27,7 @@ const olLayer = new ol.layer.Vector({
   }),
 });
 
-const GenericVector = new M.layer.GenericVector({}, {}, olLayer)
+const GenericVector = new IDEE.layer.GenericVector({}, {}, olLayer)
 
 map.addLayers(GenericVector)
 ```
@@ -73,7 +73,7 @@ const olLayer = new ol.layer.Vector({
 });
 
 
-const generic = new M.layer.GenericVector({
+const generic = new IDEE.layer.GenericVector({
 // name: 'Nombre de prueba',
 // ids: '1,2',
 // cql: "nombre LIKE '%ada%'",
