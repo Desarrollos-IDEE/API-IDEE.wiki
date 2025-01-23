@@ -1,21 +1,21 @@
 ![5](https://www.ign.es/resources/viewer/images/logoApiCnig0.5.png)
 
 
-### **¿Qué es la API-CNIG?**
+### **¿Qué es la API-IDEE?**
 ###
 
-La API CNIG es una herramienta que permite integrar de una forma sencilla un visualizador de mapas interactivo en cualquier página web y configurarlo consumiendo servicios web WMS, WFS, ficheros KML, etc. Además, provee la capacidad de añadir una gran cantidad de herramientas y controles.
+La API IDEE es una herramienta que permite integrar de una forma sencilla un visualizador de mapas interactivo en cualquier página web y configurarlo consumiendo servicios web WMS, WFS, ficheros KML, etc. Además, provee la capacidad de añadir una gran cantidad de herramientas y controles.
 
-Para adaptarse a las necesidades de los usuarios y ser mucho más flexible, la API CNIG cuenta con dos APIs. De esta manera, es el propio usuario el que escoge la que más se adapte a sus necesidades:
+Para adaptarse a las necesidades de los usuarios y ser mucho más flexible, la API IDEE cuenta con dos APIs. De esta manera, es el propio usuario el que escoge la que más se adapte a sus necesidades:
 
-* Una [**API REST**](https://github.com/IGN-CNIG/API-CNIG/wiki/5.-API-REST) muy sencilla que permite incluir un visualizador interactivo en cualquier página web sin necesidad de disponer de conocimientos específicos en programación ni de SIG (Sistemas de Información Geográfica).  
+* Una [**API REST**](https://github.com/Desarrollos-IDEE/API-IDEE/wiki/5.-API-REST) muy sencilla que permite incluir un visualizador interactivo en cualquier página web sin necesidad de disponer de conocimientos específicos en programación ni de SIG (Sistemas de Información Geográfica).  
 
 * Una **API JavaScript** que permite crear desde visualizadores de mapas básicos hasta otros de mayor complejidad. 
 
-La API CNIG se presenta como una solución gratuita para la incorporación de clientes de mapas interactivos en nuestras páginas web muy fácilmente.
+La API IDEE se presenta como una solución gratuita para la incorporación de clientes de mapas interactivos en nuestras páginas web muy fácilmente.
 ###
 
-A continuación se muestra un ejemplo base completo de la explotación de la API JavaScript. Puede verse funcionando en el siguiente [enlace](https://componentes.cnig.es/api-core/visor.jsp).
+A continuación se muestra un ejemplo base completo de la explotación de la API JavaScript. Puede verse funcionando en el siguiente [enlace](https://componentes.cnig.es/api-idee/visor.jsp).
 
 ```html
 <!DOCTYPE html>
@@ -28,13 +28,13 @@ A continuación se muestra un ejemplo base completo de la explotación de la API
       <meta name="cnig" content="yes">
       <title>Visor base</title>
       <!-- Estilo de la API -->
-      <link type="text/css" rel="stylesheet" href="https://componentes.cnig.es/api-core/assets/css/apiign.ol.min.css">
+      <link type="text/css" rel="stylesheet" href="https://componentes.cnig.es/api-idee/assets/css/apiidee.ol.min.css">
       <!-- Estilos de los plugins añadidos -->
-      <link href="https://componentes.cnig.es/api-core/plugins/attributions/attributions.ol.min.css" rel="stylesheet" />
-      <link href="https://componentes.cnig.es/api-core/plugins/sharemap/sharemap.ol.min.css" rel="stylesheet" />
-      <link href="https://componentes.cnig.es/api-core/plugins/mousesrs/mousesrs.ol.min.css" rel="stylesheet" />
-      <link href="https://componentes.cnig.es/api-core/plugins/viewmanagement/viewmanagement.ol.min.css" rel="stylesheet" />
-      <link href="https://componentes.cnig.es/api-core/plugins/toc/toc.ol.min.css" rel="stylesheet" />
+      <link href="https://componentes.cnig.es/api-idee/plugins/attributions/attributions.ol.min.css" rel="stylesheet" />
+      <link href="https://componentes.cnig.es/api-idee/plugins/sharemap/sharemap.ol.min.css" rel="stylesheet" />
+      <link href="https://componentes.cnig.es/api-idee/plugins/mousesrs/mousesrs.ol.min.css" rel="stylesheet" />
+      <link href="https://componentes.cnig.es/api-idee/plugins/viewmanagement/viewmanagement.ol.min.css" rel="stylesheet" />
+      <link href="https://componentes.cnig.es/api-idee/plugins/toc/toc.ol.min.css" rel="stylesheet" />
       <style type="text/css">
          html,
          body {
@@ -49,18 +49,18 @@ A continuación se muestra un ejemplo base completo de la explotación de la API
       <!-- Contenedor principal del mapa -->
       <div id="mapjs" class="m-container"></div>
       <!-- Ficheros javascript de la API -->
-      <script type="text/javascript" src="https://componentes.cnig.es/api-core/vendor/browser-polyfill.js"></script>
-      <script type="text/javascript" src="https://componentes.cnig.es/api-core/js/apiign.ol.min.js"></script>
-      <script type="text/javascript" src="https://componentes.cnig.es/api-core/js/configuration.js"></script>
+      <script type="text/javascript" src="https://componentes.cnig.es/api-idee/vendor/browser-polyfill.js"></script>
+      <script type="text/javascript" src="https://componentes.cnig.es/api-idee/js/apiidee.ol.min.js"></script>
+      <script type="text/javascript" src="https://componentes.cnig.es/api-idee/js/configuration.js"></script>
       <!-- Ficheros  javascript de los plugins añadidos-->
-      <script type="text/javascript" src="https://componentes.cnig.es/api-core/plugins/attributions/attributions.ol.min.js"></script>
-      <script type="text/javascript" src="https://componentes.cnig.es/api-core/plugins/sharemap/sharemap.ol.min.js"></script>
-      <script type="text/javascript" src="https://componentes.cnig.es/api-core/plugins/viewmanagement/viewmanagement.ol.min.js"></script>
-      <script type="text/javascript" src="https://componentes.cnig.es/api-core/plugins/mousesrs/mousesrs.ol.min.js"></script>
-      <script type="text/javascript" src="https://componentes.cnig.es/api-core/plugins/toc/toc.ol.min.js"></script>
+      <script type="text/javascript" src="https://componentes.cnig.es/api-idee/plugins/attributions/attributions.ol.min.js"></script>
+      <script type="text/javascript" src="https://componentes.cnig.es/api-idee/plugins/sharemap/sharemap.ol.min.js"></script>
+      <script type="text/javascript" src="https://componentes.cnig.es/api-idee/plugins/viewmanagement/viewmanagement.ol.min.js"></script>
+      <script type="text/javascript" src="https://componentes.cnig.es/api-idee/plugins/mousesrs/mousesrs.ol.min.js"></script>
+      <script type="text/javascript" src="https://componentes.cnig.es/api-idee/plugins/toc/toc.ol.min.js"></script>
     
     <script type="text/javascript">
-        const map = M.map({
+        const map = IDEE.map({
             container: 'mapjs',
             controls: ['panzoom', 'scale*true', 'scaleline', 'rotate', 'location', 'backgroundlayers', 'getfeatureinfo'],
             zoom: 5,
@@ -69,21 +69,21 @@ A continuación se muestra un ejemplo base completo de la explotación de la API
             center: [-467062.8225, 4683459.6216],
         });
 
-        const layerinicial = new M.layer.WMS({
+        const layerinicial = new IDEE.layer.WMS({
             url: 'https://www.ign.es/wms-inspire/unidades-administrativas?',
             name: 'AU.AdministrativeBoundary',
             legend: 'Limite administrativo',
             tiled: false,
         }, {});
 
-        const layerUA = new M.layer.WMS({
+        const layerUA = new IDEE.layer.WMS({
             url: 'https://www.ign.es/wms-inspire/unidades-administrativas?',
             name: 'AU.AdministrativeUnit',
             legend: 'Unidad administrativa',
             tiled: false
         }, {});
 
-        const ocupacionSuelo = new M.layer.WMTS({
+        const ocupacionSuelo = new IDEE.layer.WMTS({
             url: 'https://wmts-mapa-lidar.idee.es/lidar',
             name: 'EL.GridCoverageDSM',
             legend: 'Modelo Digital de Superficies LiDAR',
@@ -92,7 +92,7 @@ A continuación se muestra un ejemplo base completo de la explotación de la API
         }, {});
 
 
-        const kml = new M.layer.KML({
+        const kml = new IDEE.layer.KML({
           url: 'https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml',
           name:  'delegacionesIGN',
           extract: false,
@@ -102,19 +102,19 @@ A continuación se muestra un ejemplo base completo de la explotación de la API
 
         map.addLayers([ocupacionSuelo, layerinicial, layerUA, kml]);
 
-        const pluginAttributions = new M.plugin.Attributions({
+        const pluginAttributions = new IDEE.plugin.Attributions({
             mode: 1,
             scale: 10000,
         });
 
-        const pluginShareMap = new M.plugin.ShareMap({
-            baseUrl: 'https://componentes.ign.es/api-core/',
+        const pluginShareMap = new IDEE.plugin.ShareMap({
+            baseUrl: 'https://componentes.ign.es/api-idee/',
             position: 'BR',
         });
 
-        const pluginViewManagement = new M.plugin.ViewManagement();
+        const pluginViewManagement = new IDEE.plugin.ViewManagement();
 
-        const pluginMouseSRS = new M.plugin.MouseSRS({
+        const pluginMouseSRS = new IDEE.plugin.MouseSRS({
             srs: 'EPSG:4326',
             label: 'WGS84',
             precision: 6,
@@ -122,7 +122,7 @@ A continuación se muestra un ejemplo base completo de la explotación de la API
             utmDecimalDigits: 2,
         });
 
-        const pluginTOC = new M.plugin.TOC({
+        const pluginTOC = new IDEE.plugin.TOC({
             collapsible: true,
             collapsed: true,
         });
