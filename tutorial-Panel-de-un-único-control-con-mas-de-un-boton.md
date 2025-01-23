@@ -1,4 +1,4 @@
-Para entender esta sección, primero hay que saber [Cómo crear un control](https://github.com/IGN-CNIG/API-CNIG/wiki/Crear-Control-Personalizado). Una vez se tiene el conocimiento sobre los controles, se va a explicar cómo crear un panel de un único control a través del siguiente ejemplo:
+Para entender esta sección, primero hay que saber [Cómo crear un control](https://github.com/Desarrollos-IDEE/API-IDEE/wiki/Crear-Control-Personalizado). Una vez se tiene el conocimiento sobre los controles, se va a explicar cómo crear un panel de un único control a través del siguiente ejemplo:
 
 1./ Se añade el CSS necesario para asignar el estilo al panel
 
@@ -110,18 +110,18 @@ Para entender esta sección, primero hay que saber [Cómo crear un control](http
 2./ Se crea un objeto panel y se añade al mapa
 
 ```JS
-    const mapajs = M.map({
+    const mapajs = IDEE.map({
       container: 'mapjs',
       zoom: 2,
       maxZoom: 20,
       minZoom: 0,
     });
 
-    const panelExtra = new M.ui.Panel('toolsExtra', {
+    const panelExtra = new IDEE.ui.Panel('toolsExtra', {
       "collapsible": true,
       "className": 'g-herramienta',
       "collapsedButtonClass": 'm-tools',
-      "position": M.ui.position.TL
+      "position": IDEE.ui.position.TL
     });
 
 
@@ -131,7 +131,7 @@ Para entender esta sección, primero hay que saber [Cómo crear un control](http
 3./ Se crea el control y se le añade el contenido que se mostrará en el panel
 
 ```JS
-      const control = new M.Control(new M.impl.Control(), 'ControlPrueba');
+      const control = new IDEE.Control(new IDEE.impl.Control(), 'ControlPrueba');
 
 
 
@@ -177,13 +177,13 @@ Para entender esta sección, primero hay que saber [Cómo crear un control](http
     }
 
     function myFunction2() {
-      M.dialog.info('Nombre del control: ' + control.name);
+      IDEE.dialog.info('Nombre del control: ' + control.name);
     }
 
     function myFunction3() {
-      M.toast.info('Nombre del control: ' + control.name);
+      IDEE.toast.info('Nombre del control: ' + control.name);
     }
 
-    M.utils.draggabillyPlugin(panelExtra, '#m-herramienta-title');
+    IDEE.utils.draggabillyPlugin(panelExtra, '#m-herramienta-title');
     panelExtra.addControls(control);
 ```
