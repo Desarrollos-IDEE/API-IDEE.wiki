@@ -16,7 +16,7 @@ Se pueden construir de varias maneras:
 1.- Añadiéndolas en el constructor del mapa. Modo cadena:
 
 ```javascript
-const mapa = M.map({
+const mapa = IDEE.map({
   container: 'map',
   getfeatureinfo: 'plain',
   projection: 'EPSG:3857*m',
@@ -29,7 +29,7 @@ const mapa = M.map({
 2.- Con el método correspondiente (addXYZ/addLayers). Modo objeto:
 
 ```javascript
-const xyz = new M.layer.XYZ({
+const xyz = new IDEE.layer.XYZ({
   url: 'https://tile.opentopomap.org/{z}/{x}/{y}.png',
   name: 'AtlasDeCresques',
   visibility: true,
@@ -64,7 +64,7 @@ Donde:
 * **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad).  
  Ejemplo vendorOptions:
 ```javascript
-new M.layer.XYZ({}, {
+new IDEE.layer.XYZ({}, {
   minZoom: 5,
   maxZoom: 10,
 }, {
@@ -78,7 +78,7 @@ new M.layer.XYZ({}, {
 ```
 ### Ejemplo completo de creación de capa XYZ:
 ```javascript
-const layer = new M.layer.XYZ({
+const layer = new IDEE.layer.XYZ({
   url: 'https://tile.opentopomap.org/{z}/{x}/{y}.png',
   name: 'AtlasDeCresques',
   visibility: true,
