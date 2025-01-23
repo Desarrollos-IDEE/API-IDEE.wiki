@@ -5,7 +5,7 @@ Para visualizar capas OGCAPIFeatures, se pueden:
 1.- Añadir en el constructor del mapa, tanto en modo cadena como objeto:  
 ``` javascript
 // Ejemplo de capas OGCAPIFeatures en modo cadena 
-const mapajs = M.map({
+const mapajs = IDEE.map({
   container: "map",
   center: { x: -965497.2717184591, y: 4166095.580546307 },
   zoom: 5,
@@ -16,7 +16,7 @@ const mapajs = M.map({
 2.- O añadiéndolas con el método correspondiente (addOGCAPIFeatures o addLayers):
 ``` javascript
 // Ejemplo de capas WFS en modo objeto
-const layer = new M.layer.OGCAPIFeatures({
+const layer = new IDEE.layer.OGCAPIFeatures({
   url: 'https://api-features.idee.es/collections/',
   name: 'falls',
   legend: 'Capa OGCAPIFeatures',
@@ -57,7 +57,7 @@ Donde:
 * **vendorOpts**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). 
 Ejemplo vendorOptions:
 ```javascript
-new M.layer.OGCAPIFeatures({}, {}, {
+new IDEE.layer.OGCAPIFeatures({}, {}, {
   source: new ol.source.Vector({
     format: new ol.format.GeoJSON(),
     url: 'https://api-features.idee.es/collections/portarea/items?f=json',
@@ -66,7 +66,7 @@ new M.layer.OGCAPIFeatures({}, {}, {
 ```
 ### Ejemplo completo de creación de capa OGCAPIFeatures:
 ```javascript
-const layer = new M.layer.OGCAPIFeatures({
+const layer = new IDEE.layer.OGCAPIFeatures({
   url: 'https://api-features.idee.es/collections/',
   name: 'falls',
   legend: 'Capa OGCAPIFeatures',
@@ -74,7 +74,7 @@ const layer = new M.layer.OGCAPIFeatures({
 }, {
   displayInLayerSwitcher: false, // no muestra capa en TOC
   // aplica un estilo a la capa
-  style: new M.style.Point({
+  style: new IDEE.style.Point({
     fill: {
       color: 'red',
     }
