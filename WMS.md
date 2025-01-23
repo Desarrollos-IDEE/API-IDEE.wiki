@@ -1,10 +1,10 @@
-**WMS** (**W**eb **M**ap **S**ervice)  
+**WMS** (**W**eb **IDEE**ap **S**ervice)  
 WMS devuelve un mapa en formato imagen de un conjunto de capas ráster o vectoriales. Permitiendo la personalización de las capas mediante estilos. Se trata de un mapa dínamico. Definido por una URL, el servicio puede ofrecer una o muchas capas, individuales o agrupadas, cada una con un nombre propio. Hay varias formas de añadir capas WMS:  
 
 1.- En el constructor del mapa:
 ``` javascript 
 // En modo cadena 
-  const map = M.map({
+  const map = IDEE.map({
             container: 'map',
             layers: ["WMS*Limite Administrativo*https://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeBoundary*false*true"],
             zoom: 5,
@@ -15,10 +15,10 @@ WMS devuelve un mapa en formato imagen de un conjunto de capas ráster o vectori
         });
 
 // Instanciando la capa
-const map2 = M.map({
+const map2 = IDEE.map({
             container: 'map',
             layers: [
-                new M.layer.WMS({
+                new IDEE.layer.WMS({
                     url: 'https://www.ign.es/wms-inspire/unidades-administrativas?',
                     name: 'AU.AdministrativeBoundary',
                     legend: 'Limite administrativo',
@@ -35,7 +35,7 @@ const map2 = M.map({
 2.- Mediante los métodos addWMS/addLayers:
 ```javascript
 // Instanciamos el mapa
-const map = M.map({
+const map = IDEE.map({
     container: 'map',
     zoom: 5,
     maxZoom: 20,
@@ -45,7 +45,7 @@ const map = M.map({
 });
 
 // Instanciamos la capa WMS
-const layer = new M.layer.WMS({
+const layer = new IDEE.layer.WMS({
     url: 'https://www.ign.es/wms-inspire/unidades-administrativas?',
     name: 'AU.AdministrativeUnit',
     legend: 'Unidades Administrativas',
@@ -100,7 +100,7 @@ Los parámetros del constructor de la capa son los siguientes:
 
 Ejemplo vendorOptions:
 ```javascript
-new M.layer.WMS({}, {
+new IDEE.layer.WMS({}, {
   minZoom: 5,
   styles: ‘default’
 }, {
@@ -120,7 +120,7 @@ new M.layer.WMS({}, {
 
 ### Ejemplo completo de creación de capa WMS:
 ```javascript
-const layer = new M.layer.WMS({
+const layer = new IDEE.layer.WMS({
   url: 'https://www.ign.es/wms-inspire/unidades-administrativas?',
   name: 'AU.AdministrativeUnit',
   legend: 'Unidades Administrativas',
@@ -136,7 +136,7 @@ const layer = new M.layer.WMS({
 Opcionalmente, pueden especificarse las **resoluciones mínima y máxima** de dibujado de las capas, con lo que se establecerían los niveles de zoom en los que sería visible. Esto se hace en un segundo array de opciones, mediante los parámetros 'maxResolution' y 'minResolution':  
 
 ```javascript
- const layerWMS = new M.layer.WMS({
+ const layerWMS = new IDEE.layer.WMS({
         url: 'http://www.callejerodeandalucia.es/servicios/base/wms?',
         name: 'CDAU_toponimia',
         legend: 'Toponimia',
