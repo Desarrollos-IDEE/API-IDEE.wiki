@@ -4,7 +4,7 @@ Para visualizar capas MBTilesVector, se pueden:
 
 1.- Añadir en el constructor del mapa, tanto en modo cadena como objeto:
 ```javascript
-const mapa = M.map({
+const mapa = IDEE.map({
   container: "map",
   center: { x: -965497.2717184591, y: 4166095.580546307 },
   zoom: 5,
@@ -24,7 +24,7 @@ MBTilesVector*legend*url*name*visibility*tileSize*style
   Crear una capa MBTilesVector cambiando el estilo de los puntos
   por el especificado en el parámetro style.
 */
-const mbtilevector = new M.layer.MBTilesVector(
+const mbtilevector = new IDEE.layer.MBTilesVector(
   {
     name: 'mbtilesvector',
     legend: 'Capa',
@@ -110,7 +110,7 @@ loadVectorTile = (tile, formatter) =>  {
   });
 }
 
-new M.layer.MBTilesVector({}, {
+new IDEE.layer.MBTilesVector({}, {
   minZoom: 5,
 }, {
   source: new ol.source.VectorTile({
@@ -129,7 +129,7 @@ new M.layer.MBTilesVector({}, {
 
 ### Ejemplo completo de creación de capa MBTilesVector:
 ```javascript
-const mbtilevector = new M.layer.MBTilesVector(
+const mbtilevector = new IDEE.layer.MBTilesVector(
   {
     name: 'mbtilesvector',
     legend: 'Capa',
@@ -164,7 +164,7 @@ mapa.addLayers(mbtilevector);
 
 Este ejemplo hace uso de una función personalizada para la carga de los _tiles_ recibiendo las coordenadas x,y,z y devolviendo una promesa con el dato .pbf para esas coordenadas.
 ```javascript
-const mbtileVector = new M.layer.MBTilesVector({
+const mbtileVector = new IDEE.layer.MBTilesVector({
   name: 'mbtilesvector',
   legend: 'Capa personalizada MBTilesVector',
   tileLoadFunction: (z, x, y) => {
