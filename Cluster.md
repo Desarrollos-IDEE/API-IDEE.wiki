@@ -1,14 +1,13 @@
 Cuando tenemos muchos elementos en un mapa, si el zoom es demasiado alejado, no conseguiremos distinguir unos elementos de otros. Para solucionar esto, una de las técnicas más utilizadas es la generación de _clusters_ que agrupan los elementos dependiendo del nivel de zoom, desplegándose a medida que vamos acercando el mismo.
 
 ![wiki_cluster1](https://user-images.githubusercontent.com/50570110/212697397-9a08f83b-50c1-4957-9607-cec3528f9ab5.PNG)
-
-En API-CNIG, se ha hecho una implementación completa de los _clusters_ a través de la API de estilos y, siendo muy simple la generación de los _clusters_ por defecto: 
+En API-IDEE, se ha hecho una implementación completa de los _clusters_ a través de la API de estilos y, siendo muy simple la generación de los _clusters_ por defecto: 
 ```javascript
-var mapajs = M.map({
+var mapajs = IDEE.map({
     'container': 'map'
 });
 
-var campamentos = new M.layer.WFS({
+var campamentos = new IDEE.layer.WFS({
     name: "Campamentos",
     url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/wfs",
     namespace: "sepim",
@@ -19,7 +18,7 @@ var campamentos = new M.layer.WFS({
 
 mapajs.addLayers(campamentos);
 // se aplica un cluster por defecto
-campamentos.setStyle(new M.style.Cluster());
+campamentos.setStyle(new IDEE.style.Cluster());
 ```
 
 No obstante, también es posible su completa personalización, definiendo tanto los posibles rangos como su estilo concreto, así como parámetros generales de animación, muestra de número de elementos, etc. 
@@ -28,7 +27,7 @@ let clusterOptions = {
     ranges: [{
         min: 2,
         max: 4,
-        style: new M.style.Generic({
+        style: new IDEE.style.Generic({
           point: {
           stroke: {
             color: '#5789aa'
@@ -41,7 +40,7 @@ let clusterOptions = {
       }, {
         min: 5,
         max: 9,
-        style: new M.style.Generic({
+        style: new IDEE.style.Generic({
           point: {
           stroke: {
             color: '#5789aa'
@@ -65,7 +64,7 @@ let clusterOptions = {
     }
 };
 //generamos un cluster personalizado
-let styleCluster = M.style.Cluster(clusterOptions);    
+let styleCluster = IDEE.style.Cluster(clusterOptions);    
 ```
 | Parámetro | Descripción |
 | --------- | ----------- |
@@ -103,14 +102,14 @@ let vendorParameters = {
 }
 // generamos un cluster personalizado al que, además, le indicamos 
 // configuraciones de la implementación
-let clusterStyle = new M.style.Cluster(clusterOptions, vendorParameters);
+let clusterStyle = new IDEE.style.Cluster(clusterOptions, vendorParameters);
 ```
 ### Eventos
 A la hora de interaccionar con elementos de una capa que ha sido _clusterizada_, nos encontramos con el problema de poder identificar si el elemento seleccionado es un cluster o no lo es; para ello, se ha tipado el cluster como _M.ClusteredFeature_ pudiendo distinguir en cualquier evento si es o no un cluster: 
 ```javascript
-campamentos.on(M.evt.SELECT_FEATURES, function(features, evt) {
+campamentos.on(IDEE.evt.SELECT_FEATURES, function(features, evt) {
       // se puede comprobar si el elemento seleccionado es un cluster o no
-      if (features[0] instanceof M.ClusteredFeature) {
+      if (features[0] instanceof IDEE.ClusteredFeature) {
         console.log('Es un cluster');
       }
 });
@@ -121,7 +120,7 @@ Permite cargar estilos de la librería base.
 
 ```javascript
 // Ejemplo de estilo sencillo con vendorOptios para el estilo cluster.
-new M.style.Generic(
+new IDEE.style.Generic(
     undefined,
     [
         new ol.style.Style({
