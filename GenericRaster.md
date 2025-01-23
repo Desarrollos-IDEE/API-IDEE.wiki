@@ -9,10 +9,10 @@ const olLayer = new ol.layer.Image({
     legend: 'Capa WMS'
   });
 
-const GenericRaster = new M.layer.GenericRaster({}, {}, olLayer);
+const GenericRaster = new IDEE.layer.GenericRaster({}, {}, olLayer);
 
 // Instanciando la capa
-const map = M.map({
+const map = IDEE.map({
             container: 'map',
             layers: [GenericRaster],
         });
@@ -27,7 +27,7 @@ const olLayer = new ol.layer.Image({
     legend: 'Capa WMS'
   });
 
-const GenericRaster = new M.layer.GenericRaster({}, {}, olLayer);
+const GenericRaster = new IDEE.layer.GenericRaster({}, {}, olLayer);
 
 map.addLayers(GenericRaster)
 ```
@@ -74,7 +74,7 @@ const olLayer = new ol.layer.Image({
     legend: 'Capa WMS'
   });
 
-const generic = new M.layer.GenericRaster({
+const generic = new IDEE.layer.GenericRaster({
 // name: 'Nombre de prueba',
 // isBase: false,
 // transparent: true,
