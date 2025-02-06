@@ -121,6 +121,7 @@
 [**8. PROCESO DE VERSIONADO**](8.-Versionado)  
 
 [**9. GUÍA DE DESARROLLO**](9.-Guía-de-desarrollo)  
+&nbsp;  [**> Guía para colaborar en el repositorio**](https://github.com/Desarrollos-IDEE/API-IDEE/wiki/Gu%C3%ADa-para-colaborar-en-repositorio)  
 &nbsp;  [**> Guía para el desarrollo de API-IDEE**](https://github.com/Desarrollos-IDEE/API-IDEE/wiki/Gu%C3%ADa-para-el-desarrollo-de-API-IDEE)    
 &nbsp;  [**&#187; Tutorial desarrollo del núcleo de API-IDEE - (Cliente)**](Tutorial-desarrollo-del-núcleo-de-API-IDEE---(Cliente))  
 &nbsp;  [**> Guía de desarrollo de componentes**](https://github.com/Desarrollos-IDEE/API-IDEE/wiki/Gu%C3%ADa-de-desarrollo-componentes)  
