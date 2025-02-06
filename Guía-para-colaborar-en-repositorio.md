@@ -36,7 +36,7 @@ Es fundamental clasificar los issues utilizando etiquetas (labels) para poder or
 Si los labels existentes no son suficientes, podemos crear nuevos labels que se ajusten mejor a las necesidades del proyecto.
 
 
-### Asignar el Issue a un Projec
+### Asignar el Issue a un Projecto
 
 Si el proyecto tiene diferentes iniciativas o expedientes, puedes asignar el issue a un Project específico. Esto ayudará a diferenciar las tareas según el expediente de origen.
 
