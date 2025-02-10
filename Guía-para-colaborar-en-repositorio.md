@@ -59,7 +59,7 @@ El nombre debe seguir el patrón:
 
 ### Asignación de la rama con el Issue
 
-Una vez creada la rama, se debe asignar al Issue la rama del fork en la que se está trabajando.
+Una vez creada la rama, se debe asignar al Issue la rama del fork en la que se está trabajando en al sección desarrollo (development)
 
 ## 3. Crear un Pull Request
 
