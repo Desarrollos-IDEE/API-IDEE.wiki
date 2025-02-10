@@ -57,7 +57,7 @@ El nombre debe seguir el patrón:
 * hotfix: para correcciones urgentes.
 * chore: para tareas generales de mantenimiento.
 
-### Ejemplo de Nombre de Rama:
+### Asignación de la rama con el Issue
 
 Una vez creada la rama, se debe asignar al Issue la rama del fork en la que se está trabajando.
 
