@@ -21,8 +21,8 @@ Para que el plugin funcione correctamente es necesario importar las siguientes d
 
 
 ```html
- <link href="https://componentes.cnig.es/api-core/plugins/miplugin/miplugin.ol.min.css" rel="stylesheet" />
- <script type="text/javascript" src="https://componentes.cnig.es/api-core/plugins/miplugin/miplugin.ol.min.js"></script>
+ <link href="https://componentes.idee.es/api-core/plugins/miplugin/miplugin.ol.min.css" rel="stylesheet" />
+ <script type="text/javascript" src="https://componentes.idee.es/api-core/plugins/miplugin/miplugin.ol.min.js"></script>
 ```
 
 # Uso del histórico de versiones
@@ -30,8 +30,8 @@ Para que el plugin funcione correctamente es necesario importar las siguientes d
 Existe un histórico de versiones de todos los plugins de API-CNIG en [api-ign-legacy](https://github.com/IGN-CNIG/API-CNIG/tree/master/api-ign-legacy/plugins) para hacer uso de versiones anteriores.
 Ejemplo:
 ```html
- <link href="https://componentes.cnig.es/api-core/plugins/miplugin/miplugin-1.0.0.ol.min.css" rel="stylesheet" />
- <script type="text/javascript" src="https://componentes.cnig.es/api-core/plugins/miplugin/miplugin-1.0.0.ol.min.js"></script>
+ <link href="https://componentes.idee.es/api-core/plugins/miplugin/miplugin-1.0.0.ol.min.css" rel="stylesheet" />
+ <script type="text/javascript" src="https://componentes.idee.es/api-core/plugins/miplugin/miplugin-1.0.0.ol.min.js"></script>
 ```
 
 
@@ -70,7 +70,7 @@ URL_API?miplugin=position*...
 ### Ejemplo de uso API-REST
 
 ```
-https://componentes.cnig.es/api-core/?miplugin=TR*...
+https://componentes.idee.es/api-core/?miplugin=TR*...
 ```
 
 ### Ejemplo de uso API-REST en base64
@@ -89,7 +89,7 @@ Ejemplo del constructor:
 }
 ```
 ```
-https://componentes.cnig.es/api-core/?miplugin=base64=...
+https://componentes.idee.es/api-core/?miplugin=base64=...
 ```
 
 # Ejemplo de uso
