@@ -29,7 +29,7 @@ bbddCodificada = btoa("host=localhost&port=8080&name=bdName&user=admin&password=
 
 Una vez codificados los parámetros de conexión a la base de datos, su utilización sería de la siguiente manera, por ejemplo, para la petición de sql y siendo {tabla} el nombre de la tabla a utilizar:
 ```
-https://componentes.cnig.es/api-core/api/database/{bbddCodificada}/{tabla}/sql?token=true&......
+https://componentes.idee.es/api-core/api/database/{bbddCodificada}/{tabla}/sql?token=true&......
 ```
 
 
