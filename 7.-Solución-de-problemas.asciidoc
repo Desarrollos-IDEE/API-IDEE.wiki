@@ -7,7 +7,7 @@ Presentamos a continuación una lista con algunos de los problemas que puede enc
 Solución: El navegador  [no es compatible](https://kangax.github.io/compat-table/es6/) con la versión de javascript [ES2015](https://en.wikipedia.org/wiki/ECMAScript), por lo que es necesario importar la librería:  
 
   ```javascript
-   <script type="text/javascript" src="http://componentes.cnig.es/api-idee/vendor/browser-polyfill.js"></script>
+   <script type="text/javascript" src="http://componentes.idee.es/api-idee/vendor/browser-polyfill.js"></script>
   ```
 
 - Problema: Al usar API-IDEE junto con JQuery Mobile, se cambian los estilos de algunos controles.  
