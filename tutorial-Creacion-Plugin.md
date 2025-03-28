@@ -231,8 +231,8 @@ En este punto, podemos añadir el plugin "help", que nos mostrará la ayuda de l
 x./ Se añade el plugin help al mapa
 
 ```HTML
-<link href="https://componentes.cnig.es/api-idee/plugins/help/help.ol.min.css" rel="stylesheet" />
-<script type="text/javascript" src="https://componentes.cnig.es/api-idee/plugins/help/help.ol.min.js"></script>
+<link href="https://componentes.idee.es/api-idee/plugins/help/help.ol.min.css" rel="stylesheet" />
+<script type="text/javascript" src="https://componentes.idee.es/api-idee/plugins/help/help.ol.min.js"></script>
 
 ```
 
