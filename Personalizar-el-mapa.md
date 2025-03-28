@@ -37,7 +37,7 @@ const mapa = new M.map({
 });
 ```
 
-* **Configuration**: Por defecto la API-CNIG proporciona unas configuraciones por defecto: [configuration.js](https://componentes.cnig.es/api-core/js/configuration.js)
+* **Configuration**: Por defecto la API-CNIG proporciona unas configuraciones por defecto: [configuration.js](https://componentes.idee.es/api-core/js/configuration.js)
 
 Para modificar esta configuración se tiene que hacer antes de crear el mapa "M.map". Por ejemplo:
 ```JavaScript
@@ -53,7 +53,7 @@ const map = M.map({
 });
 ``` 
 ### Ejemplos
-**Configuración de visualizador**: https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/configuracionVisualizador01.html  
+**Configuración de visualizador**: https://componentes.idee.es/GaleriaEjemplos_APICNIG/ejemplos/configuracionVisualizador01.html  
 **Configuración de idioma a través de una extensión personalizada**:    
-https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/cambioIdioma01.html  
-**Extensión fuentes de datos**:   https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/attributions01.html
+https://componentes.idee.es/GaleriaEjemplos_APICNIG/ejemplos/cambioIdioma01.html  
+**Extensión fuentes de datos**:   https://componentes.idee.es/GaleriaEjemplos_APICNIG/ejemplos/attributions01.html
