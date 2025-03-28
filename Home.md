@@ -15,7 +15,7 @@ Para adaptarse a las necesidades de los usuarios y ser mucho más flexible, la A
 La API IDEE se presenta como una solución gratuita para la incorporación de clientes de mapas interactivos en nuestras páginas web muy fácilmente.
 ###
 
-A continuación se muestra un ejemplo base completo de la explotación de la API JavaScript. Puede verse funcionando en el siguiente [enlace](https://componentes.cnig.es/api-idee/visor.jsp).
+A continuación se muestra un ejemplo base completo de la explotación de la API JavaScript. Puede verse funcionando en el siguiente [enlace](https://componentes.idee.es/api-idee/visor.jsp).
 
 ```html
 <!DOCTYPE html>
@@ -28,13 +28,13 @@ A continuación se muestra un ejemplo base completo de la explotación de la API
       <meta name="cnig" content="yes">
       <title>Visor base</title>
       <!-- Estilo de la API -->
-      <link type="text/css" rel="stylesheet" href="https://componentes.cnig.es/api-idee/assets/css/apiidee.ol.min.css">
+      <link type="text/css" rel="stylesheet" href="https://componentes.idee.es/api-idee/assets/css/apiidee.ol.min.css">
       <!-- Estilos de los plugins añadidos -->
-      <link href="https://componentes.cnig.es/api-idee/plugins/attributions/attributions.ol.min.css" rel="stylesheet" />
-      <link href="https://componentes.cnig.es/api-idee/plugins/sharemap/sharemap.ol.min.css" rel="stylesheet" />
-      <link href="https://componentes.cnig.es/api-idee/plugins/mousesrs/mousesrs.ol.min.css" rel="stylesheet" />
-      <link href="https://componentes.cnig.es/api-idee/plugins/viewmanagement/viewmanagement.ol.min.css" rel="stylesheet" />
-      <link href="https://componentes.cnig.es/api-idee/plugins/toc/toc.ol.min.css" rel="stylesheet" />
+      <link href="https://componentes.idee.es/api-idee/plugins/attributions/attributions.ol.min.css" rel="stylesheet" />
+      <link href="https://componentes.idee.es/api-idee/plugins/sharemap/sharemap.ol.min.css" rel="stylesheet" />
+      <link href="https://componentes.idee.es/api-idee/plugins/mousesrs/mousesrs.ol.min.css" rel="stylesheet" />
+      <link href="https://componentes.idee.es/api-idee/plugins/viewmanagement/viewmanagement.ol.min.css" rel="stylesheet" />
+      <link href="https://componentes.idee.es/api-idee/plugins/toc/toc.ol.min.css" rel="stylesheet" />
       <style type="text/css">
          html,
          body {
@@ -49,15 +49,15 @@ A continuación se muestra un ejemplo base completo de la explotación de la API
       <!-- Contenedor principal del mapa -->
       <div id="mapjs" class="m-container"></div>
       <!-- Ficheros javascript de la API -->
-      <script type="text/javascript" src="https://componentes.cnig.es/api-idee/vendor/browser-polyfill.js"></script>
-      <script type="text/javascript" src="https://componentes.cnig.es/api-idee/js/apiidee.ol.min.js"></script>
-      <script type="text/javascript" src="https://componentes.cnig.es/api-idee/js/configuration.js"></script>
+      <script type="text/javascript" src="https://componentes.idee.es/api-idee/vendor/browser-polyfill.js"></script>
+      <script type="text/javascript" src="https://componentes.idee.es/api-idee/js/apiidee.ol.min.js"></script>
+      <script type="text/javascript" src="https://componentes.idee.es/api-idee/js/configuration.js"></script>
       <!-- Ficheros  javascript de los plugins añadidos-->
-      <script type="text/javascript" src="https://componentes.cnig.es/api-idee/plugins/attributions/attributions.ol.min.js"></script>
-      <script type="text/javascript" src="https://componentes.cnig.es/api-idee/plugins/sharemap/sharemap.ol.min.js"></script>
-      <script type="text/javascript" src="https://componentes.cnig.es/api-idee/plugins/viewmanagement/viewmanagement.ol.min.js"></script>
-      <script type="text/javascript" src="https://componentes.cnig.es/api-idee/plugins/mousesrs/mousesrs.ol.min.js"></script>
-      <script type="text/javascript" src="https://componentes.cnig.es/api-idee/plugins/toc/toc.ol.min.js"></script>
+      <script type="text/javascript" src="https://componentes.idee.es/api-idee/plugins/attributions/attributions.ol.min.js"></script>
+      <script type="text/javascript" src="https://componentes.idee.es/api-idee/plugins/sharemap/sharemap.ol.min.js"></script>
+      <script type="text/javascript" src="https://componentes.idee.es/api-idee/plugins/viewmanagement/viewmanagement.ol.min.js"></script>
+      <script type="text/javascript" src="https://componentes.idee.es/api-idee/plugins/mousesrs/mousesrs.ol.min.js"></script>
+      <script type="text/javascript" src="https://componentes.idee.es/api-idee/plugins/toc/toc.ol.min.js"></script>
     
     <script type="text/javascript">
         const map = IDEE.map({
@@ -140,5 +140,5 @@ A continuación se muestra un ejemplo base completo de la explotación de la API
 ```
 
 Otros ejemplos:
-- [Visualizador base](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/visualizadorBase01.html)
-- [Visualizador ejemplo](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/ejemploVisualizador01.html)
+- [Visualizador base](https://componentes.idee.es/GaleriaEjemplos_APICNIG/ejemplos/visualizadorBase01.html)
+- [Visualizador ejemplo](https://componentes.idee.es/GaleriaEjemplos_APICNIG/ejemplos/ejemploVisualizador01.html)
