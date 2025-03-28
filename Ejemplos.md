@@ -2,9 +2,9 @@
 
 A continuación se muestran algunos ejemplos construidos con la [API REST](https://github.com/IGN-CNIG/API-CNIG/wiki/5.-API-REST): 
 
-* [Ejemplo 1](https://componentes.cnig.es/api-core/?controls=scale,scaleline,panzoombar,panzoom,location,getfeatureinfo,rotate,backgroundlayers&center=-118114.81174504594,4397718.761898104&zoom=6&projection=EPSG:3857*m): 
+* [Ejemplo 1](https://componentes.idee.es/api-core/?controls=scale,scaleline,panzoombar,panzoom,location,getfeatureinfo,rotate,backgroundlayers&center=-118114.81174504594,4397718.761898104&zoom=6&projection=EPSG:3857*m): 
 
-    ```https://componentes.cnig.es/api-core/?controls=scale,scaleline,panzoombar,panzoom,location,getfeatureinfo,rotate,backgroundlayers&center=-118114.81174504594,4397718.761898104&zoom=6&projection=EPSG:3857*m```
+    ```https://componentes.idee.es/api-core/?controls=scale,scaleline,panzoombar,panzoom,location,getfeatureinfo,rotate,backgroundlayers&center=-118114.81174504594,4397718.761898104&zoom=6&projection=EPSG:3857*m```
 
     > - [Controles](https://github.com/IGN-CNIG/API-CNIG/wiki/2.2.-Controles-básicos-y-opciones): panzoom, scale, scaleline, panzoombar, location, getfeatureinfo, rotate y backgroundlayers.
     > - [Opciones](https://github.com/IGN-CNIG/API-CNIG/wiki/2.2.-Controles-básicos-y-opciones#Opciones): 
@@ -14,17 +14,17 @@ A continuación se muestran algunos ejemplos construidos con la [API REST](https
 
 
 
-* [Ejemplo 2](https://componentes.cnig.es/api-core/?controls=scale,scaleline,panzoombar,panzoom,location,getfeatureinfo,rotate,backgroundlayers&center=-118114.81174504594,4397718.761898104&zoom=6&projection=EPSG:3857*m&plugins=vectors,measurebar,overviewmap&layers=WMTS*http://wmts-mapa-lidar.idee.es/lidar*EL.GridCoverageDSM*GoogleMapsCompatible*Modelo%20Digital%20de%20Superficies%20LiDAR*true*image/png*true*true*true,WMTS*https://www.ign.es/wmts/ign-base?*IGNBaseTodo*GoogleMapsCompatible*IGNBaseTodo*false*image/png*true*true*true,WMS*Limite%20administrativo*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeBoundary*true*false**1.1.1*true*true*true,WMS*Unidad%20administrativa*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeUnit*true*true**1.3.0*true*true*true,KML*Delegaciones*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*false*false*true&sharemap=https://componentes.cnig.es/api-core/*BR):
+* [Ejemplo 2](https://componentes.idee.es/api-core/?controls=scale,scaleline,panzoombar,panzoom,location,getfeatureinfo,rotate,backgroundlayers&center=-118114.81174504594,4397718.761898104&zoom=6&projection=EPSG:3857*m&plugins=vectors,measurebar,overviewmap&layers=WMTS*http://wmts-mapa-lidar.idee.es/lidar*EL.GridCoverageDSM*GoogleMapsCompatible*Modelo%20Digital%20de%20Superficies%20LiDAR*true*image/png*true*true*true,WMTS*https://www.ign.es/wmts/ign-base?*IGNBaseTodo*GoogleMapsCompatible*IGNBaseTodo*false*image/png*true*true*true,WMS*Limite%20administrativo*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeBoundary*true*false**1.1.1*true*true*true,WMS*Unidad%20administrativa*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeUnit*true*true**1.3.0*true*true*true,KML*Delegaciones*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*false*false*true&sharemap=https://componentes.idee.es/api-core/*BR):
 
 
-    ```https://componentes.cnig.es/api-core/?controls=scale,scaleline,panzoombar,panzoom,location,getfeatureinfo,rotate,backgroundlayers&center=-118114.81174504594,4397718.761898104&zoom=6&projection=EPSG:3857*m&plugins=vectors,measurebar,overviewmap&layers=WMTS*http://wmts-mapa-lidar.idee.es/lidar*EL.GridCoverageDSM*GoogleMapsCompatible*Modelo%20Digital%20de%20Superficies%20LiDAR*true*image/png*true*true*true,WMTS*https://www.ign.es/wmts/ign-base?*IGNBaseTodo*GoogleMapsCompatible*IGNBaseTodo*false*image/png*true*true*true,WMS*Limite%20administrativo*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeBoundary*true*false**1.1.1*true*true*true,WMS*Unidad%20administrativa*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeUnit*true*true**1.3.0*true*true*true,KML*Delegaciones*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*false*false*true&sharemap=https://componentes.cnig.es/api-core/*BR```
+    ```https://componentes.idee.es/api-core/?controls=scale,scaleline,panzoombar,panzoom,location,getfeatureinfo,rotate,backgroundlayers&center=-118114.81174504594,4397718.761898104&zoom=6&projection=EPSG:3857*m&plugins=vectors,measurebar,overviewmap&layers=WMTS*http://wmts-mapa-lidar.idee.es/lidar*EL.GridCoverageDSM*GoogleMapsCompatible*Modelo%20Digital%20de%20Superficies%20LiDAR*true*image/png*true*true*true,WMTS*https://www.ign.es/wmts/ign-base?*IGNBaseTodo*GoogleMapsCompatible*IGNBaseTodo*false*image/png*true*true*true,WMS*Limite%20administrativo*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeBoundary*true*false**1.1.1*true*true*true,WMS*Unidad%20administrativa*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeUnit*true*true**1.3.0*true*true*true,KML*Delegaciones*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*false*false*true&sharemap=https://componentes.idee.es/api-core/*BR```
 
     > - [Controles](https://github.com/IGN-CNIG/API-CNIG/wiki/2.2.-Controles-básicos-y-opciones): panzoom, scale, scaleline, panzoombar, location, getfeatureinfo, rotate y backgroundlayers.
     > - [Opciones](https://github.com/IGN-CNIG/API-CNIG/wiki/2.2.-Controles-básicos-y-opciones#Opciones): 
     >     + center=-118114.81174504594,4397718.761898104
     >     + zoom=6
     >     + projection=EPSG:3857*m    
-    > - [Plugins](https://github.com/IGN-CNIG/API-CNIG/wiki/2.3.-Plugins): [vectors](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/vectors/README.md), [measurebar](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/measurebar/README.md), [overviewmap](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/overviewmap/README.md) y [sharemap](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/sharemap/README.md) (sharemap=https://componentes.cnig.es/api-core/*BR).
+    > - [Plugins](https://github.com/IGN-CNIG/API-CNIG/wiki/2.3.-Plugins): [vectors](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/vectors/README.md), [measurebar](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/measurebar/README.md), [overviewmap](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/overviewmap/README.md) y [sharemap](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/sharemap/README.md) (sharemap=https://componentes.idee.es/api-core/*BR).
     > - [Capas](https://github.com/IGN-CNIG/API-CNIG/wiki/2.1.-Capas): 
     >     + WMTS Mapa LiDAR: https://wmts-mapa-lidar.idee.es/lidar.
     >     + WMTS Mapa base: https://www.ign.es/wmts/ign-base.
@@ -53,7 +53,7 @@ A continuación se muestran algunos ejemplos construidos con la [API REST](https
 
 A continuación se muestran algunos ejemplos construidos con la API JavaScript:
 
-* [Ejemplo 4](https://componentes.cnig.es/api-core/backimglayer.jsp)
+* [Ejemplo 4](https://componentes.idee.es/api-core/backimglayer.jsp)
 
 
     > * [Plugins](https://github.com/IGN-CNIG/API-CNIG/wiki/2.3.-Plugins):
@@ -65,7 +65,7 @@ A continuación se muestran algunos ejemplos construidos con la API JavaScript:
     >      - minZoom:4
     >      - center:[-467062.8225, 4683459.6216]
 
-* [Ejemplo 5](https://componentes.cnig.es/api-core/visor.jsp)
+* [Ejemplo 5](https://componentes.idee.es/api-core/visor.jsp)
 
     > * [Plugins](https://github.com/IGN-CNIG/API-CNIG/wiki/2.3.-Plugins):
     >      - [Attributions](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/attributions/README.md): new M.plugin.attributions({...});
@@ -79,7 +79,7 @@ A continuación se muestran algunos ejemplos construidos con la API JavaScript:
     >      - [WMTS](https://github.com/IGN-CNIG/API-CNIG/wiki/WMTS): new M.layer.WMTS({...});
     >      - [KML](https://github.com/IGN-CNIG/API-CNIG/wiki/KML): new M.layer.KML({...});
 
-* [Ejemplo 6](https://componentes.cnig.es/api-core/WebSemantica.jsp)
+* [Ejemplo 6](https://componentes.idee.es/api-core/WebSemantica.jsp)
     > * [Plugins](https://github.com/IGN-CNIG/API-CNIG/wiki/2.3.-Plugins):
     >      - [Attributions](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/attributions/README.md): new M.plugin.Attributions({...});
     >      - [MouseSRS](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/mousesrs/README.md): new M.plugin.attributions({...});
@@ -90,6 +90,6 @@ A continuación se muestran algunos ejemplos construidos con la API JavaScript:
 
 ### **Más ejemplos**
 
-A través de la [Galería de Ejemplos](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/) se puede acceder a una gran variedad de visualizadores desarrollados con la API-CNIG. La Galería de Ejemplos permite modificar el código html y ejecutarlo, visualizando los resultados. 
+A través de la [Galería de Ejemplos](https://componentes.idee.es/GaleriaEjemplos_APICNIG/) se puede acceder a una gran variedad de visualizadores desarrollados con la API-CNIG. La Galería de Ejemplos permite modificar el código html y ejecutarlo, visualizando los resultados. 
 
-La API se encuentra disponible en la siguiente [URL](https://componentes.cnig.es/api-core/).
+La API se encuentra disponible en la siguiente [URL](https://componentes.idee.es/api-core/).
