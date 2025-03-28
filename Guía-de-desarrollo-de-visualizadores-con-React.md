@@ -14,11 +14,11 @@ En este caso se utilizará Vite como "build tools", pero este ejemplo se extiend
 3. Incluir los CDN de la API-IDEE en el archivo index.html.
 ```HTML
   <!-- fichero estilos -->
-   <link href="https://componentes.cnig.es/api-idee/assets/css/apiidee.ol.min.css" rel="stylesheet" />
+   <link href="https://componentes.idee.es/api-idee/assets/css/apiidee.ol.min.css" rel="stylesheet" />
 
    <!-- ficheros javascript -->
-   <script type="text/javascript" src="https://componentes.cnig.es/api-idee/js/apiidee.ol.min.js"></script>
-   <script type="text/javascript" src="https://componentes.cnig.es/api-idee/js/configuration.js"></script>
+   <script type="text/javascript" src="https://componentes.idee.es/api-idee/js/apiidee.ol.min.js"></script>
+   <script type="text/javascript" src="https://componentes.idee.es/api-idee/js/configuration.js"></script>
 ```
 4. Incluir los estilos básicos en el archivo index.html
 ```HTML
