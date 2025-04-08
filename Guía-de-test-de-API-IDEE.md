@@ -49,6 +49,8 @@ En la carpeta cesium y ol se encuentra un html básico que se utilizará como ba
 
 # Ejecución de Test en el CORE (API-IDEE-JS)
 ## Configuración
+Será necesario ejecutar ```npx -y playwright@1.50.1 install``` para instalar playwright en la máquina.
+
 Para configurar los test de Playwright la API-IDEE proporciona dos archivos de configuración, uno por cada implementación. Estos archivos se encuentran en la carpeta [playwright-config](https://github.com/Desarrollos-IDEE/API-IDEE/tree/develop/api-idee-js/playwright-config),[playwright-cesium.config.js](https://github.com/Desarrollos-IDEE/API-IDEE/blob/develop/api-idee-js/playwright-config/playwright-cesium.config.js) y [playwright-ol.config.js](https://github.com/Desarrollos-IDEE/API-IDEE/blob/develop/api-idee-js/playwright-config/playwright-ol.config.js).
 
 La configuración se utilizará en el package.json para la ejecución de los test:
