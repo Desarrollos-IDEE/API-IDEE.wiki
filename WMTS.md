@@ -43,7 +43,6 @@ Donde:
 * **name**: Identifier de la Layer en el Capabilities del servicio.
 * **matrixSet**: La matriz seleccionada de las definidas en el Capabilities del servicio.
 * **legend**: Nombre que mostrará la capa en el árbol de contenido, si existe.
-* **transparent**: '_false_' si es una capa base, '_true_' en caso contrario. Parámetro obsoleto, se recomienda usar el parámetro **isBase**
 * **isBase**: '_true_' si se quiere definir la capa como capa base, '_false_' en caso contrario. 
 * **useCapabilities**: Define si se utilizará el capabilities para generar la capa.  
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión. 
