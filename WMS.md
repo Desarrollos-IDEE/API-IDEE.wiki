@@ -66,7 +66,6 @@ Los parámetros del constructor de la capa son los siguientes:
 * **name**: Nombre o nombres de las capas del servicio WMS coincidente con el parámetro "Layer" del archivo de capacidades del servicio. En el caso de ser más de una, es un string separado por comas cada una de las capas del servicio.  
 * **legend**: Nombre asociado en el árbol de contenidos, si usamos uno.  
 * **version**: Versión de la capa. Puede haber servicios WMS que no soporten la versión 1.3.0 del estándar OGC. En estos casos, hay que forzar la petición al servicio a la versión que soporta con el parámetro version.
-* **transparent**: '_false_' si es una capa base, '_true_' en caso contrario. Parámetro obsoleto, se recomienda usar el parámetro **isBase**
 * **isBase**: '_true_' si se quiere definir la capa como capa base, '_false_' en caso contrario. 
 * **tiled**: '_true_' si queremos dividir la capa en teselas, '_false_' en caso contrario.  
 * **visibility**: '_true_' si la capa es visible, '_false_' si queremos que no lo sea. En este caso la capa sería detectada por las extensiones que hagan un listado de capas y aparecería como no visible.  
@@ -140,7 +139,7 @@ Opcionalmente, pueden especificarse las **resoluciones mínima y máxima** de di
         url: 'http://www.callejerodeandalucia.es/servicios/base/wms?',
         name: 'CDAU_toponimia',
         legend: 'Toponimia',
-        transparent: true,
+        isBase: false,
         tiled: false
       },
       {
