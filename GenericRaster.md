@@ -35,7 +35,6 @@ map.addLayers(GenericRaster)
 Parámetros:
 * **Name**: nombre de la capa. 
 * **legend**: Nombre asociado en el árbol de contenidos, si usamos uno.  
-* **transparent**: '_false_' si es una capa base, '_true_' en caso contrario. Parámetro obsoleto, se recomienda usar el parámetro **isBase**
 * **isBase**: '_true_' si se quiere definir la capa como capa base, '_false_' en caso contrario.
 * **version**: Versión de la capa si la tiene.   
 * **format**: Formato de la capa, por defecto image/png.
@@ -77,7 +76,6 @@ const olLayer = new ol.layer.Image({
 const generic = new IDEE.layer.GenericRaster({
 // name: 'Nombre de prueba',
 // isBase: false,
-// transparent: true,
 // legend: 'capaGenericRaster',
 // version: '1.2.0',
 // maxExtent: [-952551.7366869409, 4498177.065457279, -669276.1098620776, 4562995.6654431075],
