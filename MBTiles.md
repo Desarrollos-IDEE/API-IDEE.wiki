@@ -34,7 +34,6 @@ Donde:
 * **url**: URL del fichero o servicio que genera la capa.
 * **type**: tipo de capa.
 * **maxZoomLevel**: zoom máximo aplicable para el cálculo de resoluciones.
-* **transparent**: '_false_' si es una capa base, '_true_' en caso contrario. Parámetro obsoleto, se recomienda usar el parámetro **isBase**
 * **isBase**: '_true_' si se quiere definir la capa como capa base, '_false_' en caso contrario. 
 * **maxExtent**: restringe la visualización a una región específica.
 * **legend**: indica el nombre que queremos que aparezca en el árbol de contenidos, si lo hay.
