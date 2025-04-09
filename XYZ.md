@@ -42,7 +42,6 @@ Donde:
 * **url**: URL del servicio XYZ.
 * **name**: Identificador de la capa.
 * **legend**: Indica el nombre que queremos que aparezca en el árbol de contenidos, si lo hay.
-* **transparent**: '_false_' si es una capa base, '_true_' en caso contrario. Parámetro obsoleto, se recomienda usar el parámetro **isBase**
 * **isBase**: '_true_' si se quiere definir la capa como capa base, '_false_' en caso contrario.
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión.
 * **visibility**: Indica si la capa estará por defecto visible o no.
