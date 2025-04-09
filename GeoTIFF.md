@@ -56,7 +56,6 @@ Parámetros:
 * **name**: nombre de la capa. 
 * **url**: url del servicio. 
 * **legend**: Nombre asociado en el árbol de contenidos, si usamos uno.  
-* **transparent**: '_false_' si es una capa base, '_true_' en caso contrario. Parámetro obsoleto, se recomienda usar el parámetro **isBase**
 * **isBase**: '_true_' si se quiere definir la capa como capa base, '_false_' en caso contrario.
 * **blob**: url al servicio que devuelva el geotiff como blob.
 * **attribution**: Atribución de la capa.
