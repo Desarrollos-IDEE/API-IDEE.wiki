@@ -35,6 +35,7 @@ Los parametros indicados corresponden a:
 * **name**: nombre de la capa que aparecerá en el selector de capa
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión.  
 * **legend**: Nombre asociado en el árbol de contenidos, si usamos uno.
+* **isBase**: '_true_' si se quiere definir la capa como capa base, '_false_' en caso contrario. 
 * **visibility**: Define si la capa es visible o no.
 * **label**: Etiquetado.
 * **removeFolderChildren**: _opcional_ Oculta las carpetas descendientes de las carpetas filtradas, por defecto false.
