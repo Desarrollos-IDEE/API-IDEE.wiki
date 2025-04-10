@@ -29,6 +29,7 @@ Donde:
 * **url**: url del servicio.      
 * **name**: nombre de la capa en el servidor.  
 * **legend**: indica el nombre que queremos que aparezca en el árbol de contenidos, si lo hay.
+* **isBase**: '_true_' si se quiere definir la capa como capa base, '_false_' en caso contrario. 
 * **limit**: límite de features a mostrar en la capa.
 * **bbox**: filtro para mostrar los resultados de un bbox específico .
 * **format**:  formato de respuesta de los objetos geográficos. 
