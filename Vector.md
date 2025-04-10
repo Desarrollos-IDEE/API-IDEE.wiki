@@ -45,6 +45,7 @@ capaVectorial.addFeatures([feature])
 Parámetros:
 * **name**: nombre de la capa.
 * **legend**: leyenda de la capa.
+* **isBase**: '_true_' si se quiere definir la capa como capa base, '_false_' en caso contrario. 
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión.
 * **infoEventType**: _Opcional_ Parametriza el método de activación del popup para obtener la información de una feature ('click' / 'hover'), por defecto 'click'.
 * **attribution**: Atribución de la capa.
