@@ -19,6 +19,7 @@ Donde:
 * **url**: url del servicio que devuelve los tiles vectoriales.
 * **name**: nombre de la capa, debe ser único en el mapa.
 * **legend**: indica el nombre que queremos que aparezca en el árbol de contenidos, si lo hay.
+* **isBase**: '_true_' si se quiere definir la capa como capa base, '_false_' en caso contrario. 
 * **layers**: indica el nombre de las capas del servicio. Suelen estar definidas por el atributo "layer" del objeto geográfico del servicio
 * **projection**: SRC usado por la capa.  
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión.  
