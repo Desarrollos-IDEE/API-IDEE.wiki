@@ -34,6 +34,7 @@ Donde:
 * **namespace**: workspace asociado a la capa.   
 * **name**: nombre de la capa en el servidor.  
 * **legend**: indica el nombre que queremos que aparezca en el árbol de contenidos, si lo hay.  
+* **isBase**: '_true_' si se quiere definir la capa como capa base, '_false_' en caso contrario. 
 * **geometry**: Tipo de geometría: POINT, MPOINT, LINE, MLINE, POLYGON o MPOLYGON.
 * **ids**: _Opcional_ - identificadores por los que queremos filtrar los features.
 * **cql**: _Opcional_ - Sentencia CQL para filtrar los features. El método _setCQL(cadena_cql)_ refresca la capa aplicando el nuevo predicado CQL que reciba.  
