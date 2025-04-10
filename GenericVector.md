@@ -33,7 +33,7 @@ map.addLayers(GenericVector)
 ```
 
 Parámetros:
-* **Name**: nombre de la capa. 
+* **name**: nombre de la capa. 
 * **legend**: Nombre asociado en el árbol de contenidos, si usamos uno.  
 * **isBase**: '_true_' si se quiere definir la capa como capa base, '_false_' en caso contrario. 
 * **visibility**: Indica la visibilidad de la capa.
