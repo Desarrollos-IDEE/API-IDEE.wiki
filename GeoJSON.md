@@ -16,6 +16,7 @@ Un ejemplo del formato GeoJSON es:
 Parámetros disponibles: 
 * **name**: nombre de la capa.
 * **legend**: Indica el nombre que queremos que aparezca en el árbol de contenidos, si lo hay.
+* **isBase**: '_true_' si se quiere definir la capa como capa base, '_false_' en caso contrario. 
 * **source**: fuente de la capa. Si se indica source no se debe de indicar URL.  
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión.  
 * **url**: url del fichero o servicio que genera el GeoJSON. Si se indica URL no se debe de indicar source. 
