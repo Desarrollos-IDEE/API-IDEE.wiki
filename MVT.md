@@ -48,6 +48,8 @@ console.log(capa.extract); // muestra el estado de la propiedad
   * predefinedStyles: Estilos predefinidos para la capa, aparecen en el selectir de capas "LayerSwitcher" para cambiar el estilo de la capa.
   * minZoom. Zoom mínimo aplicable a la capa.
   * maxZoom. Zoom máximo aplicable a la capa.
+  * minScale: Escala mínima.
+  * maxScale: Escala máxima.
   * visibility. Define si la capa es visible o no. Verdadero por defecto.
   * displayInLayerSwitcher. Indica si la capa se muestra en el selector de capas.
 * **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). Ejemplo vendorOptions:
