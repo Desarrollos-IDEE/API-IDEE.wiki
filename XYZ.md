@@ -59,6 +59,8 @@ Donde:
   * opacity: Opacidad de capa, por defecto 1.
   * minZoom: Zoom mínimo aplicable a la capa.
   * maxZoom: Zoom máximo aplicable a la capa.
+  * minScale: Escala mínima.
+  * maxScale: Escala máxima.
   * crossOrigin: Atributo crossOrigin para las imágenes cargadas.
 * **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad).  
  Ejemplo vendorOptions:
