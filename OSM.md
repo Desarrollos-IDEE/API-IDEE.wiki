@@ -49,6 +49,8 @@ Donde:
   * opacity: Opacidad de capa, por defecto 1.
 * **options**: Estas opciones se mandarán a la implementación de la capa.
   * animated: Activa la animación para capas base o parámetros animados.
+  * minScale: Escala mínima.
+  * maxScale: Escala máxima.
 * **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad).  
  Ejemplo vendorOptions:
 ```javascript
