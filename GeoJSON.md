@@ -22,7 +22,7 @@ Parámetros disponibles:
 * **url**: url del fichero o servicio que genera el GeoJSON. Si se indica URL no se debe de indicar source. 
 * **infoEventType**: _Opcional_ Parametriza el método de activación del popup para obtener la información de una feature ('click' / 'hover'), por defecto 'click'.
 * **extract**: _Opcional_, activa la consulta por clic en el objeto geográfico, por defecto _verdadero_.
-  * Las capas GeoJSON cuenta con métedos _GET_ y _SET_ para modificar el extract.
+  * Las capas GeoJSON cuenta con métodos _GET_ y _SET_ para modificar el extract.
 ```javascript
 capa.extract = true; // activa consulta
 capa.extract = false; // desactiva consulta
