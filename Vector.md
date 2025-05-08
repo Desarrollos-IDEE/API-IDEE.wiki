@@ -49,14 +49,14 @@ Parámetros:
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión.
 * **infoEventType**: _Opcional_ Parametriza el método de activación del popup para obtener la información de una feature ('click' / 'hover'), por defecto 'click'.
 * **extract**: _Opcional_ Activa la consulta por clic en el objeto geográfico, por defecto verdadero.
- * Las capas Vector cuentan con métodos get y set para modificar el extract.
+  * Las capas Vector cuentan con métodos get y set para modificar el extract.
 ```javascript
 capa.extract = true; // activa consulta
 capa.extract = false; // desactiva consulta
 console.log(capa.extract); // muestra el estado de la propiedad
 ```
 * **template**: _Opcional_ Plantilla que se mostrará al consultar un objeto geográfico.
- * Las capas Vector cuentan con métodos get y set para modificar el template.
+  * Las capas Vector cuentan con métodos get y set para modificar el template.
 ```javascript
 capa.template = `<div>My custom popup</div>`; // especifica la plantilla
 console.log(capa.template); // muestra el estado de la propiedad
