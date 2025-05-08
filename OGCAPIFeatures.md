@@ -31,14 +31,14 @@ Donde:
 * **legend**: indica el nombre que queremos que aparezca en el árbol de contenidos, si lo hay.
 * **isBase**: '_true_' si se quiere definir la capa como capa base, '_false_' en caso contrario. 
 * **limit**: límite de features a mostrar en la capa.
-* **bbox**: filtro para mostrar los resultados de un bbox específico .
+* **bbox**: filtro para mostrar los resultados de un bbox específico.
 * **format**:  formato de respuesta de los objetos geográficos. 
 * **offset**: determina desde que número comenzará a leer los features.
 * **id**: filtro por ID para un feature.  
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión.  
 * **conditional**: filtro de condiciones literales.
 * **infoEventType**: _Opcional_ Parametriza el método de activación del popup para obtener la información de una feature ('click' / 'hover'), por defecto 'click'.
-* **extract**: opcional, activa la consulta por click en el objeto geográfico, por defecto falso.
+* **extract**: _Opcional_ Activa la consulta por clic en el objeto geográfico, por defecto verdadero.
 * **attribution**: Atribución de la capa.
   * name. Nombre de la atribución
   * description. Descripción de la atribución.
