@@ -109,7 +109,7 @@ Parámetros:
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión. 
 * **projection**: Proyección de fuente.
 * **displayInLayerSwitcher**: Indica si la capa se muestra en el selector de capas.  
-* **extract**: _opcional_, activa la consulta por click en el objeto geográfico, por defecto _falso_.
+* **extract**: _Opcional_, Activa la consulta por clic en el objeto geográfico, por defecto _verdadero_.
 * **maplibrestyle**: Style JSON sin utilizar url.
 
 ```javascript
