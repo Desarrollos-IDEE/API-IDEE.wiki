@@ -38,7 +38,7 @@ const feature= new IDEE.Feature("featurePrueba002", {
 // lo añadimos a la capa
 capaVectorial.addFeatures([feature])
 ```
- ⚠️  Las capas Vector son unas capas vectoriales básicas, **no tienen el parámetro extract**. El parámetro extract en las capas vectoriales activa la consulta por click en el objeto geográfico.
+ ⚠️  El parámetro extract en las capas vectoriales activa la consulta por clic en el objeto geográfico.
 
  ⚠️  Las capas Vector deben de estar previamente cargadas en el mapa antes de añadir los objetos geográficos.
 
