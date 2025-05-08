@@ -49,6 +49,7 @@ Parámetros:
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión.
 * **infoEventType**: _Opcional_ Parametriza el método de activación del popup para obtener la información de una feature ('click' / 'hover'), por defecto 'click'.
 * **extract**: _Opcional_ Activa la consulta por clic en el objeto geográfico, por defecto verdadero.
+* **template**: _Opcional_ Plantilla que se mostrará al consultar un objeto geográfico.
 * **attribution**: Atribución de la capa.
   * name. Nombre de la atribución
   * description. Descripción de la atribución.
