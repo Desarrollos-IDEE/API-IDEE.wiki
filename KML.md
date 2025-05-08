@@ -47,6 +47,12 @@ capa.extract = true; // activa consulta
 capa.extract = false; // desactiva consulta
 console.log(capa.extract); // muestra el estado de la propiedad
 ```
+* **template**: _Opcional_ Plantilla que se mostrará al consultar un objeto geográfico.
+  * Las capas KML cuentan con métodos get y set para modificar el template.
+```javascript
+capa.template = `<div>My custom popup</div>`; // especifica la plantilla
+console.log(capa.template); // muestra el estado de la propiedad
+```
 * **attribution**: Atribución de la capa.
   * name. Nombre de la atribución
   * description. Descripción de la atribución.
