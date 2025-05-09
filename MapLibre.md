@@ -110,6 +110,18 @@ Parámetros:
 * **projection**: Proyección de fuente.
 * **displayInLayerSwitcher**: Indica si la capa se muestra en el selector de capas.  
 * **extract**: _Opcional_, Activa la consulta por clic en el objeto geográfico, por defecto _verdadero_.
+  * Las capas MapLibre cuentan con métodos get y set para modificar el extract.
+```javascript
+capa.extract = true; // activa consulta
+capa.extract = false; // desactiva consulta
+console.log(capa.extract); // muestra el estado de la propiedad
+```
+* **template**: _Opcional_ Plantilla que se mostrará al consultar un objeto geográfico.
+  * Las capas MapLibre cuentan con métodos get y set para modificar el template.
+```javascript
+capa.template = `<div>My custom popup</div>`; // especifica la plantilla
+console.log(capa.template); // muestra el estado de la propiedad
+```
 * **maplibrestyle**: Style JSON sin utilizar url.
 
 ```javascript
