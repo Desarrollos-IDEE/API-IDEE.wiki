@@ -43,7 +43,7 @@ Parámetros:
 * **ids**:  Opcional - identificadores por los que queremos filtrar los objetos geográficos.
 * **cql**: Opcional - Sentencia CQL para filtrar los objetos geográficos. El método setCQL(cadena_cql) refresca la capa aplicando el nuevo predicado CQL que reciba.
 * **extract**: _Opcional_ Activa la consulta por clic en el feature, por defecto verdadero.
-  * Las capas GenericVector cuenta con métodos get y set para modificar el extract.
+  * Las capas GenericVector cuentan con métodos get y set para modificar el extract.
 ```javascript
 capa.extract = true; // activa consulta
 capa.extract = false; // desactiva consulta
