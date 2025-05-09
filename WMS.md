@@ -128,7 +128,8 @@ const layer = new IDEE.layer.WMS({
   maxZoom: 10, // aplica nivel máximo de zoom aplicable a la capa
   queryable: false // capa no consultable
 }, {
-  opacity: 0.5 // aplica opacidad a la capa
+  opacity: 0.5, // aplica opacidad a la capa
+  cql: "name_boundary LIKE '%Aragón%'"
 })
 ```
 
