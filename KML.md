@@ -40,7 +40,7 @@ Los parametros indicados corresponden a:
 * **label**: Etiquetado.
 * **removeFolderChildren**: _opcional_ Oculta las carpetas descendientes de las carpetas filtradas, por defecto false.
 * **infoEventType**: _Opcional_ Parametriza el método de activación del popup para obtener la información de una feature ('click' / 'hover'), por defecto 'click'.
-* **extract**: _Opcional_ Activa la consulta por clic en el feature, por defecto verdadero.
+* **extract**: _Opcional_ Activa la consulta por clic en el feature, por defecto _verdadero_.
   * Las capas KML cuentan con métodos get y set para modificar el extract.
 ```javascript
 capa.extract = true; // activa consulta
