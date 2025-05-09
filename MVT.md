@@ -27,7 +27,7 @@ Donde:
 * **visibility**: 'true' si la capa es visible, 'false' si queremos que no lo sea. En este caso la capa sería detectado por los plugins de tablas de contenidos y aparecería como no visible.
 * **mode**: Modo de renderizado de la capa. Valores posibles: 'render' | 'feature'.
 * **infoEventType**: _Opcional_ Parametriza el método de activación del popup para obtener la información de una feature ('click' / 'hover'), por defecto 'click'.
-* **extract**: _Opcional_ Activa la consulta por clic en el feature, por defecto _verdadero_.
+* **extract**: _Opcional_ Activa la consulta por clic en el objeto geográfico, por defecto _verdadero_.
   * Las capas MVT cuentan con métodos get y set para modificar el extract.
 ```javascript
 capa.extract = true; // activa consulta
