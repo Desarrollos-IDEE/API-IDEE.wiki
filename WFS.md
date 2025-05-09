@@ -41,7 +41,7 @@ Donde:
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión.
 * **version**: _Opcional_ - Versión del estandar a usar. Por defecto es 1.0.0.  
 * **infoEventType**: _Opcional_ Parametriza el método de activación del popup para obtener la información de una feature ('click' / 'hover'), por defecto 'click'.
-* **extract**: _Opcional_ Activa la consulta por clic en el feature, por defecto verdadero.
+* **extract**: _Opcional_ Activa la consulta por clic en el feature, por defecto _verdadero_.
   * Las capas WFS cuentan con métodos get y set para modificar el extract.
 ```javascript
 capa.extract = true; // activa consulta
