@@ -129,7 +129,8 @@ const layer = new IDEE.layer.WMS({
   queryable: false // capa no consultable
 }, {
   opacity: 0.5, // aplica opacidad a la capa
-  cql: "name_boundary LIKE '%Aragón%'"
+  cql: "name_boundary LIKE '%Aragón%'",
+  tileLoadFunction: <función>
 })
 ```
 
