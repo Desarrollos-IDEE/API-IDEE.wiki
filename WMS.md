@@ -77,7 +77,8 @@ Los parámetros del constructor de la capa son los siguientes:
   * url. URL de la atribución.
   * contentAttributions. Atribuciones por objetos geográficos, por defecto vacío. 
   * contentType. Tipo de url de “contentAttributions” (KML o GeoJSON).
-* **displayInLayerSwitcher**: Indica si la capa se muestra en el selector de capas.  
+* **displayInLayerSwitcher**: Indica si la capa se muestra en el selector de capas. 
+* **mergeLayers**: '_false_' si se quieren añadir al mapa las capas de un mismo servicio por separado, '_true_' en caso contrario (sólo es válido para capas WMS_FULL). Por defecto, verdadero. 
 
 * **options**: Estas opciones se mandarán a la implementación de la capa.
   * singleTile: Indica si la tesela es única o no. Sobrescribe el parámetro **tiled**
