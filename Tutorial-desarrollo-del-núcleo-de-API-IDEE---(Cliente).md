@@ -42,6 +42,7 @@ Este comando levantará en localhost:8080/test/development/CP-0001-map/CP-001.ht
 7./ Para comprobar que en producción funcionará el código que hemos desarrollado, se compila el núcleo, creando un minimizado de la librería javascript de API-IDEE
 
 ```bash
+    npm run prebuild
     npm run build:core
 ```
 
