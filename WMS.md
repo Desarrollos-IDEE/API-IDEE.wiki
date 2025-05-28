@@ -79,6 +79,8 @@ Los parámetros del constructor de la capa son los siguientes:
   * contentType. Tipo de url de “contentAttributions” (KML o GeoJSON).
 * **displayInLayerSwitcher**: Indica si la capa se muestra en el selector de capas. 
 * **mergeLayers**: '_false_' si se quieren añadir al mapa las capas de un mismo servicio por separado, '_true_' en caso contrario (sólo es válido para capas WMS_FULL). Por defecto, verdadero. 
+* **styles**: Nombre del estilo/Array de nombres de estilos. Por defecto vacío.
+* **sldVersion**: SLD_VERSION para pasar a los servicios. Por defecto `1.1.0`.
 
 * **options**: Estas opciones se mandarán a la implementación de la capa.
   * singleTile: Indica si la tesela es única o no. Sobrescribe el parámetro **tiled**
