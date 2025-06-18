@@ -29,7 +29,8 @@
           &nbsp;&nbsp; &nbsp;   [**+ GenericRaster**](GenericRaster)   
           &nbsp;&nbsp; &nbsp;   [**+ GeoTIFF**](GeoTIFF)      
    <b><b><a href=2.1.1.3.-Capas-rápidas>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.3. Capas rápidas</b>      
-   <b><b><a href=2.1.1.4.-Grupo-de-capas>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.4. Grupo de capas</b>      
+   <b><b><a href=2.1.1.4.-Grupo-de-capas>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.4. Grupo de capas</b>
+   <b><b><a href=2.1.1.5.-Secciones>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.5. Secciones</b>      
 
 &nbsp;&#9632; <b><a href=2.1.2.-Simbolización> 2.1.2. Simbolización</b>     
   <b><a href=2.1.2.1.-Genérica>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.2.1. Genérica</b>      
