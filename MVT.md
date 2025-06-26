@@ -66,6 +66,7 @@ new IDEE.layer.MVT({}, {
     url: 'https://vt-fedme.idee.es/vt.senderosl/{z}/{x}/{y}.pbf',
     projection: 'EPSG:3857',
   }),
+  tileLoadFunction: <Función>,
 });
 
 ```  
