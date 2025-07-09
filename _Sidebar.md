@@ -21,6 +21,7 @@
           &nbsp;&nbsp; &nbsp;   [**+ MapLibre**](MapLibre)  
    <b><b><a href=2.1.1.2.-Capas-ráster>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.2. Capas ráster</b>      
           &nbsp;&nbsp; &nbsp;   [**+ WMS**](WMS)    
+          &nbsp;&nbsp; &nbsp;   [**+ WMC**](WMC)    
           &nbsp;&nbsp; &nbsp;   [**+ WMTS**](WMTS)     
           &nbsp;&nbsp; &nbsp;   [**+ TMS**](TMS)       
           &nbsp;&nbsp; &nbsp;   [**+ XYZ**](XYZ)         
