@@ -37,7 +37,7 @@ Además, si en un mapa se añade más de un contexto, aparece un selector de con
 
 Las capas WMC, al ser en realidad una agrupación de capas, tienen un comportamiento especial respecto al mapa: cuando se añade una capa WMC, se activa un proceso que genera, una a una, las capas que incluye dicho WMC, que podrán ser gestionadas individualmente.
 
-Este proceso de generación de las capas internas es *asíncrono*, lo que significa que las capas internas no estarán disponibles hasta que se lance el evento IDEE.evt.COMPLETED del mapa.
+Este proceso de generación de las capas internas es **asíncrono**, lo que significa que las capas internas no estarán disponibles hasta que se lance el evento IDEE.evt.COMPLETED del mapa.
 
 ```javascript
 // wmc contiene la definicion de capas WMS
