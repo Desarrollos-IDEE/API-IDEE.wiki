@@ -1,6 +1,6 @@
 **OGCAPIFeatures** (OGC API - FEATURES) es un [estándar OGC](https://www.ogc.org/standard/ogcapi-features/) que ofrece la capacidad de crear, modificar y consultar datos espaciales en la Web y especifica requisitos y recomendaciones para las API que desean seguir una forma estándar de compartir datos de entidades.
 
-Para visualizar capas OGCAPIFeatures, se pueden:
+Para visualizar la fuente de datos OGCAPIFeatures, se pueden:
 
 1.- Añadir en el constructor del mapa, tanto en modo cadena como objeto:  
 ``` javascript
