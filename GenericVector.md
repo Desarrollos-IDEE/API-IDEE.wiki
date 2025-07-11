@@ -13,9 +13,12 @@ const Layer = new ol.layer.Vector({
 
 // En el caso de usar la implementación de CesiumJS
 const kml = "https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml"
-const Layer  = Cesium.KmlDataSource.load(kml,{
-                                         clampToGround:true
-});
+const Layer  = Cesium.KmlDataSource.load(
+                       kml,
+                       {
+                       clampToGround:true
+                       }
+);
 
 
 
