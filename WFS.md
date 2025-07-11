@@ -1,6 +1,6 @@
 **WFS** (**W**eb **F**eature **S**ervice) es un [estándar OGC](http://www.opengeospatial.org/standards/wfs) para la descarga y transferencia de información geográfica, donde los elementos geográficos o _features_ se transmiten en su totalidad al cliente.
 
-Para visualizar capas WFS en la API, se pueden:
+Para visualizar la fuente de datos WFS en la API, se pueden:
 
 1.- Añadir en el constructor del mapa, tanto en modo cadena como objeto:  
 ``` javascript
@@ -35,10 +35,19 @@ Donde:
 * **name**: nombre de la capa en el servidor.  
 * **legend**: indica el nombre que queremos que aparezca en el árbol de contenidos, si lo hay.  
 * **isBase**: '_true_' si se quiere definir la capa como capa base, '_false_' en caso contrario. 
+  > *  No disponible para la implementación de CesiumJS. 
 * **geometry**: Tipo de geometría: POINT, MPOINT, LINE, MLINE, POLYGON o MPOLYGON.
 * **ids**: _Opcional_ - identificadores por los que queremos filtrar los features.
 * **cql**: _Opcional_ - Sentencia CQL para filtrar los features. El método _setCQL(cadena_cql)_ refresca la capa aplicando el nuevo predicado CQL que reciba.  
+* **height**: Define la altura del objeto geográfico. Puede ser un número o una propiedad.
+   > *  Si se define la altura será constante para todos los puntos de los objetos geográficos de la fuente de datos.
+   > *  Sólo disponible para geometrías poligonales.
+   > *  Sólo disponible para la implementación de CesiumJS.
+* **clampToGround**: Define si el objeto geográfico se debe ajustar al suelo, por defecto falso.
+   > *  Si se indica este parámetro el parámetro height se obviará.
+   > *  Sólo disponible para la implementación de CesiumJS.
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión.
+  > * No disponible para la implementación de CesiumJS. 
 * **version**: _Opcional_ - Versión del estandar a usar. Por defecto es 1.0.0.  
 * **infoEventType**: _Opcional_ Parametriza el método de activación del popup para obtener la información de una feature ('click' / 'hover'), por defecto 'click'.
 * **extract**: _Opcional_ Activa la consulta por clic en el objeto geográfico, por defecto _verdadero_.
@@ -64,10 +73,14 @@ console.log(capa.template); // muestra el estado de la propiedad
   * style: Define el estilo de la capa.
   * predefinedStyles: Estilos predefinidos para la capa, aparecen en el selector de capas "LayerSwitcher" para cambiar el estilo de la capa.
   * getFeatureOutputFormat: Formato de los objetos geográficos, por defecto 'application/json'.
+      > * Para la implementación de CesiumJS, sólo se permite formato JSON/GeoJSON debido a la entrega realizada por la empresa desarrolladora, **no cumpliendo con INSPIRE**.
   * describeFeatureTypeOutputFormat: Describe el formato de salida de los objetos geográficos.
+      > * Para la implementación de CesiumJS, sólo se permite formato JSON/GeoJSON debido a la entrega realizada por la empresa desarrolladora, **no cumpliendo con INSPIRE**.
   * vendor: Proveedor.
   * minZoom: Zoom mínimo aplicable a la capa.
+      > * No disponible para la implementación de CesiumJS. 
   * maxZoom: Zoom máximo aplicable a la capa.
+      > * No disponible para la implementación de CesiumJS. 
   * visibility: Define si la capa es visible o no. Verdadero por defecto.
   * displayInLayerSwitcher: Indica si la capa se muestra en el selector de capas.
   * opacity: Opacidad de capa, por defecto 1.
