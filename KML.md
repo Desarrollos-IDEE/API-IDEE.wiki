@@ -1,6 +1,6 @@
 **KML** (**K**eyhole **IDEE**arkup **L**anguage). KML es un lenguaje de marcado basado en XML para representar datos geográficos en tres dimensiones. Fue desarrollado para ser manejado con Google Earth (originalmente Keyhole antes de ser adquirido por Google) y su gramática contiene muchas similitudes con la de GML.
 
-Las capas KML pueden ser estáticas o dinámicas
+Las fuentes de datos KML pueden ser estáticas o dinámicas
 * **estática**: fichero servido a través de un servidor de aplicaciones
 * **dinámica**: servicio que genera el KML al vuelo
 
@@ -34,8 +34,10 @@ Los parametros indicados corresponden a:
 * **layers**: permite filtrar el fichero KML por nombre de carpetas (las distintas capas que tiene configurado el archivo)
 * **name**: nombre de la capa que aparecerá en el selector de capa
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión.  
+  > *  No disponible para la implementación de CesiumJS. 
 * **legend**: Nombre asociado en el árbol de contenidos, si usamos uno.
 * **isBase**: '_true_' si se quiere definir la capa como capa base, '_false_' en caso contrario. 
+  > *  No disponible para la implementación de CesiumJS. 
 * **visibility**: Define si la capa es visible o no.
 * **label**: Etiquetado.
 * **removeFolderChildren**: _opcional_ Oculta las carpetas descendientes de las carpetas filtradas, por defecto false.
@@ -64,13 +66,22 @@ console.log(capa.template); // muestra el estado de la propiedad
   * scaleLabel: Tamaño del etiquetado.
   * style: Define el estilo de la capa.
   * predefinedStyles: Estilos predefinidos para la capa, aparecen en el selector de capas "LayerSwitcher" para cambiar el estilo de la capa.
-  * minZoom. Zoom mínimo aplicable a la capa.
-  * maxZoom. Zoom máximo aplicable a la capa.
+  * minZoom: Zoom mínimo aplicable a la capa.
+    > * No disponible para la implementación de CesiumJS. 
+  * maxZoom: Zoom máximo aplicable a la capa. 
+    > * No disponible para la implementación de CesiumJS. 
   * displayInLayerSwitcher. Indica si la capa se muestra en el selector de capas.
   * opacity. Opacidad de capa, por defecto 1.
   * minScale: Escala mínima.
   * maxScale: Escala máxima.
   * extractStyles. Extrae estilos del KML.
+  * height: Define la altura del objeto geográfico. Puede ser un número o una propiedad.
+   > *  Si se define la altura será constante para todos los puntos de los objetos geográficos de la fuente de datos.
+   > *  Sólo disponible para geometrías poligonales.
+   > *  Sólo disponible para la implementación de CesiumJS.
+  * clampToGround: Define si el objeto geográfico se debe ajustar al suelo, por defecto falso.
+   > *  Si se indica este parámetro el parámetro height se obviará.
+   > *  Sólo disponible para la implementación de CesiumJS.
 * **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). Ejemplo vendorOptions:
 ```javascript
 new IDEE.layer.KML({}, {
