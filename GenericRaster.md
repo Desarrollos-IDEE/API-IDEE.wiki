@@ -1,7 +1,8 @@
 **GenericRaster** permite añadir cualquier tipo de capa raster pasando el objeto capa de la librería base como tercer parámetro.   
 1.- En el constructor del mapa:
 ```javascript
-const olLayer = new ol.layer.Image({
+// Si se usa la implementación de OL
+const Layer = new ol.layer.Image({
     source: new ol.source.ImageWMS({
       url: 'http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/wms?',
       params: { 'LAYERS': 'tematicos:Municipios' },
@@ -9,7 +10,13 @@ const olLayer = new ol.layer.Image({
     legend: 'Capa WMS'
   });
 
-const GenericRaster = new IDEE.layer.GenericRaster({}, {}, olLayer);
+// Si se usa la implementación de CesiumJS
+CesiumSource = Cesium.SingleTileImageryProvider.fromUrl("https://www.ign.es/web/BibliotecaIGN/32-C-32_01.jpg", {
+                    rectangle: Cesium.Rectangle.fromDegrees(-3.8947980908645614, 40.29483548863786, -3.4742277173294056, 40.54184119573114),
+                });
+Layer = new Cesium.ImageryLayer.fromProviderAsync(CesiumSource2);
+
+const GenericRaster = new IDEE.layer.GenericRaster({}, {}, Layer);
 
 // Instanciando la capa
 const map = IDEE.map({
@@ -53,10 +60,15 @@ Parámetros:
   * maxZoom: Zoom máximo aplicable a la capa.
   * queryable: Indica si la capa es consultable.
   * crossOrigin: Atributo crossOrigin para las imágenes cargadas.
+      > * No disponible para la implementación de CesiumJS. 
   * minScale: Escala mínima.
+      > * No disponible para la implementación de CesiumJS. 
   * maxScale: Escala máxima.
+      > * No disponible para la implementación de CesiumJS. 
   * minResolution: Resolución mínima.
+      > * No disponible para la implementación de CesiumJS. 
   * maxResolution: Resolución máxima.
+      > * No disponible para la implementación de CesiumJS. 
   * opacity: Opacidad de capa, por defecto 1.
   * visibility: '_true_' si la capa es visible, '_false_' si queremos que no lo sea. En este caso la capa sería detectado por los plugins de tablas de contenidos y aparecería como no visible.
   *displayInLayerSwitcher: Indica si la capa se muestra en el selector de capas.  
