@@ -33,8 +33,8 @@
           &nbsp;&nbsp; &nbsp;   [**+ Terreno**](Terreno)   
           &nbsp;&nbsp; &nbsp;   [**+ 3DTiles**](3DTiles)   
    <b><b><a href=2.1.1.4.-Capas-rápidas>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.4. Capas rápidas</b>      
-   <b><b><a href=2.1.1.4.-Grupo-de-capas>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.4. Grupo de capas</b>      
-   <b><b><a href=2.1.1.5.-Secciones>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.5. Secciones</b>
+   <b><b><a href=2.1.1.5.-Grupo-de-capas>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.5. Grupo de capas</b>      
+   <b><b><a href=2.1.1.6.-Secciones>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.6. Secciones</b>
 
 &nbsp;&#9632; <b><a href=2.1.2.-Simbolización> 2.1.2. Simbolización</b>     
   <b><a href=2.1.2.1.-Genérica>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.2.1. Genérica</b>      
