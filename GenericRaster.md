@@ -14,7 +14,7 @@ const Layer = new ol.layer.Image({
 CesiumSource = Cesium.SingleTileImageryProvider.fromUrl("https://www.ign.es/web/BibliotecaIGN/32-C-32_01.jpg", {
                     rectangle: Cesium.Rectangle.fromDegrees(-3.8947980908645614, 40.29483548863786, -3.4742277173294056, 40.54184119573114),
                 });
-Layer = new Cesium.ImageryLayer.fromProviderAsync(CesiumSource2);
+const Layer = new Cesium.ImageryLayer.fromProviderAsync(CesiumSource2);
 
 const GenericRaster = new IDEE.layer.GenericRaster({}, {}, Layer);
 
