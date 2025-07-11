@@ -5,8 +5,10 @@ Parámetros disponibles:
 * **name**: nombre de la capa.
 * **legend**: Indica el nombre que queremos que aparezca en el árbol de contenidos, si lo hay.
 * **isBase**: '_true_' si se quiere definir la capa como capa base, '_false_' en caso contrario. 
+  > *  No disponible para la implementación de CesiumJS. 
 * **source**: fuente de la capa. Si se indica source no se debe de indicar URL.  
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión.  
+  > *  No disponible para la implementación de CesiumJS. 
 * **url**: url del fichero o servicio que genera el GeoJSON. Si se indica URL no se debe de indicar source. 
 * **infoEventType**: _Opcional_ Parametriza el método de activación del popup para obtener la información de una feature ('click' / 'hover'), por defecto 'click'.
 * **extract**: _Opcional_ Activa la consulta por clic en el objeto geográfico, por defecto _verdadero_.
@@ -33,14 +35,24 @@ console.log(capa.template); // muestra el estado de la propiedad
   * hide: Atributos ocultos.
   * show: Mostrar atributos.
   * minZoom: Zoom mínimo aplicable a la capa.
+  > *  No disponible para la implementación de CesiumJS. 
   * maxZoom: Zoom máximo aplicable a la capa.
+  > *  No disponible para la implementación de CesiumJS. 
   * visibility: Define si la capa es visible o no. Verdadero por defecto.
   * displayInLayerSwitcher: Indica si la capa se muestra en el selector de capas.
   * opacity: Opacidad de capa, por defecto 1.
   * style: Define el estilo de la capa.
   * minScale: Escala mínima.
   * maxScale: Escala máxima.
-  * predefinedStyles: Estilos predefinidos para la capa, aparecen en el selectir de capas "LayerSwitcher" para cambiar el estilo de la capa.
+  * predefinedStyles: Estilos predefinidos para la capa, aparecen en el selector de capas "LayerSwitcher" para cambiar el estilo de la capa.
+  * height: Define la altura del objeto geográfico. Puede ser un número o una propiedad.
+   > *  Si se define la altura será constante para todos los puntos de los objetos geográficos de la fuente de datos.
+   > *  Sólo disponible para geometrías poligonales.
+   > *  Sólo disponible para la implementación de CesiumJS.
+  * clampToGround: Define si el objeto geográfico se debe ajustar al suelo, por defecto falso.
+   > *  Si se indica este parámetro el parámetro height se obviará.
+   > *  Sólo disponible para la implementación de CesiumJS.
+
 * **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). 
  
 Ejemplo vendorOptions:
