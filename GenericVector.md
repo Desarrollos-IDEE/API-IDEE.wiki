@@ -1,6 +1,8 @@
 **GenericVector** permite añadir cualquier tipo de capa vectorial pasando el objeto capa de la librería base como tercer parámetro.   
 1.- En el constructor del mapa:
 ```javascript
+
+// En el caso de usar la implementación de  OL
 const Layer = new ol.layer.Vector({
   source: new ol.source.Vector({
     format: new ol.format.GeoJSON(),
@@ -8,6 +10,14 @@ const Layer = new ol.layer.Vector({
     strategy: ol.loadingstrategy.bbox,
   }),
 });
+
+// En el caso de usar la implementación de CesiumJS
+const kml = "https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml"
+const Layer  = Cesium.KmlDataSource.load(kml,{
+                                         clampToGround:true
+});
+
+
 
 const GenericVector = new IDEE.layer.GenericVector({}, {}, Layer)
 
