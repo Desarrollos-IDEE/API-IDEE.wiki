@@ -1,4 +1,4 @@
-Las capas de tipo Vector son la base de todas las capas vectoriales, de esta capa heredan todas las capas vectoriales de la API-IDEE.
+Las capas de tipo Vector son la base de todas las fuentes de datos vectoriales vectoriales, de esta capa heredan todas las capas vectoriales de la API-IDEE. **Contiene errores conceptuales que serán subsanados en siguientes versiones de API-IDEE**
 ```JavaScript
 const capaVectorial = new IDEE.layer.Vector({ 
       name: 'capaVectorial',
@@ -42,10 +42,13 @@ capaVectorial.addFeatures([feature])
 
  ⚠️  Las capas Vector deben de estar previamente cargadas en el mapa antes de añadir los objetos geográficos.
 
+ ⚠️  Existe un gran error conceptual en la entrega de la empresa desarrolladora en este proceso. Se asocia el Sistema de Coordenadas de Referencia del mapa a las geometrías de los objetos geográficos. **Esto será subsanado en versiones próximas de API-IDEE**.
+
 Parámetros:
 * **name**: nombre de la capa.
 * **legend**: leyenda de la capa.
 * **isBase**: '_true_' si se quiere definir la capa como capa base, '_false_' en caso contrario. 
+  > * No disponible para la implementación de CesiumJS. 
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión.
 * **infoEventType**: _Opcional_ Parametriza el método de activación del popup para obtener la información de una feature ('click' / 'hover'), por defecto 'click'.
 * **extract**: _Opcional_ Activa la consulta por clic en el objeto geográfico, por defecto _verdadero_.
@@ -71,12 +74,21 @@ console.log(capa.template); // muestra el estado de la propiedad
   * style. Define el estilo de la capa.
   * predefinedStyles: Estilos predefinidos para la capa, aparecen en el selector de capas "LayerSwitcher" para cambiar el estilo de la capa.
   * minZoom. Zoom mínimo aplicable a la capa.
+      > * No disponible para la implementación de CesiumJS. 
   * maxZoom. Zoom máximo aplicable a la capa.
+      > * No disponible para la implementación de CesiumJS. 
   * visibility. Define si la capa es visible o no. Verdadero por defecto.
   * displayInLayerSwitcher. Indica si la capa se muestra en el selector de capas.
   * opacity. Opacidad de capa, por defecto 1.
   * minScale: Escala mínima.
   * maxScale: Escala máxima.
+  * height: Define la altura del objeto geográfico. Puede ser un número o una propiedad.
+   > *  Si se define la altura será constante para todos los puntos de los objetos geográficos de la fuente de datos.
+   > *  Sólo disponible para geometrías poligonales.
+   > *  Sólo disponible para la implementación de CesiumJS.
+  * clampToGround: Define si el objeto geográfico se debe ajustar al suelo, por defecto falso.
+   > *  Si se indica este parámetro el parámetro height se obviará.
+   > *  Sólo disponible para la implementación de CesiumJS.
 
 ### Ejemplo completo de creación de capa Vector:
 ```javascript
