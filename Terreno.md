@@ -65,6 +65,21 @@ requestWaterMask: false
 });
 ```
 
+**Capa Terrain**
+- tipoCapa: TERRAIN
+- leyenda: texto que aparecerá en el TOC
+- urlServicio: url del servicio
+- nombreCapa: nombre de la capa
+- Visible: true/false
+- Mostrarse en el TOC: true/false
+
+Nota: la capa terreno siempre se añade por defecto por lo que si se desea incluir una nueva debe ser eliminada previamente.
+
+Nota: solo disponible para implementación CesiumJS.
+
+Ejemplo: <a href="https://componentes.cnig.es/api-core/?implementation=cesium&layers=OSM,Terrain*MDT_Terrain*https://qm-mdt.idee.es/1.0.0/terrain*MDT_Terrain*true*false">https://componentes.cnig.es/api-core/?implementation=cesium&layers=OSM,Terrain*MDT_Terrain*https://qm-mdt.idee.es/1.0.0/terrain*MDT_Terrain*true*false</a>
+
+
 
 
 
