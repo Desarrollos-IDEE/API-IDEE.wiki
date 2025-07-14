@@ -58,7 +58,7 @@ const tiles3d = new M.layer.Tiles3D({
 }, {}, {
   show: false,
 });
-
+```
 
 ### Ejemplo completo de creación de capa Tiles3D:
 ```javascript
@@ -72,7 +72,7 @@ const tiles3d_001 = new M.layer.Tiles3D({
     pointSize: 0.3,
   },
 });
-
+```
 
 
 
