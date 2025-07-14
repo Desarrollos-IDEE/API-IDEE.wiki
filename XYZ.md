@@ -62,6 +62,7 @@ Donde:
   * minScale: Escala mínima.
   * maxScale: Escala máxima.
   * crossOrigin: Atributo crossOrigin para las imágenes cargadas.
+  > * No tiene efecto en Cesium.
 * **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad).  
  Ejemplo vendorOptions:
 ```javascript
