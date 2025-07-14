@@ -1,10 +1,27 @@
 ![5](https://www.ign.es/resources/viewer/images/logoApiCnig0.5.png)
 
 
-### **¿Qué es la API-IDEE?**
-###
+🌐# ¿Qué es la API-IDEE?
 
-La API IDEE es una herramienta que permite integrar de una forma sencilla un visualizador de mapas interactivo en cualquier página web y configurarlo consumiendo servicios web WMS, WFS, ficheros KML, etc. Además, provee la capacidad de añadir una gran cantidad de herramientas y controles.
+La **API-IDEE** es una plataforma de desarrollo de **visualizadores cartográficos web** basada en tecnologías abiertas como **OpenLayers** y **CesiumJS**. Su objetivo es proporcionar una solución común, flexible y extensible para la visualización de información geográfica en el entorno web.
+
+API-IDEE nace de un _fork_ de API-CNIG, del IGN/CNIG y de la fusión con Mapea, de la junta de Andalucía. API-IDEE se ha convertido en una herramienta colaborativa que cuenta con la participación de:
+
+- **Instituto Geográfico Nacional/ Centro Nacional de Información Geográfica (IGN/CNIG)**
+- **Junta de Andalucía**
+- **Área Metropolitana de Barcelona (AMB)**
+- **Infraestructura de Datos Espaciales de Extremadura (IDEEX)**
+---
+
+## Objetivos principales
+
+- Facilitar la creación de **visualizadores cartográficos personalizados** sin necesidad de conocimientos avanzados en programación.
+- Promover la **interoperabilidad** mediante el uso de estándares OGC (WMS, WMTS, WFS, KML, etc.).
+- Fomentar la **colaboración institucional** en el desarrollo de herramientas geoespaciales.
+- Ofrecer una **experiencia de usuario moderna y adaptable** a distintos dispositivos.
+
+---
+
 
 Para adaptarse a las necesidades de los usuarios y ser mucho más flexible, la API IDEE cuenta con dos APIs. De esta manera, es el propio usuario el que escoge la que más se adapte a sus necesidades:
 
