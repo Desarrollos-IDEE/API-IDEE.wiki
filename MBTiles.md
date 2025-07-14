@@ -34,6 +34,7 @@ Donde:
 * **url**: URL del fichero o servicio que genera la capa.
 * **type**: tipo de capa.
 * **maxZoomLevel**: zoom máximo aplicable para el cálculo de resoluciones.
+> * No disponible para la implementación de CesiumJS.
 * **isBase**: '_true_' si se quiere definir la capa como capa base, '_false_' en caso contrario. 
 * **maxExtent**: restringe la visualización a una región específica.
 * **legend**: indica el nombre que queremos que aparezca en el árbol de contenidos, si lo hay.
@@ -56,6 +57,8 @@ Donde:
   * minScale: Escala mínima.
   * maxScale: Escala máxima.
   * crossOrigin: Atributo crossOrigin para las imágenes cargadas.
+> * No disponible para la implementación de CesiumJS.
+
 * **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). Ejemplo vendorOptions:
 ```javascript
 const loadFunction = (z, x, y) => {
