@@ -33,10 +33,11 @@ Los parámetros del constructor de la capa son los siguientes:
   * contentAttributions. Atribuciones por objetos geográficos, por defecto vacío.
   * contentType. Tipo de url de “contentAttributions” (KML o GeoJSON).
 * **isBase**: Este tipo de capa no podrá ser capa base.
-*
+
 * **options**: Estas opciones se mandarán a la implementación de la capa.
    * requestWaterMask: Indica si se cargan las texturas de las áreas del mapa cubiertas por agua,
     como el sombreado o las animaciones de las olas.
+
 * **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad).
 
 Ejemplo vendorOptions:
