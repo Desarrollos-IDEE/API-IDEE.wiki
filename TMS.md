@@ -57,6 +57,7 @@ Donde:
   * minZoom: Zoom mínimo aplicable a la capa.
   * maxZoom: Zoom máximo aplicable a la capa.
   * crossOrigin: Atributo crossOrigin para las imágenes cargadas.
+  > * No tiene efecto en Cesium.
   * minScale: Escala mínima.
   * maxScale: Escala máxima.
 
