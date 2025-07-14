@@ -20,6 +20,10 @@ API-IDEE nace de un _fork_ de API-CNIG, del IGN/CNIG y de la fusión con Mapea, 
 - Fomentar la **colaboración institucional** en el desarrollo de herramientas geoespaciales.
 - Ofrecer una **experiencia de usuario moderna y adaptable** a distintos dispositivos.
 
+
+> 📝 **Nota**: La API-IDEE está en constante evolución gracias a la colaboración entre administraciones públicas, lo que garantiza su adaptación a nuevas necesidades tecnológicas y normativas.
+
+
 ---
 
 
