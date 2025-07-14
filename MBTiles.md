@@ -50,7 +50,7 @@ Donde:
   * contentAttributions. Atribuciones por objetos geográficos, por defecto vacío. 
   * contentType. Tipo de url de “contentAttributions” (KML o GeoJSON).
 
-* **options**: estas opciones se mandarán a la implementación de la capa.
+**options**: estas opciones se mandarán a la implementación de la capa.
   * displayInLayerSwitcher: indica si la capa se muestra en el selector de capas.
   * minZoom: Zoom mínimo aplicable a la capa.
   * maxZoom: Zoom máximo aplicable a la capa.
@@ -59,7 +59,7 @@ Donde:
   * crossOrigin: Atributo crossOrigin para las imágenes cargadas.
 > * No disponible para la implementación de CesiumJS.
 
-* **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). Ejemplo vendorOptions:
+**vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). Ejemplo vendorOptions:
 ```javascript
 const loadFunction = (z, x, y) => {
   return new Promise((resolve) => {
