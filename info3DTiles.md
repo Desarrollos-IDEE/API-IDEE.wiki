@@ -1,4 +1,4 @@
-# Servicio 3D Tiles
+# + info sobre servicio 3D Tiles
 
 **3D Tiles** es un formato abierto diseñado para la **transmisión y visualización eficiente de grandes conjuntos de datos geoespaciales 3D heterogéneos**. Fue desarrollado por **CesiumJS** y aprobado como estándar comunitario por el **Open Geospatial Consortium (OGC)**.
 
