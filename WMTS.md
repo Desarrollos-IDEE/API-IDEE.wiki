@@ -57,14 +57,23 @@ Donde:
   * maxZoom: Zoom máximo aplicable a la capa.
   * minZoom: Zoom mínimo aplicable a la capa.
   * minScale: Escala mínima.
+  > * No disponible para la implementación de CesiumJS.
   * maxScale: Escala máxima.
+  > * No disponible para la implementación de CesiumJS.
   * minResolution: Resolucción mínima.
+  > * No disponible para la implementación de CesiumJS.
   * maxResolution: Resolucción máxima.
+  > * No disponible para la implementación de CesiumJS.
   * format: Formato. El formato por defecto es png.
   * crossOrigin: Atributo crossOrigin para las imágenes cargadas.
+  > * No disponible para la implementación de CesiumJS.
   * visibility: Define si la capa es visible o no. Verdadero por defecto.
   * displayInLayerSwitcher: Indica si la capa se muestra en el selector de capas.
   * opacity: Opacidad de capa, por defecto 1.
+  * tileMatrixLabels: Lista de identificadores en TileMatrix para usar en solicitudes WMTS, uno por nivel de TileMatrix. 
+  > * Solo disponible para la implementación de CesiumJS.
+
+
 * **vendorOptions**. Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad).  
  
 Ejemplo vendorOptions:
