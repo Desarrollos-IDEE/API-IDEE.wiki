@@ -1,5 +1,5 @@
 **WMS** (**W**eb **M**ap **S**ervice)  
-WMS devuelve un mapa en formato imagen de un conjunto de capas ráster o vectoriales. Permitiendo la personalización de las capas mediante estilos. Se trata de un mapa dínamico. Definido por una URL, el servicio puede ofrecer una o muchas capas, individuales o agrupadas, cada una con un nombre propio. Hay varias formas de añadir capas WMS:  
+WMS devuelve un mapa en formato imagen de un conjunto de capas ráster o vectoriales. Permitiendo la personalización de las capas mediante estilos. Se trata de un servicio dinámico. Definido por una URL, el servicio puede ofrecer una o muchas capas, individuales o agrupadas, cada una con un nombre propio. Hay varias formas de añadir capas WMS:  
 
 1.- En el constructor del mapa:
 ``` javascript 
@@ -68,6 +68,7 @@ Los parámetros del constructor de la capa son los siguientes:
 * **version**: Versión de la capa. Puede haber servicios WMS que no soporten la versión 1.3.0 del estándar OGC. En estos casos, hay que forzar la petición al servicio a la versión que soporta con el parámetro version.
 * **isBase**: '_true_' si se quiere definir la capa como capa base, '_false_' en caso contrario. 
 * **tiled**: '_true_' si queremos dividir la capa en teselas, '_false_' en caso contrario.  
+> * Sobre la implementación de CesiumJS, será siempre '_true_', ya que la empresa desarrolladora no implementó la opción de no pedir el servicio sin teselar
 * **visibility**: '_true_' si la capa es visible, '_false_' si queremos que no lo sea. En este caso la capa sería detectada por las extensiones que hagan un listado de capas y aparecería como no visible.  
 * **useCapabilities**: Define si se utilizará el capabilities para generar la capa. 
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión. 
@@ -84,6 +85,7 @@ Los parámetros del constructor de la capa son los siguientes:
 
 * **options**: Estas opciones se mandarán a la implementación de la capa.
   * singleTile: Indica si la tesela es única o no. Sobrescribe el parámetro **tiled**
+  > * Sin efecto sobre la implementación de CesiumJS
   * animated: Define si la capa está animada, el valor predeterminado es falso.
   * format: Formato de la capa, por defecto image/png.
   * styles: Estilos de la capa.
@@ -93,9 +95,13 @@ Los parámetros del constructor de la capa son los siguientes:
   * queryable: Indica si la capa es consultable.
   * crossOrigin: Atributo crossOrigin para las imágenes cargadas.
   * minScale: Escala mínima.
+  > * Sin efecto sobre la implementación de CesiumJS
   * maxScale: Escala máxima.
+  > * Sin efecto sobre la implementación de CesiumJS
   * minResolution: Resolución mínima.
+  > * Sin efecto sobre la implementación de CesiumJS
   * maxResolution: Resolución máxima.
+  > * Sin efecto sobre la implementación de CesiumJS
   * opacity: Opacidad de capa, por defecto 1.
   * ratio: Determina el tamaño de la solicitud de la imagen. 1 significa que las solicitudes de imágenes son del tamaño de la ventana gráfica del mapa, 2 significa el doble del ancho y alto de la ventana gráfica del mapa, y así sucesivamente. Debe ser 1 o superior. Por defecto: 1.
 * **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad).  
