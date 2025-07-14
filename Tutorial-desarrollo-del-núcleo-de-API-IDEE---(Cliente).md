@@ -39,6 +39,13 @@ En esta página vamos a guiar paso por paso cómo comenzar con el desarrollo de 
 
 Este comando levantará en localhost:8080/test/development/CP-0001-map/CP-001.html. En esta página, se llama a la parte de javascript (CP-0001-map/CP-001.js) donde se hacen las importaciones de los métodos y clases de la librería API-IDEE. El código de la librería se encuentra en API-IDEE/api-idee-js/src/facade/js/ y es importada desde aquí a partir de la clase IDEE ( import { map as Mmap } from 'IDEE/api-idee' )
 
+Dependiendo de la implementación que se quiera probar, los comandos a ejecutar serán los siguientes:
+```bash
+    npm start:ol – –name=[ruta + nombre del test]
+    npm start:cesium – –name=[ruta + nombre del test]
+
+```
+
 7./ Para comprobar que en producción funcionará el código que hemos desarrollado, se compila el núcleo, creando un minimizado de la librería javascript de API-IDEE
 
 ```bash
