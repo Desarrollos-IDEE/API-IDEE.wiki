@@ -4,7 +4,7 @@
 </p>
 
 
-🌐# ¿Qué es la API-IDEE?
+# 🌐¿Qué es la API-IDEE?
 
 La **API-IDEE** es una plataforma de desarrollo de **visualizadores cartográficos web** basada en tecnologías abiertas como **OpenLayers** y **CesiumJS**. Su objetivo es proporcionar una solución común, flexible y extensible para la visualización de información geográfica en el entorno web.
 
