@@ -1,4 +1,7 @@
-![5](https://componentes.idee.es/estaticos/imagenes/logos/API_IDEE/API_2.1/API_2.1.svg)
+
+<p align="center">
+<img src="https://componentes.idee.es/estaticos/imagenes/logos/API_IDEE/API_2.1/API_2.1.svg" alt="5" width="500">
+</p>
 
 
 🌐# ¿Qué es la API-IDEE?
