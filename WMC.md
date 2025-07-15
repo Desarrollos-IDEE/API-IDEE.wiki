@@ -1,3 +1,5 @@
+*Importante:* Está actualmente en desarrollo por lo que no es recomendable su uso.
+
 **WMC** (Web Map Context, o Web View Context) es un [estándar de definición de mapas OGC](http://www.opengeospatial.org/standards/wmc?iframe=true&width=100%&height=100%). Trabajar con capas WMS independientes puede ser suficiente en muchos casos, pero si manejamos un número elevado de las mismas, o si queremos personalizar comportamientos tales como activación/desactivación de visibilidad por escala o personalización de la leyenda, es conveniente agruparlas en un único **contexto de mapas**.
 
 El siguiente es un wmc que incluye diversas capas: https://componentes.idee.es/estaticos/Datos/WMC/context_cdau_callejero.xml
