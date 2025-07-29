@@ -29,7 +29,7 @@ Donde:
 * **displayInLayerSwitcher**: Indica si la capa se muestra en el selector de capas.
 * **provider**: Proveedor de teselas para una capa ráster en un archivo GeoPackageTile.
 
-Los métodos de mapa getGeoPackageTile() y removeGeoPackageTile(layer) permiten gestionar las capas GeoPackageTile existentes. De manera más general, análogamente puede hacerse getLayers() y removeLayers(layer).
+Los métodos de mapa _getGeoPackageTile()_ y _removeGeoPackageTile(layer)_ permiten gestionar las capas GeoPackageTile existentes. De manera más general, análogamente puede hacerse _getLayers()_ y _removeLayers(layer)_.
 
-removeGeoPackageTile([layer1, layer2])
-removeLayers([layer1, layer2])
+* _removeGeoPackageTile([layer1, layer2])_
+* _removeLayers([layer1, layer2])_
