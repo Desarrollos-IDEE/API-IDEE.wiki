@@ -2,11 +2,19 @@
 
 De esta forma se pueden añadir al mapa:
 ```javascript
-const gpkgTile = new IDEE.layer.GeoPackageTile({
-  name: 'GeoPackage Tile',
-}, provider);
-mapa.addLayers(gpkgTile);
-// También puede usarse map.addGeoPackageTile(gpkgTile);
+
+fetch('https://componentes.idee.es/estaticos/Datos/gpkg/rivers.gpkg').then((response) => {
+  const gpkg = new IDEE.layer.GeoPackage(response);
+  gpkg.connector_.getTileProviders().then((providers) => {
+  providers.forEach((provider) => {
+     const gpkgTile = new IDEE.layer.GeoPackageTile({
+        name: 'GeoPackage Tile',
+      }, provider);
+     mapa.addGeoPackageTile(gpkgTile);
+     // También puede usarse mapa.addLayers(gpkgTile);
+    });
+  });
+});
 ```
 
 Donde:
