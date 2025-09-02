@@ -113,11 +113,11 @@ const layer = new IDEE.layer.WFS({
   ids: "3,4"
 }, {
   // aplica un estilo a la capa
- style: new IDEE.style.Polygon({
+ style: new IDEE.style.Generic({polygon: {
     fill: {
       color: 'red'
     }
-  }),
+  }}),
   visibility: false // capa no visible en el mapa
 }, {
   opacity: 0.5 // aplica opacidad a la capa
