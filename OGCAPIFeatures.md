@@ -103,11 +103,11 @@ const layer = new IDEE.layer.OGCAPIFeatures({
 }, {
   displayInLayerSwitcher: false, // no muestra capa en TOC
   // aplica un estilo a la capa
-  style: new IDEE.style.Point({
+  style: new IDEE.style.Generic({point: {
     fill: {
       color: 'red',
     }
-  })
+  }})
 }, {
   opacity: 0.5 // aplica opacidad a la capa
 });
