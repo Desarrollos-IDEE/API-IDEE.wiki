@@ -79,11 +79,11 @@ const mvt = new IDEE.layer.MVT({
 }, {
   minZoom: 5, // zoom mínimo aplicable a la capa.
   // aplica un estilo a la capa
-  style: new IDEE.style.Polygon({
+  style: new IDEE.style.Generic({polygon: {
     fill: {
       color: 'red'
     }
-  })
+  }})
 }, {
   opacity: 0.5 // aplica opacidad a la capa
 });
