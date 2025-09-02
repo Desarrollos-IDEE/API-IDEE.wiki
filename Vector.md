@@ -96,12 +96,12 @@ const capaVectorial = new IDEE.layer.Vector({
   name: 'capaVectorial'
 }, {
   // aplica un estilo a la capa
-  style: new IDEE.style.Point({
+  style: new IDEE.style.Generic({point: {
     radius: 5,
     fill: {
       color: 'red'
     }
-  }),
+  }}),
   minZoom: 10 // zoom mínimo aplicable a la capa
 });
 ```
