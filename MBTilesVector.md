@@ -56,7 +56,6 @@ Donde:
 * **maxExtent**: restringe la visualización a una región específica.
 * **legend**: nombre que aparece en el árbol de contenidos.
 * **isBase**: '_true_' si se quiere definir la capa como capa base, '_false_' en caso contrario. 
-* **tileLoadFunction**: función de carga de la tesela vectorial.
 * **source**: fuente de la capa.
 * **tileSize**: tamaño de la tesela.
 * **visibility**: indica si la capa es visible o no.
