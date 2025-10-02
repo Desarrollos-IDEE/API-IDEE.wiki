@@ -29,7 +29,7 @@ Un dataset 3D Tiles se compone de:
 - `tileset.json`: archivo raíz que define la jerarquía de tiles y sus propiedades.
 - Archivos `.b3dm`, `.i3dm`, `.pnts`, `.cmpt`,  etc., que contienen los datos binarios de cada tesela.
 
-### Tipos de tile:
+### Tipos de teselas:
 
 | Tipo     | Descripción                              |
 |----------|------------------------------------------|
