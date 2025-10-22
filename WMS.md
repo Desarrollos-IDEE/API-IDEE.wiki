@@ -68,7 +68,7 @@ Los parámetros del constructor de la capa son los siguientes:
 * **version**: Versión de la capa. Puede haber servicios WMS que no soporten la versión 1.3.0 del estándar OGC. En estos casos, hay que forzar la petición al servicio a la versión que soporta con el parámetro version.
 * **isBase**: '_true_' si se quiere definir la capa como capa base, '_false_' en caso contrario. 
 * **tiled**: '_true_' si queremos dividir la capa en teselas, '_false_' en caso contrario.  
-> * Sobre la implementación de CesiumJS, será siempre '_true_', ya que la empresa desarrolladora no implementó la opción de no pedir el servicio sin teselar
+> * Sobre la implementación de CesiumJS, será siempre '_true_'.
 * **visibility**: '_true_' si la capa es visible, '_false_' si queremos que no lo sea. En este caso la capa sería detectada por las extensiones que hagan un listado de capas y aparecería como no visible.  
 * **useCapabilities**: Define si se utilizará el capabilities para generar la capa. 
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión. 
