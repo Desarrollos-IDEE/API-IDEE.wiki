@@ -42,7 +42,7 @@ capaVectorial.addFeatures([feature])
 
  ⚠️  Las capas Vector deben de estar previamente cargadas en el mapa antes de añadir los objetos geográficos.
 
- ⚠️  Existe un gran error conceptual en la entrega de la empresa desarrolladora en este proceso. Se asocia el Sistema de Coordenadas de Referencia del mapa a las geometrías de los objetos geográficos. **Esto será subsanado en versiones próximas de API-IDEE**.
+ ⚠️  Se asocia el Sistema de Coordenadas de Referencia del mapa a las geometrías de los objetos geográficos. **Esto será subsanado en versiones próximas de API-IDEE** debido a que es un gran error conceptual.
 
 Parámetros:
 * **name**: nombre de la capa.
