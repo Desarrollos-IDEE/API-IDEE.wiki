@@ -73,9 +73,9 @@ console.log(capa.template); // muestra el estado de la propiedad
   * style: Define el estilo de la capa.
   * predefinedStyles: Estilos predefinidos para la capa, aparecen en el selector de capas "LayerSwitcher" para cambiar el estilo de la capa.
   * getFeatureOutputFormat: Formato de los objetos geográficos, por defecto 'application/json'.
-      > * Para la implementación de CesiumJS, sólo se permite formato JSON/GeoJSON debido a la entrega realizada por la empresa desarrolladora, **no cumpliendo con INSPIRE**.
+      > * Para la implementación de CesiumJS, sólo se permite formato JSON/GeoJSON.
   * describeFeatureTypeOutputFormat: Describe el formato de salida de los objetos geográficos.
-      > * Para la implementación de CesiumJS, sólo se permite formato JSON/GeoJSON debido a la entrega realizada por la empresa desarrolladora, **no cumpliendo con INSPIRE**.
+      > * Para la implementación de CesiumJS, sólo se permite formato JSON/GeoJSON.
   * vendor: Proveedor.
   * minZoom: Zoom mínimo aplicable a la capa.
       > * No disponible para la implementación de CesiumJS. 
