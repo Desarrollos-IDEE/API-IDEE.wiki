@@ -121,6 +121,7 @@
 &nbsp;[**5.3. API REST Actions**](5.3.-API-REST-Actions)   
 &nbsp;[**5.4. Servicio de correos electrónicos**](5.4.-Servicio-de-correos-electrónicos)   
 &nbsp;[**5.5. Capas rápidas**](5.5.-Capas-rápidas)   
+&nbsp;[**5.6. Parametrizacion API-REST plugins externos**](Parametrizacion-API-REST-plugins-externos)
 
 [**6. PARAMETRIZACIÓN VISUALIZADORES**](6.-Parametrización-Visualizadores) 
 
