@@ -73,8 +73,6 @@ const layer = new IDEE.layer.OSM({
    animated: true // activa animación
 },{
    opacity:0.5 // aplica opacidad a la capa
-   tileLoadFunction: (imageTile, src) => {
-       imageTile.getImage().src = src;
    }
 });
 ```
