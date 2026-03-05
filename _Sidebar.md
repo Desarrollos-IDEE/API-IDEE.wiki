@@ -37,7 +37,7 @@
    <b><b><a href=2.1.1.4.-Capas-rápidas>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.4. Capas rápidas</b>      
    <b><b><a href=2.1.1.5.-Grupo-de-capas>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.5. Grupo de capas</b>      
    <b><b><a href=2.1.1.6.-Secciones>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.6. Secciones</b>      
-   <b><b><a href=2.1.1.7.-GeoPackage>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.7. GeoPackage</b>
+   <b><b><a href=2.1.1.7.-GeoPackage>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.7. GeoPackage</b><br>
    <b><b><a href=2.1.1.8.-Capas-externas>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.8. Capas externas</b>
 
 &nbsp;&#9632; <b><a href=2.1.2.-Simbolización> 2.1.2. Simbolización</b>     
