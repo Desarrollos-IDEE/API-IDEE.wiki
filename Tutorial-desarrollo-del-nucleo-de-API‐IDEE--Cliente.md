@@ -1,18 +1,18 @@
 ### ** ! Página en desarrollo**
 
-En esta página vamos a guiar paso por paso cómo comenzar con el desarrollo de la parte cliente de API-IDEE
+En esta página vamos a guiar paso por paso cómo comenzar con el desarrollo de la parte cliente de API-CNIG
 
 1./ Realizamos un "clone" del repositorio en la máquina donde se vaya a desarrollar:
 
 ```bash
     cd {ruta de la carpeta donde se quiera hacer el clone}
-    git clone https://github.com/Desarrollos-IDEE/API-IDEE
+    git clone https://github.com/IGN-CNIG/API-CNIG/tree/master
 ```
 
 2./ Vamos a la carpeta del proyecto y nos cambiamos a la rama "develop":
 
 ```bash
-    cd API-IDEE
+    cd API-CNIG
     git checkout develop
     git pull
 ```
