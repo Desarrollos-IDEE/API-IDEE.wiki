@@ -2,9 +2,9 @@ Para la compilación del proyecto API-IDEE debemos acceder al módulo api-idee-p
 ```
 mvn clean package -P <perfil_compilación>
 ```
-Los perfiles de compilación disponibles se encuentran dados de alta en https://github.com/Desarrollos-IDEE/API-IDEE/blob/master/api-idee-parent/pom.xml dentro de la etiqueta "profiles". La etiqueta "id" define el nombre del perfil de compilación.
+Los perfiles de compilación disponibles se encuentran dados de alta en https://github.com/Desarrollos-IDEE/API-IDEE/blob/develop/api-idee-parent/pom.xml dentro de la etiqueta "profiles". La etiqueta "id" define el nombre del perfil de compilación.
 
-La definición de propiedades de cada uno de ellos se encuentran en: https://github.com/Desarrollos-IDEE/API-IDEE/tree/master/api-idee-parent/src/main/filters.
+La definición de propiedades de cada uno de ellos se encuentran en: https://github.com/Desarrollos-IDEE/API-IDEE/tree/develop/api-idee-parent/src/main/filters.
 Estas propiedades se usan para sustituir variables según el entorno donde se desea desplegar el war.
 
 
