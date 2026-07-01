@@ -4,7 +4,7 @@ Es posible que una misma capa acepte más de un tipo de simbología a la vez. En
 * Una capa categorizada por un atributo, con simbología proporcional en base a otro.
 * Una capa con simbología estadística de tartas, a la que se le aplica simbología proporcional para darle a cada tarta un tamaño diferente en base a un atributo del elemento.
 
-![composite](https://github.com/IGN-CNIG/API-CNIG/assets/50570110/4d39868f-2ae7-44f1-915f-814b509f6ad6)
+![composite](images/composite.png)
 
 
 Sin embargo, no todas las combinaciones de estilos son posibles. Así por ejemplo, no tendría sentido aplicar en una misma capa una simbología por Coropleta y otra por Categorización, ya que ambas se pisarían. 
@@ -186,7 +186,7 @@ campamentos.setStyle(categoryStyle);
 No permite vendorOptions. 
 
 Ejemplos:
-- [Aplicación de una composición de varios estilos](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/estiloComposicion01.html)
+- [Aplicación de una composición de varios estilos](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/estiloComposicion01.html)
 
 
 

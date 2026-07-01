@@ -73,9 +73,11 @@ const layer = new IDEE.layer.OSM({
    animated: true // activa animación
 },{
    opacity:0.5 // aplica opacidad a la capa
+   tileLoadFunction: (imageTile, src) => {
+      imageTile.getImage().src = src;
    }
 });
 ```
 Ejemplos:
-- [Carga de servicio XYZ de OSM](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/Capas_XYZ_OSM01.html])
+- [Carga de servicio XYZ de OSM](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/Capas_XYZ_OSM01.html])
 

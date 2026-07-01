@@ -2,7 +2,7 @@
 
 **Requisitos e instalación de dependencias**: Node.js (version >=8.x.x)
 
-Existe una [herramienta para crear la estructura base del plugin](https://www.npmjs.com/package/api-cnig-create-plugin), se instala con el comando `npm install -g api-cnig-create-plugin@latest .` 
+Existe una [herramienta para crear la estructura base del plugin](https://www.npmjs.com/package/api-idee-create-plugin), se instala con el comando `npm install -g api-idee-create-plugin@latest .` 
 
 
 Se tienen que tener en cuenta los requisitos de desarrollo sobre la fachada y la implementación.

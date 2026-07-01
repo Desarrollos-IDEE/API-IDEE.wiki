@@ -106,4 +106,4 @@ const capaVectorial = new IDEE.layer.Vector({
 });
 ```
 Ejemplo:
-- [Carga de una capa vectorial](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/Capas_vector.html)
+- [Carga de una capa vectorial](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/Capas_vector.html)

@@ -93,6 +93,6 @@ const layer = new IDEE.layer.XYZ({
 
 ```
 **Ejemplo funcional**
-- [Utilización de servicio XYZ](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/Capas_XYZ.html)
+- [Utilización de servicio XYZ](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/Capas_XYZ.html)
 
 

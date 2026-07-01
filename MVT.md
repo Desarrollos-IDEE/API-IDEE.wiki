@@ -90,4 +90,4 @@ const mvt = new IDEE.layer.MVT({
 ```
 
 **Ejemplo funcional**
-* [Utilización de servicio vectorial teselado (MVT)](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/Capas_MVT01.html)
+* [Utilización de servicio vectorial teselado (MVT)](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/Capas_MVT01.html)

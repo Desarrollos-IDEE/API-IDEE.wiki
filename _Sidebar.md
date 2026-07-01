@@ -38,6 +38,7 @@
    <b><b><a href=2.1.1.5.-Grupo-de-capas>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.5. Grupo de capas</b>      
    <b><b><a href=2.1.1.6.-Secciones>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.6. Secciones</b>      
    <b><b><a href=2.1.1.7.-GeoPackage>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.7. GeoPackage</b><br>
+   <b><b><a href=2.1.1.8.-Capas-externas>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.8. Capas externas</b>
 
 &nbsp;&#9632; <b><a href=2.1.2.-Simbolización> 2.1.2. Simbolización</b>     
   <b><a href=2.1.2.1.-Genérica>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.2.1. Genérica</b>      
@@ -120,7 +121,8 @@
 &nbsp;[**5.2. Base de Datos API-REST**](5.2.-Base-de-datos-API-REST)   
 &nbsp;[**5.3. API REST Actions**](5.3.-API-REST-Actions)   
 &nbsp;[**5.4. Servicio de correos electrónicos**](5.4.-Servicio-de-correos-electrónicos)   
-&nbsp;[**5.5. Capas rápidas**](5.5.-Capas-rápidas)   
+&nbsp;[**5.5. Capas rápidas**](5.5.-Capas-rápidas)<br>
+&nbsp;[**5.6. Parametrización API-REST plugins externos**](5.6.-Parametrización-API-REST-plugins-externos)   
 
 [**6. PARAMETRIZACIÓN VISUALIZADORES**](6.-Parametrización-Visualizadores) 
 

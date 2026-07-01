@@ -1,4 +1,4 @@
-API-CNIG contiene una serie de [proyecciones predefinidas](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/impl/ol/js/projections.js), que se utilizan para la construcción de mapas y algunas operaciones internas.
+API-IDEE contiene una serie de [proyecciones predefinidas](https://github.com/Desarrollos-IDEE/API-IDEE/blob/develop/api-idee-js/src/impl/ol/js/projections.js), que se utilizan para la construcción de mapas y algunas operaciones internas.
 
 Las páginas https://epsg.io/ y https://spatialreference.org/ ofrecen información sobre múltiples proyecciones.
 

@@ -1,6 +1,6 @@
 Un mapa de coropletas es un mapa en el que las regiones toman un estilo (color) en base al valor, dentro de una escala de rangos, del dato contenido en uno de sus atributos. 
 
-![coropleta](https://github.com/IGN-CNIG/API-CNIG/assets/50570110/309e29ab-2cda-418a-9105-e4ac02150e72)
+![coropleta](https://github.com/Desarrollos-IDEE/API-IDEE/assets/50570110/309e29ab-2cda-418a-9105-e4ac02150e72)
 
 
 Por tanto, para construir dicho mapa, es necesario especificar al menos los siguientes parámetros:
@@ -69,5 +69,5 @@ No permite vendorOptions
 
 
 Ejemplos:
-- [Aplicar estilo corpletas](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/estiloCoropletas01.html)
-- [Aplicar estilo mediante función a capa WFS](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/estiloCoropletas02.html)
+- [Aplicar estilo corpletas](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/estiloCoropletas01.html)
+- [Aplicar estilo mediante función a capa WFS](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/estiloCoropletas02.html)

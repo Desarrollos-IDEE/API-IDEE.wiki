@@ -114,5 +114,5 @@ const layer = new IDEE.layer.WMTS({
 ```
 
 **Ejemplo funcional**
-* [Utilización de servicio de visualización WMTS](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/Capas_WMTS.html)
+* [Utilización de servicio de visualización WMTS](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/Capas_WMTS.html)
 

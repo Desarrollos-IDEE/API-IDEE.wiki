@@ -1,6 +1,6 @@
 La simbología proporcional suele utilizarse para mostrar un atributo de los elementos de una capa con un símbolo de tamaño proporcional al valor del mismo en el contexto global del capa.
 
-![proporcional](https://github.com/IGN-CNIG/API-CNIG/assets/50570110/be9106c5-06b1-469e-b50a-fecbd67aefe6)
+![proporcional](images/proporcional.png)
 
 Por tanto, para construir un mapa con simbología proporcional, necesitaremos lo siguiente:
 * Atributo que contiene el dato
@@ -158,4 +158,4 @@ new IDEE.style.Proportional('total_to', 10, 50,
 ```
 
 Ejemplos:
-- [Aplicar estilo mediante función a GeoJSON](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/estiloProporcional01.html)
+- [Aplicar estilo mediante función a GeoJSON](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/estiloProporcional01.html)

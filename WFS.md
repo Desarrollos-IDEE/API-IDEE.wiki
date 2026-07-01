@@ -182,5 +182,5 @@ http://...?request=getFeature&....&parametro1=valor1&parametro2=valor2
 
 **Ejemplos funcionales**
 
-* [Servicio Vectorial WFS](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/Capas_WFS01.html)  
+* [Servicio Vectorial WFS](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/Capas_WFS01.html)  
 

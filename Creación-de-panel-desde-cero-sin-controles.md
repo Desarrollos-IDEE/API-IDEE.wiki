@@ -1,4 +1,4 @@
-En esta página vamos a guiar paso por paso cómo crear un panel y añadir una funcionalidad (cómo crear una extensión personalizada). En resumen, lo que tendremos que hacer es añadir el CSS necesario para establecer el estilo del resto de extensiones que tiene la APICNIG, añadir la estructura genérica interna de las extensiones y añadir una funcionalidad a través de una función de javascript. Los pasos a seguir para al creación de un panel personalizado son los siguientes:
+En esta página vamos a guiar paso por paso cómo crear un panel y añadir una funcionalidad (cómo crear una extensión personalizada). En resumen, lo que tendremos que hacer es añadir el CSS necesario para establecer el estilo del resto de extensiones que tiene la API-IDEE, añadir la estructura genérica interna de las extensiones y añadir una funcionalidad a través de una función de javascript. Los pasos a seguir para al creación de un panel personalizado son los siguientes:
 
 1./ Añadimos el código CSS que en la etiqueta < style > dentro del < head > . Esta parte le dará el mismo aspecto de estilo que el resto de extensiones de la API-IDEE:
 
@@ -179,5 +179,5 @@ Existe una forma de añadir el contenido al panel en un solo paso, directamente 
 ```
 
 Una vez completados estos pasos, habremos creado una extensión nueva en cliente:
-![image](https://github.com/IGN-CNIG/API-CNIG/assets/84268457/f6154189-26ac-434c-ad70-5048e924922d)
+![image](https://github.com/Desarrollos-IDEE/API-IDEE/assets/84268457/f6154189-26ac-434c-ad70-5048e924922d)
 

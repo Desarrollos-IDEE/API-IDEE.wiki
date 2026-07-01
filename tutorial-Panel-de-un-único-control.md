@@ -1,4 +1,4 @@
-IGN-CNIG/APIPara entender esta sección, primero hay que saber [Cómo crear un control](https://github.com/Desarrollos-IDEE/API-IDEE/wiki/Crear-Control-Personalizado). Una vez se tiene el conocimiento sobre los controles, se va a explicar cómo crear un panel de un único control a través del siguiente ejemplo:
+Para entender esta sección, primero hay que saber [Cómo crear un control](https://github.com/Desarrollos-IDEE/API-IDEE/wiki/Crear-Control-Personalizado). Una vez se tiene el conocimiento sobre los controles, se va a explicar cómo crear un panel de un único control a través del siguiente ejemplo:
 
 1./ Se añade el CSS necesario para asignar el estilo al panel
 

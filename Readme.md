@@ -4,9 +4,9 @@ Para ello se usa el fichero README.md en la raíz del plugin.
 El formato a seguir es:
 <pre>
 <p align="center">
-  <img src="https://www.ign.es/resources/viewer/images/logoApiCnig0.5.png" height="152" />
+  <img src="https://www.ign.es/resources/viewer/images/logoApiIdee0.5.png" height="152" />
 </p>
-<h1 align="center"><strong>APICNIG</strong> <small>🔌 M.plugin.Miplugin</small></h1>
+<h1 align="center"><strong>API-IDEE</strong> <small>🔌 M.plugin.Miplugin</small></h1>
 
 # Descripción
 
@@ -21,17 +21,17 @@ Para que el plugin funcione correctamente es necesario importar las siguientes d
 
 
 ```html
- <link href="https://componentes.idee.es/api-core/plugins/miplugin/miplugin.ol.min.css" rel="stylesheet" />
- <script type="text/javascript" src="https://componentes.idee.es/api-core/plugins/miplugin/miplugin.ol.min.js"></script>
+ <link href="https://componentes.idee.es/api-idee/plugins/miplugin/miplugin.ol.min.css" rel="stylesheet" />
+ <script type="text/javascript" src="https://componentes.idee.es/api-idee/plugins/miplugin/miplugin.ol.min.js"></script>
 ```
 
 # Uso del histórico de versiones
 
-Existe un histórico de versiones de todos los plugins de API-CNIG en [api-ign-legacy](https://github.com/IGN-CNIG/API-CNIG/tree/master/api-ign-legacy/plugins) para hacer uso de versiones anteriores.
+Existe un histórico de versiones de todos los plugins de API-IDEE en [api-idee-legacy](https://github.com/Desarrollos-IDEE/API-IDEE/tree/develop/api-idee-legacy/plugins) para hacer uso de versiones anteriores.
 Ejemplo:
 ```html
- <link href="https://componentes.idee.es/api-core/plugins/miplugin/miplugin-1.0.0.ol.min.css" rel="stylesheet" />
- <script type="text/javascript" src="https://componentes.idee.es/api-core/plugins/miplugin/miplugin-1.0.0.ol.min.js"></script>
+ <link href="https://componentes.idee.es/api-idee/plugins/miplugin/miplugin-1.0.0.ol.min.css" rel="stylesheet" />
+ <script type="text/javascript" src="https://componentes.idee.es/api-idee/plugins/miplugin/miplugin-1.0.0.ol.min.js"></script>
 ```
 
 
@@ -70,7 +70,7 @@ URL_API?miplugin=position*...
 ### Ejemplo de uso API-REST
 
 ```
-https://componentes.idee.es/api-core/?miplugin=TR*...
+https://componentes.idee.es/api-idee/?miplugin=TR*...
 ```
 
 ### Ejemplo de uso API-REST en base64
@@ -89,7 +89,7 @@ Ejemplo del constructor:
 }
 ```
 ```
-https://componentes.idee.es/api-core/?miplugin=base64=...
+https://componentes.idee.es/api-idee/?miplugin=base64=...
 ```
 
 # Ejemplo de uso

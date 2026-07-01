@@ -1,8 +1,8 @@
 La personalización del mapa que queremos construir recae en las siguientes categorías:  
-* [**Capas**](https://github.com/IGN-CNIG/API-CNIG/wiki/Capas): Son los datos a mostrar y conforman el mapa que se representará. Actualmente, la API-CNIG acepta los principales orígenes de datos OGC.  
-* **Controles**: Son las herramientas que incluye el mapa y que permiten trabajar con él, tales como herramientas de medición, de coordenadas, etc. Se dividen en dos categorías: [controles básicos](https://github.com/IGN-CNIG/API-CNIG/wiki/2.1.-Controles-basicos-y-opciones) y [plugins](https://github.com/IGN-CNIG/API-CNIG/wiki/Plugins).  
-* [**Opciones**](https://github.com/IGN-CNIG/API-CNIG/wiki/2.1.-Controles-basicos-y-opciones): Permiten establecer características concretas del mapa o del área a visualizar, como son el centrado en un punto, nivel de zool inicial, sistema de referencia, etc.
-* **Internacionalización**: Permiten establecer un idioma concreto al mapa, controles y plugins. [Más información](https://github.com/IGN-CNIG/API-CNIG/wiki/i18n).
+* [**Capas**](https://github.com/Desarrollos-IDEE/API-IDEE/wiki/Capas): Son los datos a mostrar y conforman el mapa que se representará. Actualmente, la API-IDEE acepta los principales orígenes de datos OGC.  
+* **Controles**: Son las herramientas que incluye el mapa y que permiten trabajar con él, tales como herramientas de medición, de coordenadas, etc. Se dividen en dos categorías: [controles básicos](https://github.com/Desarrollos-IDEE/API-IDEE/wiki/2.1.-Controles-basicos-y-opciones) y [plugins](https://github.com/Desarrollos-IDEE/API-IDEE/wiki/Plugins).  
+* [**Opciones**](https://github.com/Desarrollos-IDEE/API-IDEE/wiki/2.1.-Controles-basicos-y-opciones): Permiten establecer características concretas del mapa o del área a visualizar, como son el centrado en un punto, nivel de zool inicial, sistema de referencia, etc.
+* **Internacionalización**: Permiten establecer un idioma concreto al mapa, controles y plugins. [Más información](https://github.com/Desarrollos-IDEE/API-IDEE/wiki/i18n).
   * M.language.getTranslation([nombre_idioma]): Retorna un JSON con todas las traducciones.
   * M.plugin.[nombre_plugin].getJSONTranslations([nombre_idioma]): Retorna un JSON con las traducciones de un plugin.
   * M.language.addTranslation([nombre_idioma]): Permite establecer un idioma concretro al mapa, se tiene que declarar antes que M.map. 
@@ -37,7 +37,7 @@ const mapa = new M.map({
 });
 ```
 
-* **Configuration**: Por defecto la API-CNIG proporciona unas configuraciones por defecto: [configuration.js](https://componentes.idee.es/api-core/js/configuration.js)
+* **Configuration**: Por defecto la API-IDEE proporciona unas configuraciones por defecto: [configuration.js](https://componentes.idee.es/api-idee/js/configuration.js)
 
 Para modificar esta configuración se tiene que hacer antes de crear el mapa "M.map". Por ejemplo:
 ```JavaScript
@@ -53,7 +53,7 @@ const map = M.map({
 });
 ``` 
 ### Ejemplos
-**Configuración de visualizador**: https://componentes.idee.es/GaleriaEjemplos_APICNIG/ejemplos/configuracionVisualizador01.html  
+**Configuración de visualizador**: https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/configuracionVisualizador01.html  
 **Configuración de idioma a través de una extensión personalizada**:    
-https://componentes.idee.es/GaleriaEjemplos_APICNIG/ejemplos/cambioIdioma01.html  
-**Extensión fuentes de datos**:   https://componentes.idee.es/GaleriaEjemplos_APICNIG/ejemplos/attributions01.html
+https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/cambioIdioma01.html  
+**Extensión fuentes de datos**:   https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/attributions01.html

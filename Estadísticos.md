@@ -1,6 +1,6 @@
 Entre la información alfanumérica que tenga una capa, pueden existir atributos que posean un significado estadístico, o que sirvan para generar este tipo de gráficas: valores de población, índices de natalidad, niveles de renta, etc. 
 
-![estadisticos](https://github.com/IGN-CNIG/API-CNIG/assets/50570110/d10e92ed-c885-42c3-b944-25885259b6ac)
+![estadisticos](images/estadisticos.png)
 
 
 Para representar gráficamente esos datos mediante estadísticas asociadas a los elementos geométricos, a través del estilo IDEE.style.Chart, podemos configurar los siguientes parámetros:

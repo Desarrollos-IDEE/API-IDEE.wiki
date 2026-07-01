@@ -1,6 +1,6 @@
 Una capa categorizada es una capa cuya simbología se establece asociando un estilo a cada elemento o feature en base al valor de un atributo del mismo. 
 
-![categoria](https://github.com/IGN-CNIG/API-CNIG/assets/50570110/11269891-b809-4205-abf8-3b5bc2fbcebd)
+![categoria](images/categorias.png)
 
 
 Por tanto, para definir ese tipo de simbología, es necesario especificar al menos el **Atributo** del feature por el cual se va a realizar la categorización. Y de manera opcional, la relación de **Valores/Estilos** para la representación de los diferentes valores del atributo. 
@@ -106,4 +106,4 @@ new IDEE.style.Generic(
 
 Ejemplos:
 
-- [Aplicar estilo categorías a un servicio de descarga WFS](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/estiloCategorias01.html)
+- [Aplicar estilo categorías a un servicio de descarga WFS](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/estiloCategorias01.html)

@@ -82,5 +82,5 @@ A continuación se muestra un ejemplo base completo de la explotación de la API
 ```
 
 Otros ejemplos:
-- [Visualizador base](https://componentes.idee.es/GaleriaEjemplos_APICNIG/ejemplos/visualizadorBase01.html)
-- [Visualizador ejemplo](https://componentes.idee.es/GaleriaEjemplos_APICNIG/ejemplos/ejemploVisualizador01.html)
+- [Visualizador base](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/visualizadorBase01.html)
+- [Visualizador ejemplo](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/ejemploVisualizador01.html)

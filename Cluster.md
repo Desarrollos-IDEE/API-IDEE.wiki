@@ -69,7 +69,7 @@ let styleCluster = IDEE.style.Cluster(clusterOptions);
 | Parámetro | Descripción |
 | --------- | ----------- |
 | **ranges** | {Array\<Object\>} - array de objetos con el valor mínimo, el máximo y un _IDEE.style.Point_ |
-| **animated** | {boolean} - booleano que indica si se quiere animación o no al desplegar el cluster. |
+| **animated** | {boolean} - booleano que indica si se quiere animación o no al desplegar el cluster. En Cesium JS siempre tiene valor true. |
 | **hoverInteraction** | {boolean} - booleano que indica si se quiere mostrar el polígono que engloba los elementos al situarse sobre el cluster |
 | **selectInteraction** | {boolean} - booleano que indica si se quiere que al pinchar en un cluster se abra el abanico de puntos o no, por defecto true. |
 | **displayAmount** | {boolean} - booleano que indica si se muestra el número de elementos que componen el cluster |
@@ -140,5 +140,5 @@ new IDEE.style.Generic(
 
 Ejemplos:
 
-- [Aplicación de estilo cluster a capa vectorial](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/estiloAvanzado01.html)
-- [Aplicación de estilos cluster a capa vectorial II](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/estiloCluster01.html)
+- [Aplicación de estilo cluster a capa vectorial](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/estiloAvanzado01.html)
+- [Aplicación de estilos cluster a capa vectorial II](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/estiloCluster01.html)

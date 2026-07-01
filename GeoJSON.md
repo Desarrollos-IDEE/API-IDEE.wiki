@@ -146,4 +146,4 @@ mapajs.addLayers(layer);
 
 
 **Ejemplos funcionales**
-- [Carga de una capa vectorial GeoJSON](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/Capas_GeoJSON.html)
+- [Carga de una capa vectorial GeoJSON](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/Capas_GeoJSON.html)
