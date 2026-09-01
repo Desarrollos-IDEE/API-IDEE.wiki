@@ -1,4 +1,3 @@
-# Guía de creación de iconos en Cota
 Cota es el sistema de diseño que define los componentes y elementos de interfaz utilizados para la creación de visualizadores dentro de la API-IDEE. Su objetivo es homogeneizar el desarrollo tanto a nivel técnico como de accesibilidad, siguiendo estándares y buenas prácticas.
 
 Dentro de Cota existe una librería de iconos normalizados que garantiza la coherencia visual y funcional en todos los desarrollos, [Repositorio de iconos Cota](https://github.com/Desarrollos-IDEE/icons_cota).
