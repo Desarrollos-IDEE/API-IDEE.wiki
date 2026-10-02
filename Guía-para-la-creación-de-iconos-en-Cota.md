@@ -9,7 +9,7 @@ A la hora de incluir iconos en la librería de iconos del sistema de diseño Cot
 - Esta área debe de estar vacía, no contener ningún fondo de color y el icono centrado.
 - Debe de haber un espacio de seguridad dentro de este contenedor de 2px como mínimo con los márgenes.
 
-![alt text](https://componentes.idee.es/estaticos/imagenes/wiki/medidas.png)
+![alt text](https://componentes.idee.es/estaticos/imagenes/wiki/medidas1.png)
 
 - El grosor del icono debe de ser, por norma general entorno a 1,4 px.
 - Los iconos son a línea, no va rellenos a no ser que sea explícitamente necesario.
