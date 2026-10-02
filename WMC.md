@@ -64,4 +64,4 @@ Un mapa puede combinar wmc y capas (WMS, WFS, etc.) tanto como quiera. Al cambia
 
 **Secciones**
 
-Las capas definidas en un WMC pueden agruparse en secciones, en el apartado [Secciones](https://github.com/Desarrollos-IDEE/API-IDEE/wiki/2.1.1.5.-Secciones) se describe cómo.
+Las capas definidas en un WMC pueden agruparse en secciones, en el apartado [Secciones](https://github.com/Desarrollos-IDEE/API-IDEE/wiki/2.1.1.7.-Secciones) se describe cómo.

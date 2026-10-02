@@ -30,26 +30,23 @@
           &nbsp;&nbsp; &nbsp;   [**+ GenericRaster**](GenericRaster)   
           &nbsp;&nbsp; &nbsp;   [**+ GeoTIFF**](GeoTIFF)      
           &nbsp;&nbsp; &nbsp;   [**+ GeoPackageTile**](GeoPackageTile)      
-   <b><b><a href=2.1.1.3.-Capas-3D>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.3. Capas 3D</b>   
+   <b><b><a href=2.1.1.3.-Catálogos>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.3. Catálogos</b>   
+   <b><b><a href=2.1.1.4.-Capas-3D>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.4. Capas 3D</b>   
           &nbsp;&nbsp; &nbsp;   [**+ Terreno**](Terreno)   
           &nbsp;&nbsp; &nbsp;   [**+ 3DTiles**](3DTiles)   
           &nbsp;&nbsp; &nbsp; &nbsp;   [**+ info 3DTiles**](info3DTiles)  
-   <b><b><a href=2.1.1.4.-Capas-rápidas>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.4. Capas rápidas</b>      
-   <b><b><a href=2.1.1.5.-Grupo-de-capas>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.5. Grupo de capas</b>      
-   <b><b><a href=2.1.1.6.-Secciones>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.6. Secciones</b>      
-   <b><b><a href=2.1.1.7.-GeoPackage>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.7. GeoPackage</b><br>
-   <b><b><a href=2.1.1.8.-Capas-externas>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.8. Capas externas</b>
+   <b><b><a href=2.1.1.5.-Capas-rápidas>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.5. Capas rápidas</b>      
+   <b><b><a href=2.1.1.6.-Grupo-de-capas>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.6. Grupo de capas</b>      
+   <b><b><a href=2.1.1.7.-Secciones>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.7. Secciones</b>      
+   <b><b><a href=2.1.1.8.-GeoPackage>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.8. GeoPackage</b><br>
+   <b><b><a href=2.1.1.9.-Capas-externas>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.9. Capas externas</b>
 
-&nbsp;&#9632; <b><a href=2.1.2.-Simbolización> 2.1.2. Simbolización</b>     
+&nbsp;&#9632; <b><a href=2.1.2.-Simbolizaci%C3%B3n-Vectorial> 2.1.2. Simbolización vectorial</b>     
   <b><a href=2.1.2.1.-Genérica>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.2.1. Genérica</b>      
           &nbsp;&nbsp; &nbsp;   [**+ Puntos**](2.1.2.1.-Genérica#point)   
           &nbsp;&nbsp; &nbsp;   [**+ Líneas**](2.1.2.1.-Genérica#line)    
           &nbsp;&nbsp; &nbsp;   [**+ Polígonos**](2.1.2.1.-Genérica#polygon)   
-  <b><a href="2.1.2.2.-Básica">&nbsp;&nbsp;&nbsp;&#x2022; 2.1.2.2. Básica</b>    
-          &nbsp;&nbsp; &nbsp;   [**+ Puntos**](2.1.2.2.-Básica#point)      
-          &nbsp;&nbsp; &nbsp;   [**+ Líneas**](2.1.2.2.-Básica#line)      
-          &nbsp;&nbsp; &nbsp;   [**+ Polígonos**](2.1.2.2.-Básica#polygon)  
-  <b><a href="2.1.2.3. Avanzada">&nbsp;&nbsp;&nbsp;&#x2022; 2.1.2.3. Avanzada</b>    
+    <b><a href="2.1.2.2. Avanzada">&nbsp;&nbsp;&nbsp;&#x2022; 2.1.2.2. Avanzada</b>    
           &nbsp;&nbsp; &nbsp;   [**+ Coropletas**](Coropletas)       
           &nbsp;&nbsp; &nbsp;   [**+ Proporcional**](Proporcional)         
           &nbsp;&nbsp; &nbsp;   [**+ Categorías**](Categorías)         
@@ -58,8 +55,12 @@
           &nbsp;&nbsp; &nbsp;   [**+ Cluster**](Cluster)   
           &nbsp;&nbsp; &nbsp;   [**+ Línea de flujo**](Línea-de-Flujo)        
           &nbsp;&nbsp; &nbsp;   [**+ Composición**](Composición)  
+
+&nbsp;&#9632; <b><a href=2.1.3.-Simbolizaci%C3%B3n-raster> 2.1.3. Simbolización ráster</b> 
+
+&nbsp;&#9632; <b><a href=2.1.4.-Simbolizaci%C3%B3n-3DTile> 2.1.4. Simbolización 3DTile</b> 
  
-&nbsp;&#9632; <b><a href=2.1.3.-Filtros> 2.1.3. Filtros</b> 
+&nbsp;&#9632; <b><a href=2.1.5.-Filtros> 2.1.5. Filtros</b> 
 
 </details> 
 </div>
@@ -141,7 +142,7 @@
 &nbsp;  [**&#187; Tutorial desarrollo de plugins ya creados**](Tutorial-desarrollo-de-plugins-ya-creados)  
 &nbsp;  [**&#187; Tutorial desarrollo de nuevos plugins**](Tutorial-desarrollo-de-nuevos-plugins)  
 &nbsp;  [**> Guía de desarrollo de visualizadores con React**](https://github.com/Desarrollos-IDEE/API-IDEE/wiki/Gu%C3%ADa-de-desarrollo-de-visualizadores-con-React)  
-&nbsp;  [**> Guía para la creación de iconos en Cota**](https://github.com/Desarrollos-IDEE/API-IDEE/wiki/Gu%C3%ADa-para-la-creaci%C3%B3n-de-iconos-en-Cota) 
+&nbsp;  [**> Guía para la creación de iconos en Cota**](https://github.com/administradorcnig/Wiki-APIIDEE-1.2.0/wiki/Gu%C3%ADa-para-la-creaci%C3%B3n-de-iconos-en-Cota)   
    
 &nbsp;  [**> Compilación proyecto API-IDEE**](https://github.com/Desarrollos-IDEE/API-IDEE/wiki/Compilacion-API-IDEE)     
 

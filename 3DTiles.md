@@ -6,7 +6,7 @@
 
 1.- En el constructor del mapa:
 ```javascript
-const map = new M.map({
+const map = new IDEE.map({
   container:'map',
  layers: ['OSM', 'Tiles3D*MiCapa3d*https://parquesnacionales.cnig.es/escenas/Ordesa_2023_Cesium/Scene/Ordesa_2023_Cesium.json*ordesa*true*true'],
   bbox: [-0.7355528806601923, 42.449560192992536, 0.65672359242731, 42.78034148270665]
@@ -16,7 +16,7 @@ const map = new M.map({
 
 2.- Mediante los métodos addTiles3D/addLayers:
 ```javascript
-const tiles3d = new M.layer.Tiles3D({
+const tiles3d = new IDEE.layer.Tiles3D({
   name: 'Tiles3D',
   legend: 'Mi LayerTiles',
   url: 'https://parquesnacionales.cnig.es/escenas/Ordesa_2023_Cesium/Scene/Ordesa_2023_Cesium.json',
@@ -38,11 +38,11 @@ Los parámetros del constructor de la capa son los siguientes:
   * contentType. Tipo de url de “contentAttributions” (KML o GeoJSON).
 * **isBase**: Este tipo de capa no podrá ser capa base.
 * **extract**: Opcional, activa la consulta por click en el objeto geográfico, por defecto falso.
-* ** infoEventType**: Parametriza el método de activación del popup para obtener la información
+* **infoEventType**: Parametriza el método de activación del popup para obtener la información
    de un feature ('click' / 'hover'), por defecto 'click'.
 
-**options**: Estas opciones se mandarán a la implementación de la capa.
-   * style: Define el estilo de la capa.
+**options**: Estas opciones se mandarán a la implementación de la capa. 
+   * style: Define el estilo de la capa. Véase [2.1.4. Simbolización 3D Tile](2.1.4.-Simbolización-3DTile) para más detalle sobre estilos y ejemplos.
    * maximumScreenSpaceError: Error máximo de espacio en pantalla.
    * clippingPlanes: Planos de recorte.
 
@@ -51,7 +51,7 @@ Los parámetros del constructor de la capa son los siguientes:
 
 Ejemplo vendorOptions:
 ```javascript
-const tiles3d = new M.layer.Tiles3D({
+const tiles3d = new IDEE.layer.Tiles3D({
   name: 'Tiles3D',
   legend: 'Mi LayerTiles',
   url: 'https://parquesnacionales.cnig.es/escenas/Ordesa_2023_Cesium/Scene/Ordesa_2023_Cesium.json',
@@ -62,14 +62,13 @@ const tiles3d = new M.layer.Tiles3D({
 
 ### Ejemplo completo de creación de capa Tiles3D:
 ```javascript
-const tiles3d_001 = new M.layer.Tiles3D({
+const tiles3d_001 = new IDEE.layer.Tiles3D({
   name: 'Tiles3D',
   legend: 'Mi LayerTiles',
   url: 'https://parquesnacionales.cnig.es/escenas/Ordesa_2023_Cesium/Scene/Ordesa_2023_Cesium.json',
 }, {
-  style: {
-    color: "color('red')",
-    pointSize: 0.3,
+  style: new IDEE.style.Tiles3D{
+    color: 'red',
   },
 });
 ```
