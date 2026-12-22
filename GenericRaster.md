@@ -108,4 +108,4 @@ const generic = new IDEE.layer.GenericRaster({
 ```
 
 Ejemplos:
-- [Capas ráster genéricas](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/Capas_GenericRaster.html)
+- [Capas ráster genéricas](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplo_14?title=Capa%20r%C3%A1ster%20gen%C3%A9rica%20(GenericRaster))
