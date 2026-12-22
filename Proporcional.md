@@ -158,4 +158,4 @@ new IDEE.style.Proportional('total_to', 10, 50,
 ```
 
 Ejemplos:
-- [Aplicar estilo mediante función a GeoJSON](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/estiloProporcional01.html)
+- [Aplicar estilo mediante función a GeoJSON](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplo_32?title=Proporcional%20(Proportional))
