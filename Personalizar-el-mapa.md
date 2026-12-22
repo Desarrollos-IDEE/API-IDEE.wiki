@@ -54,6 +54,8 @@ const map = M.map({
 ``` 
 ### Ejemplos
 **Configuración de visualizador**: https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/configuracionVisualizador01.html  
+
 **Configuración de idioma a través de una extensión personalizada**:    
 https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplo_7?title=Plugin%20personalizado%20-%20Cambio%20de%20idioma%20del%20Visualizador
+
 **Extensión fuentes de datos**:   https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/attributions01.html
