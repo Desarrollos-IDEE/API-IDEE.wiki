@@ -79,5 +79,5 @@ const layer = new IDEE.layer.OSM({
 });
 ```
 Ejemplos:
-- [Carga de servicio XYZ de OSM](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/Capas_XYZ_OSM01.html])
+- [Carga de servicio XYZ de OSM](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplo_17?title=Open%20Street%20Map%20(OSM))
 
