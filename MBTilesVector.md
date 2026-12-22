@@ -193,4 +193,4 @@ mapa.addLayers(mbtileVector);
 ```
 
 Ejemplos: 
-- [Utilización de mbtiles vector](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/Capas_mbtilesvector.html)
+- [Utilización de mbtiles vector](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplo_24?title=MbTilesVector)
