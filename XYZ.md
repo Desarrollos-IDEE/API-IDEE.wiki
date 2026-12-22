@@ -132,6 +132,6 @@ const layer = new IDEE.layer.XYZ({
 
 ```
 **Ejemplo funcional**
-- [Utilización de servicio XYZ](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/Capas_XYZ.html)
+- [Utilización de servicio XYZ](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplo_12?title=Servicio%20Web%20Teselas%20r%C3%A1ster%20(XYZ))
 
 
