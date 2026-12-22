@@ -106,4 +106,4 @@ new IDEE.style.Generic(
 
 Ejemplos:
 
-- [Aplicar estilo categorías a un servicio de descarga WFS](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/estiloCategorias01.html)
+- [Aplicar estilo categorías a un servicio de descarga WFS](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplo_31?title=Categor%C3%ADas%20(Category))
