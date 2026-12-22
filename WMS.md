@@ -164,4 +164,4 @@ De manera más general, análogamente puede hacerse _getLayers()_ y _removeLayer
 - _removeLayers([layer1, layer2])_ 
 
 **Ejemplos funcionales**
-* <a href="https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/Capas_WMS.html" target="_blank">Utilización de servicio de visualización WMS</a>
+* <a href="https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplo_13?title=Web%20Map%20Service%20(WMS)" target="_blank">Utilización de servicio de visualización WMS</a>
