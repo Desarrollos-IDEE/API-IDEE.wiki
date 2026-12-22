@@ -114,7 +114,7 @@ const layer = new IDEE.layer.OGCAPIFeatures({
 ```
 
 Ejemplos:
-- [Carga de una capa vectorial de un servicio OGCAPI-Features](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/Capas_ogcapiFeatures01.html)
+- [Carga de una capa vectorial de un servicio OGCAPI-Features](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplo_23?title=OGC-API%20Features%20(OGCAPIFeatures))
 - [Aplicación de filtros and/or](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/filtroAND_OR01.html)
 - [Aplicación de filtros espaciales](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/filtroEspacial01.html)
 - [Aplicación de filtros personalizador por función](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/filtroPersonalizado01.html)
