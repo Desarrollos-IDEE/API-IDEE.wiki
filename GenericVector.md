@@ -140,4 +140,4 @@ const generic = new IDEE.layer.GenericVector({
 
 
 Ejemplos:
-- [Capas vector genéricas](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/Capas_GenericVector.html)
+- [Capas vector genéricas](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplo_25?title=Capa%20vector%20gen%C3%A9rica%20(GenericVector))
