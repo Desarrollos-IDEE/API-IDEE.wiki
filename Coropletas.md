@@ -69,5 +69,5 @@ No permite vendorOptions
 
 
 Ejemplos:
-- [Aplicar estilo corpletas](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/estiloCoropletas01.html)
-- [Aplicar estilo mediante función a capa WFS](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/estiloCoropletas02.html)
+- [Aplicar estilo corpletas](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplo_29?title=Coropletas%20(Choropleth))
+- [Aplicar estilo mediante función a capa WFS](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplo_30?title=Coropletas%20(Choropleth)%20-%20funci%C3%B3n)
