@@ -101,7 +101,7 @@ Servicio del PNOA: https://tms-pnoa-ma.ign.es/1.0.0/pnoa-ma/{z}/{x}/{-y}.jpeg
 ```
 
 **Ejemplos funcionales**
-* [Utilización de servicio de teselas ráster (TMS)](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplos/Capas_TMS.html)
+* [Utilización de servicio de teselas ráster (TMS)](https://componentes.idee.es/GaleriaEjemplos_API-IDEE/ejemplo_16?title=Tile%20Map%20Service%20(TMS))
 
  
 
